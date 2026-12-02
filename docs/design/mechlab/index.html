@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switchyard · MechLab design study</title>
+<link rel="stylesheet" href="workbench.css">
+<header><strong class="wordmark"><i aria-hidden="true">◩</i> SWITCHYARD</strong><span class="divide">/</span><strong>MechLab</strong><span class="grow"></span><button id="baySwitch">Switch mech ↗</button><button id="guide" aria-label="About this prototype">?</button></header>
+<main>
+<aside class="machine">
+ <div class="machineHeading"><div id="machineInfo" class="eyebrow"></div><h1 id="machineName"></h1><div id="machineClass"></div></div>
+ <div class="photo"><img id="hero" alt=""><div class="photoFade"></div><div id="pins"></div><button id="locate" aria-pressed="false">Locate mounts</button></div>
+ <section class="budget" id="budget"></section>
+</aside>
+<section class="editor">
+ <nav aria-label="Loadout task"><button data-tab="Weapons">Weapons</button><button data-tab="Armor">Armor</button><button data-tab="Ammo">Ammo</button></nav>
+ <div class="paneTitle"><span class="eyebrow" id="editorLabel"></span><h2 id="editorTitle"></h2><div id="context"></div></div>
+ <div class="scroll" id="stations"></div>
+</section>
+<section class="shelf">
+ <div id="shelfHead"></div><div id="shelfBody" class="scroll"></div>
+</section>
+</main>
+<footer><div id="status" role="status"></div><span class="grow"></span><button id="undo">↶ Undo</button><button id="review" class="primary">Review changes</button></footer>
+<dialog id="dialog"><div id="dialogBody"></div></dialog>
+<script src="stock.js"></script><script src="workbench.js"></script></html>

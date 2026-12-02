@@ -1,0 +1,32 @@
+Canyon 2017 AI Trainer | map=RetailCanyon2017(Survey+Terrain+Proxy) | threads=32 | format=8v8+12v12 | parent builds=75 | seed=20171021 | variants=0% | experiment
+Loaded init checkpoint /workspace/e4/run/block1/canyon_pilot_candidate.bin
+[Init | val] score=0.3739
+  close 21W-42L- 1D | dmg=1859 vs 2053 | focus=1464 | ff=96.9 | score=0.330
+  full  27W-37L- 0D | dmg=2198 vs 2346 | focus=1622 | ff=36.9 | score=0.418
+  8v8   21W-42L- 1D | dmg=1607 vs 1802 | focus=1170 | ff=42.6 | score=0.329
+  12v12 27W-37L- 0D | dmg=2449 vs 2597 | focus=1916 | ff=91.2 | score=0.418
+  PPO actor: 418 minibatches, peak sampled KL 0.0323
+[MAPPO Iter  1/ 6] timing | live decisions 635601 | collect 17.94s | update 56.02s
+  PPO actor: 123 minibatches, peak sampled KL 0.0254
+[MAPPO Iter  2/ 6] timing | live decisions 599734 | collect 16.79s | update 51.14s
+[MAPPO Iter  2/ 6] steps=599734 mean_r=0.0088 variants=0/64 eps, 0/1280 fits | val=0.3875 (close 0.355 full 0.420) [NEW BEST]
+  PPO actor: 301 minibatches, peak sampled KL 0.0248
+[MAPPO Iter  3/ 6] timing | live decisions 594042 | collect 17.34s | update 51.78s
+  PPO actor: 212 minibatches, peak sampled KL 0.0289
+[MAPPO Iter  4/ 6] timing | live decisions 567506 | collect 15.47s | update 49.14s
+[MAPPO Iter  4/ 6] steps=567506 mean_r=0.0088 variants=0/64 eps, 0/1280 fits | val=0.3939 (close 0.417 full 0.370) [NEW BEST]
+  PPO actor: 248 minibatches, peak sampled KL 0.0210
+[MAPPO Iter  5/ 6] timing | live decisions 613006 | collect 15.75s | update 52.96s
+  PPO actor: 67 minibatches, peak sampled KL 0.0202
+[MAPPO Iter  6/ 6] timing | live decisions 573118 | collect 15.54s | update 48.56s
+[MAPPO Iter  6/ 6] steps=573118 mean_r=0.0088 variants=0/64 eps, 0/1280 fits | val=0.3786 (close 0.338 full 0.419)
+[Selected | test] score=0.3379
+  close 23W-41L- 0D | dmg=1872 vs 2107 | focus=1500 | ff=103.3 | score=0.353
+  full  21W-43L- 0D | dmg=2206 vs 2412 | focus=1639 | ff=43.7 | score=0.323
+  8v8   21W-43L- 0D | dmg=1604 vs 1780 | focus=1220 | ff=47.1 | score=0.322
+  12v12 23W-41L- 0D | dmg=2474 vs 2740 | focus=1920 | ff=99.8 | score=0.354
+PPO variant usage: 0/384 episodes, 0/7680 fits (requested 0%)
+Timing | PPO collect 98.8s + update 309.6s for 3583007 live decisions | evaluation 114.8s | BC 0.0s
+
+=== DONE in 523.8s | best iter 4 | val 0.3939 | test 0.3379 ===
+Saved /workspace/e4/run/block2/canyon_pilot_candidate.bin

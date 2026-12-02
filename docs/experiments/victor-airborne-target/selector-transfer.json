@@ -1,0 +1,178 @@
+{
+  "20261127": {
+    "hold": {
+      "starts": 160,
+      "choices": {
+        "hold": 160
+      },
+      "mean_score": -113.10999999999999,
+      "damage": 0.0,
+      "own_loss": 0.0,
+      "wing_loss": 113.09124999999999,
+      "exposed_s": 0.00625,
+      "clipped": 0.0,
+      "alpha": 0.0,
+      "end_exposed": 0.0,
+      "returned": 0.0,
+      "precharge": 0.000625,
+      "seen_s": 0.011873749999999999,
+      "wing_dealt": 52.0,
+      "peeks": 0.0,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "peek": {
+      "starts": 160,
+      "choices": {
+        "peek": 160
+      },
+      "mean_score": -100.05936875,
+      "damage": 18.78125,
+      "own_loss": 4.34375,
+      "wing_loss": 111.7225,
+      "exposed_s": 1.8164562500000003,
+      "clipped": 0.0375,
+      "alpha": 0.55,
+      "end_exposed": 0.0,
+      "returned": 0.55,
+      "precharge": 0.664789375,
+      "seen_s": 1.8220800000000001,
+      "wing_dealt": 52.0,
+      "peeks": 0.55,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "prior": {
+      "starts": 160,
+      "choices": {
+        "peek": 64,
+        "hold": 96
+      },
+      "mean_score": -104.10749375,
+      "damage": 11.53125,
+      "own_loss": 1.0,
+      "wing_loss": 113.09124999999999,
+      "exposed_s": 1.06583125,
+      "clipped": 0.01875,
+      "alpha": 0.3375,
+      "end_exposed": 0.0,
+      "returned": 0.3375,
+      "precharge": 0.38979375000000005,
+      "seen_s": 1.0714549999999998,
+      "wing_dealt": 52.0,
+      "peeks": 0.3375,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "refit": {
+      "starts": 160,
+      "choices": {
+        "peek": 144,
+        "hold": 16
+      },
+      "mean_score": -100.05936875,
+      "damage": 18.78125,
+      "own_loss": 4.34375,
+      "wing_loss": 111.7225,
+      "exposed_s": 1.8164562500000003,
+      "clipped": 0.0375,
+      "alpha": 0.55,
+      "end_exposed": 0.0,
+      "returned": 0.55,
+      "precharge": 0.664789375,
+      "seen_s": 1.8220800000000001,
+      "wing_dealt": 52.0,
+      "peeks": 0.55,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    }
+  },
+  "27112830": {
+    "hold": {
+      "starts": 160,
+      "choices": {
+        "hold": 160
+      },
+      "mean_score": -113.60500187500001,
+      "damage": 0.0,
+      "own_loss": 0.0,
+      "wing_loss": 113.57874999999999,
+      "exposed_s": 0.008750625,
+      "clipped": 0.0,
+      "alpha": 0.0,
+      "end_exposed": 0.0,
+      "returned": 0.0,
+      "precharge": 0.000833125,
+      "seen_s": 0.01499875,
+      "wing_dealt": 52.0,
+      "peeks": 0.0,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "peek": {
+      "starts": 160,
+      "choices": {
+        "peek": 160
+      },
+      "mean_score": -100.409365625,
+      "damage": 19.34375,
+      "own_loss": 5.03125,
+      "wing_loss": 111.81625,
+      "exposed_s": 1.8893718750000001,
+      "clipped": 0.025,
+      "alpha": 0.5625,
+      "end_exposed": 0.0,
+      "returned": 0.5625,
+      "precharge": 0.671249375,
+      "seen_s": 1.8956199999999999,
+      "wing_dealt": 52.0,
+      "peeks": 0.5625,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "prior": {
+      "starts": 160,
+      "choices": {
+        "peek": 64,
+        "hold": 96
+      },
+      "mean_score": -105.409993125,
+      "damage": 10.65625,
+      "own_loss": 1.0,
+      "wing_loss": 113.57874999999999,
+      "exposed_s": 1.004164375,
+      "clipped": 0.01875,
+      "alpha": 0.3125,
+      "end_exposed": 0.0,
+      "returned": 0.3125,
+      "precharge": 0.361669375,
+      "seen_s": 1.0104125,
+      "wing_dealt": 52.0,
+      "peeks": 0.3125,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "refit": {
+      "starts": 160,
+      "choices": {
+        "peek": 144,
+        "hold": 16
+      },
+      "mean_score": -100.409365625,
+      "damage": 19.34375,
+      "own_loss": 5.03125,
+      "wing_loss": 111.81625,
+      "exposed_s": 1.8893718750000001,
+      "clipped": 0.025,
+      "alpha": 0.5625,
+      "end_exposed": 0.0,
+      "returned": 0.5625,
+      "precharge": 0.6714575,
+      "seen_s": 1.8956199999999999,
+      "wing_dealt": 52.0,
+      "peeks": 0.5625,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    }
+  }
+}

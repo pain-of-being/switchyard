@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victor ridge review</title>
+<style>
+:root{color-scheme:light;--ink:#182d33;--line:#c8d4cf;--paper:#fafbf8;--exposed:#a4492c;--air:#24665f;--charging:#9b752d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 'Source Sans 3',system-ui,sans-serif}
+main{max-width:850px;margin:38px auto;padding:0 24px 48px}h1{font:600 clamp(25px,5vw,42px)/1.12 'Barlow',system-ui,sans-serif;margin:0 0 10px}p{margin:5px 0 16px}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #819891;border-radius:4px;padding:5px 10px;cursor:pointer}
+.caseinfo{margin:16px 0 18px;padding:10px 0;border-block:1px solid var(--line)}.alt{padding:11px 0;border-bottom:1px solid var(--line)}h2{font-size:18px;margin:0}
+.lane{display:grid;grid-template-columns:8rem 1fr;align-items:center;font-size:14px;margin:3px 0}.bar{height:12px;position:relative;background:#e4eae6;overflow:hidden;cursor:crosshair}
+.seg,.tick,.now{position:absolute;inset-block:0}.seg{background:var(--air)}.now{width:2px;background:#152a31;z-index:3;pointer-events:none}.tick{border-left:3px solid #283946}
+label{display:inline-block}.readout{font-size:14px;margin:5px 0;color:#304e54}.scrub{display:flex;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}.scrub input{flex:1;min-width:140px}
+.details{margin-top:20px}summary{cursor:pointer;font-weight:650}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}
+</style>
+<main><h1>Victor ridge review</h1><p>Compare three continuations from the same covered start. The timelines share a clock. Weapon marks show actual releases.</p>
+<label>Starting decision <select id="case"></select></label><div class="caseinfo" id="cue"></div>
+<div id="rows"></div><div class="scrub"><label for="time">Match time</label><input id="time" type="range" min="0" value="0" step="0.033333"><output id="stamp"></output></div>
+<details class="details" id="answer"><summary>Reveal maneuvers and selector choice</summary><div id="result"></div></details>
+</main>
+<script type="application/json" id="data">RIDGE_REVIEW_DATA</script>
+<script>
+const cases=JSON.parse(document.getElementById('data').textContent), el=id=>document.getElementById(id);
+const menu=el('case'),slider=el('time');let active;
+cases.forEach((c,i)=>menu.add(new Option(c.label,i)));
+function add(parent,tag,text,cls){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;parent.append(n);return n}
+function lane(parent,label,frames,key,color){
+ const line=add(parent,'div',undefined,'lane');add(line,'span',label);const bar=add(line,'div',undefined,'bar');
+ for(let i=0;i<frames.length;i++){
+  if(!frames[i][key])continue;
+  const start=frames[i].t;while(i+1<frames.length&&frames[i+1][key])i++;
+  const stop=i+1<frames.length?frames[i+1].t:active.duration;
+  const seg=add(bar,'span',undefined,'seg');seg.style.left=100*start/active.duration+'%';seg.style.width=100*(stop-start)/active.duration+'%';seg.style.background=color;
+ }
+ add(bar,'i',undefined,'now');bar.onclick=e=>{const r=bar.getBoundingClientRect();slider.value=active.duration*(e.clientX-r.left)/r.width;update()};
+}
+function marks(parent,label,events){
+ const line=add(parent,'div',undefined,'lane');add(line,'span',label);const bar=add(line,'div',undefined,'bar');
+ for(const shot of events){const mark=add(bar,'span',undefined,'tick');mark.style.left=100*shot.t/active.duration+'%';mark.title=shot.t.toFixed(2)+' s · '+shot.label}
+ add(bar,'i',undefined,'now');bar.onclick=e=>{const r=bar.getBoundingClientRect();slider.value=active.duration*(e.clientX-r.left)/r.width;update()};
+}
+function update(){const t=Number(slider.value);el('stamp').textContent=t.toFixed(2)+' s';document.querySelectorAll('.now').forEach(s=>s.style.left=(100*t/active.duration)+'%');
+ active.arms.forEach((a,i)=>{let f=a.frames[0];for(const v of a.frames){if(v.t>t+0.001)break;f=v}
+ const recent=a.shots.filter(s=>s.t<=t+.001).at(-1);
+ el('state'+i).textContent=[f.seen?'Visual contact':'No personal sight', f.air?'airborne':'grounded', f.charge?'charging':'',recent?'last release '+recent.label+' at '+recent.t.toFixed(2)+' s':'no release yet'].filter(Boolean).join(' · ')})}
+function show(){active=cases[Number(menu.value)];el('answer').open=false;const distance=v=>v<0?'no lane found':v.toFixed(1)+' m';el('cue').textContent=active.cue+' Estimated rise to clear all muzzles: '+distance(active.rise_m)+'. Walk to a firing lane: '+distance(active.step_m)+'.';slider.max=active.duration;slider.value=0;
+ const rows=el('rows');rows.replaceChildren();active.arms.forEach((a,i)=>{const section=add(rows,'section',undefined,'alt');add(section,'h2','Run '+a.code);
+ lane(section,'Open enemy line',a.frames,'exposed','var(--exposed)');lane(section,'Enemy saw Victor',a.frames,'detected','#b66557');lane(section,'Victor saw enemy',a.frames,'seen','#357891');lane(section,'Airborne',a.frames,'air','var(--air)');lane(section,'Gauss charging',a.frames,'charge','var(--charging)');marks(section,'Weapon release',a.shots);marks(section,'Victor hit enemy',a.enemy_hits.map(t=>({t,label:'Enemy took damage'})));for(const who of ['Victor','Wingmate'])marks(section,who+' hit',a.incoming[who].map(t=>({t,label:who+' took damage'})));if(a.clips.length)add(section,'small','Terrain clipped a round at '+a.clips.map(t=>t.toFixed(2)+' s').join(', '));add(section,'p',undefined,'readout').id='state'+i});
+ const result=el('result');result.replaceChildren();add(result,'p','The learned selector chose run '+active.chosen+' for '+active.start+'. Estimated score change from holding was '+active.gain.peek.toFixed(1)+' for a peek and '+active.gain.trade.toFixed(1)+' for a trade. The selector needs a gain above 2 to move.');const wrap=add(result,'div',undefined,'scroll'),table=add(wrap,'table'),head=add(table,'tr');
+ for(const h of ['Run','Maneuver','Exposed','Victor damage taken','Wing damage taken','Enemy damage dealt'])add(head,'th',h);
+ for(const a of active.arms){const tr=add(table,'tr');for(const value of [a.code,a.action,a.exposed.toFixed(2)+' s',a.own_loss.toFixed(1),a.wing_loss.toFixed(1),a.damage.toFixed(1)])add(tr,'td',String(value))}update()}
+menu.onchange=show;slider.oninput=update;show();
+</script></html>

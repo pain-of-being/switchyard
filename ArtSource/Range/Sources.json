@@ -1,0 +1,292 @@
+{
+  "namaqualand_cliff_02": {
+    "title": "Namaqualand Cliff 02",
+    "artists": [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "source": "https://polyhaven.com/a/namaqualand_cliff_02",
+    "license": "CC0-1.0",
+    "files": {
+      "namaqualand_cliff_02.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_cliff_02/namaqualand_cliff_02_2k.gltf",
+        "size": 2857,
+        "md5": "599ea12c5a126d7955bcd67a82407a76"
+      },
+      "textures/namaqualand_cliff_02_diff_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_cliff_02/namaqualand_cliff_02_diff_2k.jpg",
+        "size": 2845716,
+        "md5": "45a8861aebda11935b29f1cedf6f800d"
+      },
+      "textures/namaqualand_cliff_02_nor_gl_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_cliff_02/namaqualand_cliff_02_nor_gl_2k.jpg",
+        "size": 4125317,
+        "md5": "7412c300ddaff0613dade74d1b8760e7"
+      },
+      "textures/namaqualand_cliff_02_arm_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_cliff_02/namaqualand_cliff_02_arm_2k.jpg",
+        "size": 2846951,
+        "md5": "b145f4a74a776f8e766411304ecbd2de"
+      },
+      "namaqualand_cliff_02.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_cliff_02/namaqualand_cliff_02.bin",
+        "size": 5697152,
+        "md5": "2920477744cce1a827a61c0d36a1061a"
+      }
+    }
+  },
+  "namaqualand_boulders_01": {
+    "title": "Namaqualand Boulders 01",
+    "artists": [
+      "Greg Zaal",
+      "Jenelle van Heerden"
+    ],
+    "source": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "license": "CC0-1.0",
+    "files": {
+      "namaqualand_boulders_01.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_boulders_01/namaqualand_boulders_01_2k.gltf",
+        "size": 4427,
+        "md5": "c44025a1e5ad690f097cd4db5167dae7"
+      },
+      "textures/namaqualand_boulders_01_arm_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulders_01/namaqualand_boulders_01_arm_2k.jpg",
+        "size": 2568715,
+        "md5": "cbfae923e097de8f0f080bbb80adcae1"
+      },
+      "textures/namaqualand_boulders_01_nor_gl_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulders_01/namaqualand_boulders_01_nor_gl_2k.jpg",
+        "size": 4153995,
+        "md5": "9e3097a5834701165c5bf29970f92086"
+      },
+      "namaqualand_boulders_01.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulders_01/namaqualand_boulders_01.bin",
+        "size": 927724,
+        "md5": "58ed8a29120ad0807320ce49a9d14c2a"
+      },
+      "textures/namaqualand_boulders_01_diff_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulders_01/namaqualand_boulders_01_diff_2k.jpg",
+        "size": 2855649,
+        "md5": "97c35767a39c957e19bbbe75edf99627"
+      }
+    }
+  },
+  "concrete_floor_worn_02": {
+    "title": "Concrete Floor Worn 02",
+    "artists": [
+      "Dimitrios Savva"
+    ],
+    "source": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_02/concrete_floor_worn_02_diff_2k.jpg",
+        "size": 2832505,
+        "md5": "2515d5685369b361640419892032647a"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_02/concrete_floor_worn_02_nor_dx_2k.jpg",
+        "size": 4465877,
+        "md5": "85cbfc127ade22e8c1b2339b27d2d62c"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_02/concrete_floor_worn_02_arm_2k.jpg",
+        "size": 2641767,
+        "md5": "b859e5d85361e29d45a5450377ca0d30"
+      }
+    }
+  },
+  "rusty_metal_02": {
+    "title": "Rusty Metal 02",
+    "artists": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/rusty_metal_02",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+        "size": 564932,
+        "md5": "476bff9959bc727bd4b83c0a9ac4aeaa"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_nor_dx_1k.jpg",
+        "size": 376411,
+        "md5": "de01ac8dfc9f5917f20813eb00709355"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_arm_1k.jpg",
+        "size": 153031,
+        "md5": "888da78afd9bfc9fd3dafbbf2a5b8134"
+      }
+    }
+  },
+  "kloofendal_48d_partly_cloudy": {
+    "title": "Kloofendal 48d Partly Cloudy",
+    "artists": [
+      "Greg Zaal"
+    ],
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+    "license": "CC0-1.0",
+    "files": {
+      "sky.hdr": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_48d_partly_cloudy_4k.hdr",
+        "size": 25820705,
+        "md5": "afb5e5f0c035d24567e8d778dd35c752"
+      }
+    }
+  },
+  "cliff_side": {
+    "title": "Cliff Side",
+    "artists": [
+      "James Ray Cock",
+      "Jenelle van Heerden",
+      "Dario Barresi"
+    ],
+    "source": "https://polyhaven.com/a/cliff_side",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cliff_side/cliff_side_diff_4k.jpg",
+        "size": 12787052,
+        "md5": "e2bc41b9fc4d1811da6d1d45c9e5d316"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cliff_side/cliff_side_nor_dx_4k.jpg",
+        "size": 12875134,
+        "md5": "491667a6697b3464053dd419089e50af"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cliff_side/cliff_side_arm_4k.jpg",
+        "size": 8304078,
+        "md5": "c79665a96cbb779b57967b8da20268a8"
+      }
+    }
+  },
+  "gravel_ground_01": {
+    "title": "Gravel Ground 01",
+    "artists": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/gravel_ground_01",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_ground_01/gravel_ground_01_diff_2k.jpg",
+        "size": 3823037,
+        "md5": "3157af7d0cb76c72efaab07061a46876"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_ground_01/gravel_ground_01_nor_dx_2k.jpg",
+        "size": 5580903,
+        "md5": "89eab500989288931697dbd92da13846"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_ground_01/gravel_ground_01_arm_2k.jpg",
+        "size": 704196,
+        "md5": "b2018a84dd54d3207f0496c55083120a"
+      }
+    }
+  },
+  "dry_river_pebbles": {
+    "title": "Dry River Pebbles",
+    "artists": [
+      "Amal Kumar"
+    ],
+    "source": "https://polyhaven.com/a/dry_river_pebbles",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/dry_river_pebbles/dry_river_pebbles_diff_4k.jpg",
+        "size": 12143878,
+        "md5": "9652f8ec51dcdab9f57a1e781728a49e"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/dry_river_pebbles/dry_river_pebbles_nor_dx_4k.jpg",
+        "size": 15356762,
+        "md5": "f328227877f41214f26109e59cf647a1"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/dry_river_pebbles/dry_river_pebbles_arm_4k.jpg",
+        "size": 10877468,
+        "md5": "a249c1d20ca8245cfaf6899d16eebf04"
+      }
+    }
+  },
+  "red_laterite_soil_stones": {
+    "title": "Red Laterite Soil Stones",
+    "artists": [
+      "Amal Kumar"
+    ],
+    "source": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_laterite_soil_stones/red_laterite_soil_stones_diff_4k.jpg",
+        "size": 13486775,
+        "md5": "e5d2513e2c399de175eb47efb9ba599b"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_laterite_soil_stones/red_laterite_soil_stones_nor_dx_4k.jpg",
+        "size": 22021670,
+        "md5": "e2d54b37ed3eb940441cf5cab028a0ed"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_laterite_soil_stones/red_laterite_soil_stones_arm_4k.jpg",
+        "size": 14467107,
+        "md5": "487081f2c494c2c6b11e2c70826da79e"
+      }
+    }
+  },
+  "mud_cracked_dry_riverbed_002": {
+    "title": "Mud Cracked Dry Riverbed 002",
+    "artists": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "source": "https://polyhaven.com/a/mud_cracked_dry_riverbed_002",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/mud_cracked_dry_riverbed_002/mud_cracked_dry_riverbed_002_diff_2k.jpg",
+        "size": 3199788,
+        "md5": "76518525a0fadcb9446078bd74127dc7"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/mud_cracked_dry_riverbed_002/mud_cracked_dry_riverbed_002_nor_dx_2k.jpg",
+        "size": 5614124,
+        "md5": "927a83b85dbd83c9fcb1d1908e42fc56"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/mud_cracked_dry_riverbed_002/mud_cracked_dry_riverbed_002_arm_2k.jpg",
+        "size": 3625065,
+        "md5": "c580105c81f3584ecfd4913cebfe6611"
+      }
+    }
+  },
+  "aerial_rocks_02": {
+    "title": "Aerial Rocks 02",
+    "artists": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/aerial_rocks_02",
+    "license": "CC0-1.0",
+    "files": {
+      "Diffuse.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
+        "size": 2914545,
+        "md5": "f493fa9b31911f8a30ecd1d41cbc6f3d"
+      },
+      "nor_dx.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_nor_dx_2k.jpg",
+        "size": 4347172,
+        "md5": "551acdd3266815debad8b8dcec5599c5"
+      },
+      "arm.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_arm_2k.jpg",
+        "size": 818655,
+        "md5": "bfc2989858efc9bb32ca82a707741d35"
+      }
+    }
+  }
+}

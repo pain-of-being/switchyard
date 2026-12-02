@@ -1,0 +1,286 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >-
+  Switchyard Canyon duel. One stoppable Windows host runs the cooked game; pilots get in only with a short-lived,
+  one-use ticket that the signed-in pilot API issues and the host verifies with a private key.
+
+Parameters:
+  BucketName:
+    Type: String
+    Description: Existing private Switchyard S3 bucket in this Region.
+    AllowedPattern: '^[a-z0-9][a-z0-9.-]{1,61}[a-z0-9]$'
+  PilotApiId:
+    Type: String
+    Description: HTTP API of the switchyard-pilot-accounts stack.
+  PilotAuthorizerId:
+    Type: String
+    Description: That API's Cognito JWT authorizer (PilotAccessToken).
+  PilotUserPoolId:
+    Type: String
+    Description: The pilot Cognito user pool, for verified callsigns.
+  WindowsAmi:
+    Type: AWS::EC2::Image::Id
+    Description: Windows Server 2022 base image, resolved once by deploy.sh so updates never replace the host.
+  InstanceType:
+    Type: String
+    Default: m6i.large
+    AllowedValues: [m6i.large, m7i.large, t3.large]
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+  SubnetId:
+    Type: AWS::EC2::Subnet::Id
+  GamePort:
+    Type: Number
+    Default: 7777
+
+Resources:
+  Verifier:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Description: Canyon duel ticket key, shared only by the ticket Lambda and the duel host.
+      GenerateSecretString:
+        PasswordLength: 64
+        ExcludePunctuation: true
+
+  HostRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub 'arn:${AWS::Partition}:iam::aws:policy/AmazonSSMManagedInstanceCore'
+      Policies:
+        - PolicyName: DuelHost
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/*'
+              - Effect: Allow
+                Action: s3:ListBucket
+                Resource: !Sub 'arn:${AWS::Partition}:s3:::${BucketName}'
+                Condition:
+                  StringLike:
+                    s3:prefix: 'deployments/canyon-duel/*'
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/state/host.json'
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/bookmarks/*-server--1.duelclip'
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref Verifier
+
+  HostProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref HostRole]
+
+  HostFirewall:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Canyon duel game traffic only (UDP). No RDP or SSH; operators use SSM.
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - IpProtocol: udp
+          FromPort: !Ref GamePort
+          ToPort: !Ref GamePort
+          CidrIp: 0.0.0.0/0
+        - IpProtocol: udp
+          FromPort: !Ref GamePort
+          ToPort: !Ref GamePort
+          CidrIpv6: ::/0
+
+  HostLaunch:
+    Type: AWS::EC2::LaunchTemplate
+    Properties:
+      LaunchTemplateData:
+        MetadataOptions:
+          HttpEndpoint: enabled
+          HttpTokens: required
+          HttpPutResponseHopLimit: 1
+          InstanceMetadataTags: enabled
+
+  Host:
+    Type: AWS::EC2::Instance
+    Properties:
+      LaunchTemplate:
+        LaunchTemplateId: !Ref HostLaunch
+        Version: !GetAtt HostLaunch.LatestVersionNumber
+      ImageId: !Ref WindowsAmi
+      InstanceType: !Ref InstanceType
+      SubnetId: !Ref SubnetId
+      SecurityGroupIds: [!Ref HostFirewall]
+      IamInstanceProfile: !Ref HostProfile
+      InstanceInitiatedShutdownBehavior: stop
+      BlockDeviceMappings:
+        - DeviceName: /dev/sda1
+          Ebs:
+            VolumeType: gp3
+            VolumeSize: 60
+            Encrypted: true
+            DeleteOnTermination: true
+      Tags:
+        - Key: Name
+          Value: switchyard-canyon-duel
+        - Key: DuelBucket
+          Value: !Ref BucketName
+        - Key: DuelPrefix
+          Value: deployments/canyon-duel
+        - Key: DuelSecret
+          Value: !Ref Verifier
+        - Key: DuelPort
+          Value: !Ref GamePort
+      UserData:
+        Fn::Base64: |
+          <powershell>
+          # First boot only: run the current duel launcher from the project bucket at every boot. A failure stops the host.
+          $Root = 'C:\SwitchyardDuel'
+          New-Item -ItemType Directory -Force -Path $Root | Out-Null
+          Set-Content -LiteralPath "$Root\Run-Duel.ps1" -Value @'
+          $ErrorActionPreference = 'Stop'
+          try {
+              $Token = Invoke-RestMethod -Method Put -Uri 'http://169.254.169.254/latest/api/token' -Headers @{'X-aws-ec2-metadata-token-ttl-seconds' = '300'}
+              $Meta = @{'X-aws-ec2-metadata-token' = $Token}
+              $Bucket = Invoke-RestMethod -Headers $Meta -Uri 'http://169.254.169.254/latest/meta-data/tags/instance/DuelBucket'
+              $Prefix = Invoke-RestMethod -Headers $Meta -Uri 'http://169.254.169.254/latest/meta-data/tags/instance/DuelPrefix'
+              $Region = Invoke-RestMethod -Headers $Meta -Uri 'http://169.254.169.254/latest/meta-data/placement/region'
+              Read-S3Object -BucketName $Bucket -Key "$Prefix/host/Start-DuelServer.ps1" -File 'C:\SwitchyardDuel\Start-DuelServer.ps1' -Region $Region | Out-Null
+              & 'C:\SwitchyardDuel\Start-DuelServer.ps1'
+          } catch {
+              Add-Content -LiteralPath 'C:\SwitchyardDuel\host.log' -Value "$(Get-Date -Format o) bootstrap failed: $_"
+              & shutdown.exe /s /t 30 /c 'Switchyard duel bootstrap failed' /d p:0:0
+          }
+          '@
+          $Action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -ExecutionPolicy Bypass -File $Root\Run-Duel.ps1"
+          $Settings = New-ScheduledTaskSettingsSet -ExecutionTimeLimit ([TimeSpan]::Zero) -AllowStartIfOnBatteries
+          Register-ScheduledTask -TaskName 'SwitchyardDuel' -Action $Action -Trigger (New-ScheduledTaskTrigger -AtStartup) -Settings $Settings -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
+          Start-ScheduledTask -TaskName 'SwitchyardDuel'
+          </powershell>
+
+  DuelLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/switchyard/${AWS::StackName}/duel'
+      RetentionInDays: 14
+
+  DuelRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: DuelTickets
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ec2:DescribeInstances
+                Resource: '*'
+              - Effect: Allow
+                Action: [ec2:StartInstances, ec2:StopInstances]
+                Resource: !Sub 'arn:${AWS::Partition}:ec2:${AWS::Region}:${AWS::AccountId}:instance/${Host}'
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource:
+                  - !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/server.json'
+                  - !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/state/host.json'
+                  - !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/state/wakes.json'
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource:
+                  - !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/state/issued.json'
+                  - !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/deployments/canyon-duel/state/wakes.json'
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref Verifier
+              - Effect: Allow
+                Action: cognito-idp:AdminGetUser
+                Resource: !Sub 'arn:${AWS::Partition}:cognito-idp:${AWS::Region}:${AWS::AccountId}:userpool/${PilotUserPoolId}'
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !GetAtt DuelLogs.Arn
+
+  Duel:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.13
+      Handler: duel.handler
+      Code: lambda/
+      Role: !GetAtt DuelRole.Arn
+      Timeout: 15
+      MemorySize: 256
+      LoggingConfig:
+        LogGroup: !Ref DuelLogs
+      Environment:
+        Variables:
+          DUEL_INSTANCE: !Ref Host
+          DUEL_PORT: !Ref GamePort
+          DUEL_BUCKET: !Ref BucketName
+          DUEL_HOST_STATUS_KEY: deployments/canyon-duel/state/host.json
+          DUEL_ISSUED_KEY: deployments/canyon-duel/state/issued.json
+          DUEL_WAKES_KEY: deployments/canyon-duel/state/wakes.json
+          DUEL_BUILD_KEY: deployments/canyon-duel/server.json
+          DUEL_SECRET_ARN: !Ref Verifier
+          DUEL_USER_POOL: !Ref PilotUserPoolId
+
+  DuelIntegration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref PilotApiId
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !GetAtt Duel.Arn
+      PayloadFormatVersion: '2.0'
+
+  RequestTicket:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref PilotApiId
+      RouteKey: 'POST /duel/ticket'
+      Target: !Sub 'integrations/${DuelIntegration}'
+      AuthorizationType: JWT
+      AuthorizerId: !Ref PilotAuthorizerId
+      AuthorizationScopes: [aws.cognito.signin.user.admin]
+
+  AllowTicketInvocation:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Duel
+      Action: lambda:InvokeFunction
+      Principal: apigateway.amazonaws.com
+      SourceAccount: !Ref AWS::AccountId
+      SourceArn: !Sub 'arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${PilotApiId}/$default/POST/duel/ticket'
+
+  Watchdog:
+    Type: AWS::Events::Rule
+    Properties:
+      Description: Stop the Canyon duel host if it runs too long or stops reporting.
+      ScheduleExpression: rate(10 minutes)
+      Targets:
+        - Id: Duel
+          Arn: !GetAtt Duel.Arn
+
+  AllowWatchdog:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Duel
+      Action: lambda:InvokeFunction
+      Principal: events.amazonaws.com
+      SourceArn: !GetAtt Watchdog.Arn
+
+Outputs:
+  InstanceId:
+    Value: !Ref Host
+  DuelPrefix:
+    Value: !Sub 's3://${BucketName}/deployments/canyon-duel'

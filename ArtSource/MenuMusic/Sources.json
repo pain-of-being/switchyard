@@ -1,0 +1,53 @@
+{
+  "what": "Compressed originals of the two songs behind the menu soundtrack (Saved/MenuMusic/Render/HangarScore.wav), exactly as the artist's free download serves them.",
+  "artist": "Alexander Nakarada",
+  "artist_site": "https://creatorchords.com",
+  "how_the_free_download_works": "The 'Download song' button on each track page saves that page's own player file (the data-src of the track), recorded here as download_url. The pages were read on the retrieval date.",
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "artist_terms": "https://creatorchords.com/licensing-info/",
+    "summary": "Free use with attribution (credit text in ATTRIBUTION.md); the CC BY 4.0 terms also require saying that the music was modified. No extended license was bought."
+  },
+  "tracks": [
+    {
+      "title": "Metal Interlude",
+      "file": "Source/Metal_Interlude.mp3",
+      "page_url": "https://creatorchords.com/music/metal-interlude/",
+      "download_url": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Metal_Interlude.mp3",
+      "retrieved_utc": "2026-11-21T03:07:30Z",
+      "http_last_modified": "Thu, 14 Sep 2023 10:09:13 GMT",
+      "http_etag_md5": "440dd7c00cb74affa5bc8800e91371f8",
+      "format": "MP3 CBR 320 kb/s (LAME 3.99r), 44.1 kHz stereo, with 700x700 cover art",
+      "duration_s": 154.06,
+      "id3": {
+        "title": "Metal Interlude",
+        "artist": "Alexander Nakarada",
+        "album": "Creative Commons",
+        "date": "2017"
+      },
+      "page_note": "Dark metal at 151 BPM",
+      "bytes": 6263884,
+      "sha256": "851fb404a85e88c34da116b2ce0c524aeefabc14499eeadc7eb1540b35291ecc"
+    },
+    {
+      "title": "The Collapse",
+      "file": "Source/The_Collapse.mp3",
+      "page_url": "https://creatorchords.com/music/the-collapse/",
+      "download_url": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/The_Collapse.mp3",
+      "retrieved_utc": "2026-11-21T03:07:32Z",
+      "http_last_modified": "Wed, 01 Oct 2025 14:05:18 GMT",
+      "http_etag_md5": "5db95f38f441918b866221807916aa33",
+      "format": "MP3 CBR 320 kb/s, 44.1 kHz stereo",
+      "duration_s": 192.6,
+      "id3": {
+        "title": "The Collapse.mp3",
+        "artist": "Alexander Nakarada",
+        "comment": "90/180BPM - C# minor - high energy. Dark and powerful metal with melodic elements."
+      },
+      "page_note": "Powerful metal at 90 BPM",
+      "bytes": 7705112,
+      "sha256": "2a3c2d6d608d0dc8e30642fc63ec066066cf6d286346c28a88acb70194be0ef7"
+    }
+  ]
+}

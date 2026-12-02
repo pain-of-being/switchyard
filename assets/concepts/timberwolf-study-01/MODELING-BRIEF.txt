@@ -1,0 +1,123 @@
+TIMBER WOLF-STYLE ASSET STUDY 01
+November 18, 2026
+
+Deliverable status
+
+concept.png is AI-generated concept art, made with the built-in image-generation
+tool. It is a visual reference, not a 3D mesh, measured blueprint, collision asset,
+or verified reproduction of MWO geometry. GENERATION-PROMPT.txt records the exact
+prompt. No third-party model was downloaded or incorporated.
+
+The front, side, and three-quarter views have useful broad-form agreement but are
+not exact projections of one real mesh. In particular, missile-tube layouts and
+some panel/joint details vary. Resolve conflicts in one editable 3D model; do not
+trace each view independently and assume they agree. The generated armor and
+joint shapes are approximations. Do not label the result an exact MWO Timber Wolf.
+
+Owner preference
+
+Preserve a full 3D Timber Wolf-like silhouette and proportions, with the eventual
+goal of matching the chosen reference's hitboxes and internal geometry. Authoritative
+reference data and a specific reference version are still missing. Keep provisional
+choices explicit. Do not turn it into a flat asset or an unrelated humanoid robot.
+
+Recommended first modeling task
+
+Make a low-detail, editable Blender blockout: a model built from simple volumes
+that can be resized and articulated. Start with the missile pods, central cockpit
+projection, side torsos, weapon arms, pelvis, upper/lower legs, and feet. Match
+silhouette, depth, spacing, and stance before adding armor seams or textures.
+
+Keep the Blender source and generate GLB for portable inspection. Export to the
+selected engine's preferred pipeline only after the engine is chosen. The GLB
+preview must be checked for object transforms and hierarchy after re-import.
+Blender documents mesh, material, and animation export through glTF:
+https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html
+
+Parts to keep independently editable
+
+- chassis_root: origin at ground center between the feet.
+- pelvis: carries the leg assemblies and torso pivot.
+- torso_center: main structural body and projecting cockpit shell.
+- torso_left / torso_right: side body structures.
+- pod_left / pod_right: shoulder missile housings, attached to their side torso.
+- arm_left / arm_right: shoulder and weapon-arm assemblies.
+- thigh_left/right, shin_left/right, foot_left/right: rigid articulated leg pieces.
+- cockpit_glazing: separate material/object as useful for visibility and editing.
+- weapon modules: removable gun geometry with explicit muzzle transforms.
+
+Use the mech's own left/right, not the viewer's. Mechanical mesh pieces need not
+have independent health pools. A whole leg can share one damage region while
+containing several moving meshes. Shoulder pod damage routing to side torso is a
+proposed starting rule, not a verified MWO rule. Confirm it before implementation.
+
+A simple rigid-parts hierarchy is sufficient for the first blockout. If a skeletal
+rig is used, rigid armor should follow its assigned bones without rubbery bending.
+Locate pivots deliberately: torso yaw, shoulder aim, hip, knee, ankle. Demonstrate
+a torso turn and one leg step. Do not invent verified articulation limits.
+
+Damage and hit geometry
+
+Keep these separate from the visible model in their own collection/data:
+  head, center_torso, left_torso, right_torso,
+  left_arm, right_arm, left_leg, right_leg.
+
+This is a proposed set of stable damage IDs, not a completed geometry definition.
+Do not equate the entire large cockpit canopy with the head hitbox. The location
+and size of a head region must come from the agreed gameplay reference.
+If front/rear armor is supported, model its routing separately from mesh naming.
+
+For the provisional blockout, use simple boxes/convex volumes with clearly stated
+approximations. Do not automatically rebuild them when the visual mesh changes.
+Once reference geometry becomes available, replace or refine those volumes and
+record the change. Keep authored collision geometry authoritative during reskins.
+Do not claim exact geometry based on screenshots or this AI sheet alone.
+
+Parameterize and record
+
+- Overall height, body width/depth, and shoulder-pod spacing.
+- Cockpit projection, waist height, arm length, and limb proportions.
+- Torso/shoulder/hip/knee/ankle pivot positions.
+- Weapon attachment and muzzle transforms.
+- Rest pose, scene units, axis conventions, and collision-to-component mapping.
+
+Use an overall_height parameter and state its provisional value. No canonical
+height or exact dimensions are asserted in this brief. Keep measurements in one
+manifest and apply scale consistently to mesh, rig, attachments, and collision.
+
+Acceptance for the next asset iteration
+
+1. It is a volumetric model that can be inspected from any angle.
+2. Major components are independently editable; left/right naming is consistent.
+3. Torso twist and a leg step do not detach parts or visibly bend rigid armor.
+4. The silhouette and cockpit/pod proportions are reviewed from front/side/three-quarter.
+5. A debug view distinguishes visible meshes from weapon hit geometry.
+6. Test rays select the intended damage region, including near component borders.
+7. Deliver .blend, preview .glb, parameter/part manifest, and rendered review images.
+8. Explicitly list deviations from the selected reference and all provisional dimensions.
+
+Asset sourcing alternatives
+
+Existing model: inspect topology/polycount, separate parts, pivot placement, rig,
+UVs/textures, source format, and the asset's usage terms. A 3D-print STL usually
+needs substantial adaptation; it is not equivalent to an animated game asset.
+A model from the correct visual family can still have unsuitable collision geometry.
+
+An example existing Timber Wolf model for visual inspection (download permission,
+editable sources, rig quality, and suitability have not been verified):
+https://sketchfab.com/3d-models/classic-timberwolf-mad-cat-20a3dc0ced784a97ad6eeedbabf183c5
+
+An example modular game-asset listing to evaluate for reusable construction ideas,
+not a Timber Wolf match; the author advertises separate cockpit/arms/legs/hips,
+rigging, and animations. It is oriented toward Unreal. No purchase is recommended
+until engine choice and actual asset quality are checked:
+https://www.fab.com/listings/bf4dc862-a579-4d8d-9275-1a7a7ca81e6f
+
+Image-to-3D: an optional starting mesh, followed by editing, separation, rigging,
+and collision authoring. Meshy supports this workflow but notes that exact
+pre-specified dimensions and final hard-surface topology are not its strongest fit:
+https://docs.meshy.ai/en/webapp/image-to-3d
+https://help.meshy.ai/en/articles/16103158-when-is-meshy-the-right-tool-for-your-3d-workflow
+
+Recommended here: use the concept for appearance, build a controllable blockout
+for geometry, and add visual detail only after movement and hits feel right.

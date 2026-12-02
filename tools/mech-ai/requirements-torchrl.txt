@@ -1,0 +1,5 @@
+torch==2.15.0
+torchrl==0.15.0
+tensordict==0.15.6
+numpy==2.5.5
+scikit-learn==1.9.1

@@ -1,0 +1,44 @@
+drop_id,video_id,at_s,pilot,chassis_variant,displayed_health_pct,displayed_quantity,weapon,watch_url
+QKszl4S_pP0-A,QKszl4S_pP0,141,FunkyCat,EXE-PRIME,92,6,C-ER MED LASER,https://www.youtube.com/watch?v=QKszl4S_pP0&t=141s
+QKszl4S_pP0-A,QKszl4S_pP0,141,FunkyCat,EXE-PRIME,92,1,C-LRG PULSE LASER,https://www.youtube.com/watch?v=QKszl4S_pP0&t=141s
+QKszl4S_pP0-A,QKszl4S_pP0,141,FunkyCat,EXE-PRIME,92,1,C-HEAVY LRG LASER,https://www.youtube.com/watch?v=QKszl4S_pP0&t=141s
+ewkvzTj9Lj0-A,ewkvzTj9Lj0,107,Nick Drezary,SMN-C,81,2,C-ER PPC,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=107s
+ewkvzTj9Lj0-A,ewkvzTj9Lj0,151,RJF Volkodav,HMN-A,,3,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=151s
+ewkvzTj9Lj0-A,ewkvzTj9Lj0,151,RJF Volkodav,HMN-A,,1,C-STREAK SRM 6,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=151s
+ewkvzTj9Lj0-A,ewkvzTj9Lj0,200,L3golas,NTG-A,56,6,C-ER LRG LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=200s
+ewkvzTj9Lj0-A,ewkvzTj9Lj0,248,Igor Kozyrev,FS9-S,41,0,ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=248s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,444,Elysium911,SNV-1,100,6,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=444s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,444,Elysium911,SNV-1,100,2,C-LRG PULSE LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=444s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,487,Taras Kedyk,SNV-1,91,6,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=487s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,487,Taras Kedyk,SNV-1,91,2,C-LRG PULSE LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=487s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,638,Colonel ONeill,HBK-IIC-A,58,4,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=638s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,638,Colonel ONeill,HBK-IIC-A,58,1,C-HEAVY LRG LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=638s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,780,Igor Kozyrev,FS9-S,100,6,ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=780s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,845,Colonel ONeill,HBK-IIC-A,76,6,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=845s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,845,Colonel ONeill,HBK-IIC-A,76,2,C-HEAVY LRG LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=845s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,910,Lizzee,SNV-C,85,4,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=910s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,910,Lizzee,SNV-C,85,4,C-ER LRG LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=910s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,981,FunkyCat,SNV-C,80,6,C-ER LRG LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=981s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,1050,Zeleglok,SMN-D,,0,C-ER PPC,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=1050s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,1171,Colonel ONeill,HBK-IIC-A,,2,C-ER MED LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=1171s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,1171,Colonel ONeill,HBK-IIC-A,,1,C-HEAVY LRG LASER,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=1171s
+-d3ebq_eZAc-B,-d3ebq_eZAc,1250,Nick Drezary,LBK-C,79,5,C-ER MED LASER,https://www.youtube.com/watch?v=-d3ebq_eZAc&t=1250s
+-d3ebq_eZAc-B,-d3ebq_eZAc,1250,Nick Drezary,LBK-C,79,1,C-LRG PULSE LASER,https://www.youtube.com/watch?v=-d3ebq_eZAc&t=1250s
+-d3ebq_eZAc-B,-d3ebq_eZAc,1335,Nick Drezary,LBK-C,,3,C-ER MED LASER,https://www.youtube.com/watch?v=-d3ebq_eZAc&t=1335s
+-d3ebq_eZAc-B,-d3ebq_eZAc,1335,Nick Drezary,LBK-C,,0,C-LRG PULSE LASER,https://www.youtube.com/watch?v=-d3ebq_eZAc&t=1335s
+lnsyQ98HvDk-A,lnsyQ98HvDk,1072,Celyth,HMN-P,98,2,C-ER LRG LASER,https://www.youtube.com/watch?v=lnsyQ98HvDk&t=1072s
+lnsyQ98HvDk-A,lnsyQ98HvDk,1072,Celyth,HMN-P,98,6,C-STREAK SRM 4,https://www.youtube.com/watch?v=lnsyQ98HvDk&t=1072s
+lnsyQ98HvDk-A,lnsyQ98HvDk,1245,Celyth,HMN-P,,0,C-ER LRG LASER,https://www.youtube.com/watch?v=lnsyQ98HvDk&t=1245s
+m77EtYwKNs8-A,m77EtYwKNs8,478,KIPPERS,SMN-F(L),88,2,C-ER PPC,https://www.youtube.com/watch?v=m77EtYwKNs8&t=478s
+m77EtYwKNs8-A,m77EtYwKNs8,658,kaffeangst,HBK-IIC-B,,2,C-ER LRG LASER,https://www.youtube.com/watch?v=m77EtYwKNs8&t=658s
+m77EtYwKNs8-A,m77EtYwKNs8,658,kaffeangst,HBK-IIC-B,,2,C-STREAK SRM 4,https://www.youtube.com/watch?v=m77EtYwKNs8&t=658s
+m77EtYwKNs8-A,m77EtYwKNs8,726,Pilot-OZ-01,BLR-2C,47,0,ER LARGE LASER,https://www.youtube.com/watch?v=m77EtYwKNs8&t=726s
+dS7lQuyk51g-A,dS7lQuyk51g,2391,KhanBhackeD,DV-FR,96,6,STREAK SRM 4,https://www.youtube.com/watch?v=dS7lQuyk51g&t=2391s
+Dp1sTaPRPXo-A,Dp1sTaPRPXo,3550,kjubert,BAS-A,100,3,C-ULTRA AC/5,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=3550s
+Dp1sTaPRPXo-A,Dp1sTaPRPXo,3550,kjubert,BAS-A,100,1,C-ULTRA AC/10,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=3550s
+Dp1sTaPRPXo-B,Dp1sTaPRPXo,12218,SlippnGriff,JVN-11A,100,7,MEDIUM LASER,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=12218s
+Dp1sTaPRPXo-B,Dp1sTaPRPXo,12311,Rickrom,ANH-1P,,5,ER LARGE LASER,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=12311s
+Dp1sTaPRPXo-C,Dp1sTaPRPXo,20912,TheMagician,VGL-3,100,3,C-ER PPC,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=20912s
+Dp1sTaPRPXo-C,Dp1sTaPRPXo,21005,TheMagician,VGL-3,70,3,C-ER PPC,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=21005s
+CClU-wYSjcM-A,CClU-wYSjcM,709,Poly Cat,ACH-PRIME(I),81,5,C-SML PULSE LASER,https://www.youtube.com/watch?v=CClU-wYSjcM&t=709s
+CClU-wYSjcM-A,CClU-wYSjcM,709,Poly Cat,ACH-PRIME(I),81,1,C-NARC,https://www.youtube.com/watch?v=CClU-wYSjcM&t=709s

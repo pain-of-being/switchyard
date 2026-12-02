@@ -1,0 +1,31 @@
+split,video_id,start_s,end_s,subject,companion,established_lane,closes,interpretation
+train,ewkvzTj9Lj0,543,581,RJFS lights,1,,1,The engagement shifts to the bend. Two Arctic Cheetahs fall early. At 561–593 the cast says both lights entered before the rest of RJFS had a line through the bend.
+train,ewkvzTj9Lj0,581,638,EON,1,,1,Blue markers close around the red units in the lower fight. The kill feed moves in blue's favor. The cast credits EON with punishing the staggered entry.
+train,-d3ebq_eZAc,145,202,both sides,,1,0,Beams cross the space between separated rock positions before the groups meet in the basin.
+train,-d3ebq_eZAc,202,249,main groups,1,,1,A separated engagement becomes a close fight at the base of the formations.
+train,WX6JwRNrEoI,1728,1854,both sides,,1,0,Team markers occupy separate ridges and fire crosses the gap.
+train,m77EtYwKNs8,478,601,both sides,,1,0,An Oz Summoner shows two ER PPCs. Beams continue across the river with pilots on distinct elevations.
+train,m77EtYwKNs8,690,726,RJFS light pair,1,,1,Two lights converge on a remaining opponent during cleanup. The cast identifies both Cheetahs going after the same target.
+train,dS7lQuyk51g,2350,2443,main groups,1,,1,Blue pilots cluster on one side and contact develops near Theta as the teams close.
+train,Dp1sTaPRPXo,3550,3665,MJ12 and EON,1,,1,Blue markers start spread out. The opposing groups converge through the middle.
+train,Dp1sTaPRPXo,12218,12440,both sides,,1,0,Ranged fire crosses the high ground above the basin. A selected Annihilator shows five ER large lasers.
+heldout,gEE5YLAFhiQ,1816,1863,JGx,1,,1,Blue pilots move together around the bridge approach while red fire crosses from the opposite bank.
+heldout,aM2tv6kwpsw,779,885,both groups,,1,0,The teams continue trading from separated positions late in the drop. Blue eventually wins 750–598.
+heldout,gQHyJQVFL3A,804,859,main groups,1,,1,Multiple pilots close into contact along the same approach.
+heldout,x8xEc_b3DHI,2978,3054,approaching group,1,,1,Several markers close toward the objective platform after ranged contact.
+train,1ywd6JI0dj8,155,170,Enforcer pilot,,1,0,The pilot works the right-hand rock edge. The target is exposed to the reticle and the pilot fires at 164. The view then shifts back to the rock.
+train,YDvKNgu-ds0,120,144,MJ12 recording,1,,1,A friendly mech is ahead in the narrow lane at 120–138. The sight clears the rock and an enemy is visible at 144.
+train,QKszl4S_pP0,60,74,EON forward pair,1,,1,Executioner and Hunchback move up to the first spire together.
+train,QKszl4S_pP0,97,109,EON Executioner,,1,0,Trades across the existing crest lane with a short jump.
+train,QKszl4S_pP0,125,144,228 low pair,1,,1,Hunchback and Supernova advance along the low approach.
+train,QKszl4S_pP0,142,152,EON Night Gyr,,1,0,Fires downhill at the low approach from the elevated position.
+train,QKszl4S_pP0,188,201,228 Arctic Cheetah,,,0,Breaks away during contact with the Wolfhounds.
+train,QKszl4S_pP0,205,220,EON Executioner,,0,1,Closes around the rock toward the Night Gyr.
+train,QKszl4S_pP0,250,266,EON corner group,1,,1,Several EON pilots move up on the same side of the corner.
+train,QKszl4S_pP0,287,296,228 light pair,1,,1,Two lights approach the red Supernova.
+heldout,G-yzk7CuirM,33,50,JGx hill group,1,1,0,Four pilots set up on the hill and trade long laser fire.
+heldout,G-yzk7CuirM,65,94,RJFS Arctic Cheetah,,,1,Leaves the radio tower side and moves toward the back of the formation.
+heldout,G-yzk7CuirM,162,183,JGx hill group,1,1,0,Under crossfire the group drops back down toward the corner.
+heldout,G-yzk7CuirM,200,217,RJFS Supernova,,1,0,Fires repeatedly through the rock gap at the light mech.
+heldout,G-yzk7CuirM,218,242,JGx corner group,1,,1,Several blue pilots cross the corner together into the red Summoner's position.
+heldout,G-yzk7CuirM,252,265,RJFS Arctic Cheetah,0,,1,The light closes on the second Supernova after engaging the first.

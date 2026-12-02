@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+export PATH="$HOME/.local/bin:$PATH"
+if [[ -f "$HOME/.config/cook/env.sh" ]]; then
+  # shellcheck disable=SC1091
+  . "$HOME/.config/cook/env.sh"
+fi
+# nvm is a user shell function; load it for Windows -> WSL noninteractive launches.
+if [[ -s "$HOME/.nvm/nvm.sh" ]]; then
+  export NVM_DIR="$HOME/.nvm"
+  set +u
+  # shellcheck disable=SC1091
+  . "$NVM_DIR/nvm.sh"
+  set -u
+fi
+exec bash "$HOME/.local/share/cook/codex-claude-collab.sh" "$@"

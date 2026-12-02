@@ -1,0 +1,505 @@
+{
+  "client": "1.4.139.0",
+  "levels": [
+    {
+      "id": "alpinepeaks",
+      "name": "Alpine Peaks",
+      "kind": "combat",
+      "level_sha256": "f36a622cceee98073289cf16820c1ad2c1888df322bb359c954df3ae41705b9a",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "badlands",
+      "name": "Sulfurous Rift",
+      "kind": "combat",
+      "level_sha256": "1379604e5981dfb605b64be1e059976e297769bdd86e00225feb5dbcd212845c",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "bismuth",
+      "name": "Grim Plexus",
+      "kind": "combat",
+      "level_sha256": "2511a290f44b08cc3a68995e7b34c2690c4b2c019bd1f3b8d8cb73a67d196db6",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "canyonnetwork",
+      "name": "Canyon Network",
+      "kind": "combat",
+      "level_sha256": "d015fa54f2c7b414ab320047d1591f007a1647679929cb115da252a958320895",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "causticvalley",
+      "name": "Caustic Valley",
+      "kind": "combat",
+      "level_sha256": "fe47441c3bc3c11d77b9fb3f67b741deedf09299d637b2fcb6bd29f48cf6f1f3",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "crystals",
+      "name": "Grim Portico",
+      "kind": "combat",
+      "level_sha256": "4351f2045db327bb627bdb392f095b7caf35562666fe4a4242afba88ec0c8225",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "forestcolony",
+      "name": "Forest Colony",
+      "kind": "combat",
+      "level_sha256": "b9ebad3e168c786b62fea437d77af87866aaedf72a1082497b22f3b5020a4971",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "frost",
+      "name": "Boreal Vault",
+      "kind": "combat",
+      "level_sha256": "ad4e952cb6c76ac8e303bb72c50fb7e7a5f31d82a85630decda79d593d480e2c",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "frozencity",
+      "name": "Frozen City",
+      "kind": "combat",
+      "level_sha256": "27bec5c53f81a7af4c4bb7c189f04f62f5903453ce55d565247f617cb27438a3",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 28,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "frozencity_night",
+      "name": "Frozen City Night",
+      "kind": "combat",
+      "level_sha256": "4a76fd8840c66e771f1c79a1148f7daf7eac5217e38fd19d6e1ddb31a499d980",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "gorge",
+      "name": "Hellebore Springs",
+      "kind": "combat",
+      "level_sha256": "78e106d83a567e9f42750f6c8b72fa5c0d71c830b6a151de1fb63f7804cab2d1",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 10
+    },
+    {
+      "id": "islandmetropolis",
+      "name": "Crimson Strait",
+      "kind": "combat",
+      "level_sha256": "eebf0cd381efc08c30e6934fc04656bfbc1054cf19b4c37faec2a016b4654d19",
+      "terrain_samples": 1024,
+      "sample_spacing_m": 4,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "lavaworld",
+      "name": "Terra Therma",
+      "kind": "combat",
+      "level_sha256": "e9b266b8f3bf2de2ea62a4d3a5063091785df2569e1940de414e9bc238704a17",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "lobby",
+      "name": "Lobby",
+      "kind": "lobby / hangar",
+      "level_sha256": "c5ec4ef6f18ee3c2baeabf2aadabfccc32e85e76860dffffcb71122fd2c7e7e0",
+      "terrain_samples": 128,
+      "sample_spacing_m": 1,
+      "has_cover": true,
+      "has_chart": false,
+      "spawn_layers": {},
+      "testing_targets": 0
+    },
+    {
+      "id": "mechfactory",
+      "name": "The Mining Collective",
+      "kind": "combat",
+      "level_sha256": "239d76e8f8865d7046f82c872ad4f08c277557c1fb82711b73fa4b51fcacb8cd",
+      "terrain_samples": 1024,
+      "sample_spacing_m": 4,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "mechlab",
+      "name": "Mechlab",
+      "kind": "lobby / hangar",
+      "level_sha256": "f4d9f2fd7ea2eda22b01a5f36352031ef86e9e8ba9515843023306b9f959c5f0",
+      "terrain_samples": 128,
+      "sample_spacing_m": 1,
+      "has_cover": false,
+      "has_chart": false,
+      "spawn_layers": {
+        "main": 1
+      },
+      "testing_targets": 0
+    },
+    {
+      "id": "moonbase",
+      "name": "HPG Manifold",
+      "kind": "combat",
+      "level_sha256": "e1fcd6ef4a6aee753040e99dd0c0b7dd24464f40b22ff7e5f761de7eb7d7ffcd",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "incursion": 24,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "mountain",
+      "name": "Emerald Taiga",
+      "kind": "combat",
+      "level_sha256": "e6f856b85a53550ff4617a2feedb6c1e4d7ab82368f02e2b54e40c44c5490dcf",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "polarhighlands",
+      "name": "Polar Highlands",
+      "kind": "combat",
+      "level_sha256": "454df3f467b6a0c313a382c959252eb7ce83882b7989afa8a2a732b2482ff1ab",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "private_1v1_a",
+      "name": "1v1 Steiner Coliseum",
+      "kind": "private arena",
+      "level_sha256": "5b9bb5be80f43d43f10a58b27ebf994c4a21c6b9e384613e844ff6d1753a857e",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 1,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {},
+      "testing_targets": 0
+    },
+    {
+      "id": "private_2v2_a",
+      "name": "2v2 Test",
+      "kind": "private test",
+      "level_sha256": "f254c8cc7025d2e0adf369c95f783ebcf453e78821ab0bb4563fccb2d130df7b",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 1,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24
+      },
+      "testing_targets": 0
+    },
+    {
+      "id": "private_4v4_a",
+      "name": "4v4 Test A",
+      "kind": "private test",
+      "level_sha256": "89526fc6e5ce54c5ebead765f49d7a979b6eba6907fda264f28246fb69d90202",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24
+      },
+      "testing_targets": 0
+    },
+    {
+      "id": "private_ffa8p_a",
+      "name": "4v4 Test B",
+      "kind": "private test",
+      "level_sha256": "7b5a3ead1a6af4941e597480a4a988d6faee88761d3bc042bcc77239ea1419ce",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24
+      },
+      "testing_targets": 0
+    },
+    {
+      "id": "rivercity",
+      "name": "River City",
+      "kind": "combat",
+      "level_sha256": "c23624fc3b6e7aee86c41924b6f98704d5f96ba3c1be342ba5a403136e2050e8",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "rivercity_tutorial",
+      "name": "MechWarrior Academy",
+      "kind": "tutorial / academy",
+      "level_sha256": "3140661821e0355bf3fbf1783fddeb5dd97392113a9550fba540dc56da10c990",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "academy": 5,
+        "main": 1
+      },
+      "testing_targets": 0
+    },
+    {
+      "id": "spacebase",
+      "name": "Vitric Forge",
+      "kind": "combat",
+      "level_sha256": "14c231d586c88c1b87fc2d13f2147f3773cdd6c47b155458b60fb4d2d8d64779",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "main": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "terraceswamp",
+      "name": "Viridian Bog",
+      "kind": "combat",
+      "level_sha256": "6a1d086ef3c5cdeb110207b3681db3c793daf87336d0411ebde0db617c1a81ad",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "tourmalinedesert",
+      "name": "Tourmaline Desert",
+      "kind": "combat",
+      "level_sha256": "62298d20050e398f8403efc3498b7f9c1da66fbefcfea0e487d5d0de787b36fd",
+      "terrain_samples": 4096,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": true,
+      "spawn_layers": {
+        "assault": 24,
+        "conquest": 24,
+        "domination": 24,
+        "escort": 24,
+        "incursion": 24,
+        "scouting": 8,
+        "skirmish": 24,
+        "traininggrounds": 1
+      },
+      "testing_targets": 8
+    },
+    {
+      "id": "tutorial_forestcolony",
+      "name": "Forest Colony",
+      "kind": "tutorial / academy",
+      "level_sha256": "62f77258f239dfadd7fd1c17e2a962fb8702f8eab65fa4982f8549cfc20e61b0",
+      "terrain_samples": 2048,
+      "sample_spacing_m": 2,
+      "has_cover": true,
+      "has_chart": false,
+      "spawn_layers": {
+        "main": 1
+      },
+      "testing_targets": 0
+    }
+  ]
+}

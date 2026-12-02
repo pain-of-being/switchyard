@@ -1,0 +1,15 @@
+split,video_id,start_s,end_s,subject,companion,established_lane,closes,interpretation
+train,QKszl4S_pP0,60,74,EON forward pair,1,,1,Executioner and Hunchback move up to the first spire together.
+train,QKszl4S_pP0,97,109,EON Executioner,,1,0,Trades across the existing crest lane with a short jump.
+train,QKszl4S_pP0,125,144,228 low pair,1,,1,Hunchback and Supernova advance along the low approach.
+train,QKszl4S_pP0,142,152,EON Night Gyr,,1,0,Fires downhill at the low approach from the elevated position.
+train,QKszl4S_pP0,188,201,228 Arctic Cheetah,,,0,Breaks away during contact with the Wolfhounds.
+train,QKszl4S_pP0,205,220,EON Executioner,,0,1,Closes around the rock toward the Night Gyr.
+train,QKszl4S_pP0,250,266,EON corner group,1,,1,Several EON pilots move up on the same side of the corner.
+train,QKszl4S_pP0,287,296,228 light pair,1,,1,Two lights approach the red Supernova.
+heldout,G-yzk7CuirM,33,50,JGx hill group,1,1,0,Four pilots set up on the hill and trade long laser fire.
+heldout,G-yzk7CuirM,65,94,RJFS Arctic Cheetah,,,1,Leaves the radio tower side and moves toward the back of the formation.
+heldout,G-yzk7CuirM,162,183,JGx hill group,1,1,0,Under crossfire the group drops back down toward the corner.
+heldout,G-yzk7CuirM,200,217,RJFS Supernova,,1,0,Fires repeatedly through the rock gap at the light mech.
+heldout,G-yzk7CuirM,218,242,JGx corner group,1,,1,Several blue pilots cross the corner together into the red Summoner's position.
+heldout,G-yzk7CuirM,252,265,RJFS Arctic Cheetah,0,,1,The light closes on the second Supernova after engaging the first.

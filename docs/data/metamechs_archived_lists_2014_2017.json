@@ -1,0 +1,6755 @@
+{
+  "source": "Internet Archive Wayback Machine snapshots of GMan129 MetaMechs.com (Sep 2014 & Jan-Mar 2017)",
+  "meta_tier_list_mar_2017": [
+    {
+      "tier": "Tier 1 High",
+      "label": "Dakka Kodiak KDK-3",
+      "mech_id": 408,
+      "mech": {
+        "id": 408,
+        "name": "kdk-3",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=408&l=7aa2092fe4cfbf27ddad5adb52dc9e1dda85839f"
+    },
+    {
+      "tier": "Tier 1 High",
+      "label": "Gauss & ER PPC Kodiak KDK-3",
+      "mech_id": 408,
+      "mech": {
+        "id": 408,
+        "name": "kdk-3",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=408&l=bc071ff0316dd0ea0b872e822c4d96cac5bdd684"
+    },
+    {
+      "tier": "Tier 1 High",
+      "label": "PPFLDakka Marauder IIC",
+      "mech_id": 495,
+      "mech": {
+        "id": 495,
+        "name": "mad-iic-a",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=495&l=92e1218baf55a2c86e37f1e3d7c109afa4d385a5"
+    },
+    {
+      "tier": "Tier 1 High",
+      "label": "Poptart Night Gyr",
+      "mech_id": 442,
+      "mech": {
+        "id": 442,
+        "name": "ntg-prime",
+        "chassis": "nightgyr",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=442&l=696cb692026f8e099821a69599327a76960407ab"
+    },
+    {
+      "tier": "Tier 1 High",
+      "label": "Poptart Timber Wolf TBR-Prime/A/C/D",
+      "mech_id": 163,
+      "mech": {
+        "id": 163,
+        "name": "tbr-prime",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=163&l=1052ffb9936b223e2a0ee02b0dda840a2f16b9d4"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Large Pulse Battlemaster BLR-2C",
+      "mech_id": 310,
+      "mech": {
+        "id": 310,
+        "name": "blr-2c",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=310&l=118cd4700cb76d3d369113f24244c85c8cfbf6f8"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Laser Vomit Battlemaster BLR-1G",
+      "mech_id": 118,
+      "mech": {
+        "id": 118,
+        "name": "blr-1g",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=118&l=49f3ab0e209d75c04c1df0a3f650e3c9d2382392"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Dakka & PPC Warhammer WHM-6R",
+      "mech_id": 382,
+      "mech": {
+        "id": 382,
+        "name": "whm-6r",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=382&l=76f10c4976eebb1d86d1af3781e0438860981d21"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Dakka Warhammer Black Widow",
+      "mech_id": 385,
+      "mech": {
+        "id": 385,
+        "name": "whm-bw",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=385&l=b5a5f3dbd32509ac4a19f0aec3c672dadd077a46"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Dakka Night Gyr",
+      "mech_id": 442,
+      "mech": {
+        "id": 442,
+        "name": "ntg-prime",
+        "chassis": "nightgyr",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=442&l=fbf03c940113def3eb7a8b2300262e499608e208"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "ER PPC Summoner",
+      "mech_id": 189,
+      "mech": {
+        "id": 189,
+        "name": "smn-d",
+        "chassis": "summoner",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=189&l=9dbabda6d864ee49dbd3eaae5d9e38974b08576c"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "ER PPC Hunchback IIC HBK-IIC-A",
+      "mech_id": 368,
+      "mech": {
+        "id": 368,
+        "name": "hbk-iic-a",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=368&l=45e0b62c86dd667978385931fc3340451f0996bc"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Gauss & PPCs Supernova SNV-BR",
+      "mech_id": 513,
+      "mech": {
+        "id": 513,
+        "name": "snv-br",
+        "chassis": "supernova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=513&l=b20e144ae2575f83e97bd9237350401a0ba6c8b0"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Gauss Vomit Timber Wolf TBR-S",
+      "mech_id": 165,
+      "mech": {
+        "id": 165,
+        "name": "tbr-s",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=165&l=e2abe09060fa70971bac3a99ca9ddd6a9c56a8e5"
+    },
+    {
+      "tier": "Tier 1 Low",
+      "label": "Laser Vomit Timber Wolf TBR-A/C/D",
+      "mech_id": 309,
+      "mech": {
+        "id": 309,
+        "name": "tbr-a",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=309&l=7a4c8aea8bca00a22a76d49b1dabf32f60c09a9b"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "UAC/5s Dire Wolf",
+      "mech_id": 171,
+      "mech": {
+        "id": 171,
+        "name": "dwf-prime",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=171&l=8e79cb33d95bd7ae896b0beee0b92527aaefbaea"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "UAC/10 Hunchback IIC HBK-IIC",
+      "mech_id": 367,
+      "mech": {
+        "id": 367,
+        "name": "hbk-iic",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=367&l=b392f1ca345865b62d73eefca90175227d824377"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Dakka Mauler",
+      "mech_id": 326,
+      "mech": {
+        "id": 326,
+        "name": "mal-mx90",
+        "chassis": "mauler",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=326&l=1e931011526215abfe8f278b625fc9c38ebab8dd"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "UAC/5 Hunchback IIC HBK-IIC",
+      "mech_id": 367,
+      "mech": {
+        "id": 367,
+        "name": "hbk-iic",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=367&l=82cadef7bc2ea60ee5afc14479862718bbbd7992"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Brawler Kodiak Spirit Bear",
+      "mech_id": 411,
+      "mech": {
+        "id": 411,
+        "name": "kdk-sb",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=411&l=3a745493e4f22ae3ca11f13da93b28664b14c496"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Dakka & PPC Marauder",
+      "mech_id": 345,
+      "mech": {
+        "id": 345,
+        "name": "mad-3r",
+        "chassis": "marauder",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=345&l=07e8960ad54e05004c16d9c6180e7c0162273b8e"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Laser Vomit Warhammer WHM-6D",
+      "mech_id": 383,
+      "mech": {
+        "id": 383,
+        "name": "whm-6d",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=383&l=a74f7bbe18b9366c07a7646e521b4322bd3caec9"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Large Laser Grasshopper GHR-5P",
+      "mech_id": 314,
+      "mech": {
+        "id": 314,
+        "name": "ghr-5p",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=314&l=db9d90d855f9359a2b84d1c42dcdd87b52304dbb"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Laser Vomit Grasshopper GHR-5H",
+      "mech_id": 254,
+      "mech": {
+        "id": 254,
+        "name": "ghr-5h",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=254&l=18cbf59836776c3ddc22606fb608438e270b940d"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "Laser Vomit Hunchback IIC HBK-IIC-A",
+      "mech_id": 368,
+      "mech": {
+        "id": 368,
+        "name": "hbk-iic-a",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=368&l=3f620e899a1991120891a0d6da5cb4d13bd4def5"
+    },
+    {
+      "tier": "Tier 2 High",
+      "label": "ER PPC Nova",
+      "mech_id": 267,
+      "mech": {
+        "id": 267,
+        "name": "nva-a",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=267&l=cc76e42b349fad6c39cd68ef0cc4f8c0c3064881"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "UAC/5 Cyclops",
+      "mech_id": 439,
+      "mech": {
+        "id": 439,
+        "name": "cp-s",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=439&l=cd8b6d78cacdf046961c47d55cd216fff8295b7a"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "ER PPCs Warhawk",
+      "mech_id": 191,
+      "mech": {
+        "id": 191,
+        "name": "whk-prime",
+        "chassis": "warhawk",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=191&l=c26482c9e6eedd942250e52552124937241c595d"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Small Pulse Nova",
+      "mech_id": 180,
+      "mech": {
+        "id": 180,
+        "name": "nva-b",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=180&l=3d4e77c080d934f90e06e5a4f2013fe41fe5b156"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Gauss Vomit Dire Wolf DWF-W",
+      "mech_id": 303,
+      "mech": {
+        "id": 303,
+        "name": "dwf-w",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=303&l=47099d8b3149fe39887f395ac91969c1e3ce1cc7"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Large Pulse Banshee",
+      "mech_id": 145,
+      "mech": {
+        "id": 145,
+        "name": "bnc-3m",
+        "chassis": "banshee",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=145&l=70481bd86ce6c47aaa47671c48edcbf5feefee29"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Laser Vomit Black Knight",
+      "mech_id": 323,
+      "mech": {
+        "id": 323,
+        "name": "bl-7-knt-l",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=323&l=4841abad699c652d446262953e39ba32bc86288b"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "UAC/5 Jagermech",
+      "mech_id": 65,
+      "mech": {
+        "id": 65,
+        "name": "jm6-dd",
+        "chassis": "jagermech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=65&l=9395a6fd0142f3b63fc8a7b169ce014ecec887e0"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "SRM6 Griffin",
+      "mech_id": 300,
+      "mech": {
+        "id": 300,
+        "name": "grf-2n",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=300&l=958665f58d427b34d2458f5670a4f7257db47807"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Dakka King Crab",
+      "mech_id": 238,
+      "mech": {
+        "id": 238,
+        "name": "kgc-000",
+        "chassis": "kingcrab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=238&l=20e2eaea8ff2b416e97a64dc54c13414dc245207"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Laser Vomit Catapult Jester",
+      "mech_id": 121,
+      "mech": {
+        "id": 121,
+        "name": "cplt-j",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=121&l=6b79465b64c289532978b1b9dd9830087d4b7f29"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Small Pulse Arctic Cheetah",
+      "mech_id": 291,
+      "mech": {
+        "id": 291,
+        "name": "ach-prime",
+        "chassis": "arcticcheetah",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=291&l=2dbb0cd2c06b90a0ff9b849dacba0f2d212ab85c"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Large Pulse Spider",
+      "mech_id": 53,
+      "mech": {
+        "id": 53,
+        "name": "sdr-5k",
+        "chassis": "spider",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=53&l=be5352f2671ca7d0f48a3447600d785d9640711d"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Large Pulse Thunderbolt",
+      "mech_id": 116,
+      "mech": {
+        "id": 116,
+        "name": "tdr-9se",
+        "chassis": "thunderbolt",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=116&l=353d27d557730bd03e67032d1c8b8d66b679af74"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Brawler Bushwacker",
+      "mech_id": 504,
+      "mech": {
+        "id": 504,
+        "name": "bsw-p1",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=504&l=1fc7c3a190018f77e5afd097289f4969889e61d4"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Poptart Huntsman",
+      "mech_id": 457,
+      "mech": {
+        "id": 457,
+        "name": "hmn-prime",
+        "chassis": "huntsman",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=457&l=a05113ebd1f3f5ef0d7879ba5718e41b652a34dd"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "ER Med Jenner IIC JR7-IIC-A",
+      "mech_id": 365,
+      "mech": {
+        "id": 365,
+        "name": "jr7-iic-a",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=365&l=74db2c85bc4531b01711c7384196327e26188ce1"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Splat Jenner IIC JR7-IIC",
+      "mech_id": 362,
+      "mech": {
+        "id": 362,
+        "name": "jr7-iic",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=362&l=ece4aa05dcd8b71e1437350e420413a297240b7b"
+    },
+    {
+      "tier": "Tier 2 Low",
+      "label": "Med Laser Locust",
+      "mech_id": 151,
+      "mech": {
+        "id": 151,
+        "name": "lct-1e",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=151&l=d332c75508b5aee4d6674ec62bad2bef0e3d9a3b"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Brawler Atlas",
+      "mech_id": 241,
+      "mech": {
+        "id": 241,
+        "name": "as7-s-std",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=241&l=88246134af40d9d418047404d577694a74e92aba"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Dakka Vomit Cataphract",
+      "mech_id": 40,
+      "mech": {
+        "id": 40,
+        "name": "ctf-3d",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=40&l=dd1d6d1e8394d382a12c6cf7829c838f89e5609c"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "UAC/5 Shadow Hawk",
+      "mech_id": 112,
+      "mech": {
+        "id": 112,
+        "name": "shd-5m",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=112&l=038626ee4e5a9fa8b4cdc527058d774b08aea016"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Laser Vomit Enforcer",
+      "mech_id": 249,
+      "mech": {
+        "id": 249,
+        "name": "enf-4r",
+        "chassis": "enforcer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=249&l=f26f601101a6a0b9d78a7d6367fa2089f2747462"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Small Pulse Jenner IIC JR7-IIC-A",
+      "mech_id": 365,
+      "mech": {
+        "id": 365,
+        "name": "jr7-iic-a",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=365&l=d2aabcb234bbcbc040315500e0acbc41e7e7e127"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Dakka Vomit Highlander",
+      "mech_id": 301,
+      "mech": {
+        "id": 301,
+        "name": "hgn-732b",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=301&l=302b7bd2ded8a517373d522fc39791c178846c52"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Large Laser Stalker",
+      "mech_id": 49,
+      "mech": {
+        "id": 49,
+        "name": "stk-4n",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=49&l=f96f24d8fe2718080d11d7d500fdf069919a9d58"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "ER PPC Linebacker",
+      "mech_id": 470,
+      "mech": {
+        "id": 470,
+        "name": "lbk-prime",
+        "chassis": "linebacker",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=470&l=257d0e7be34fb9a6e7f2976e51b9f8f1f1935ff3"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Brawler Jenner Oxide",
+      "mech_id": 123,
+      "mech": {
+        "id": 123,
+        "name": "jr7-o",
+        "chassis": "jenner",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=123&l=1f6ef956408b7e95dca77cbba50300f2eb6f7a8b"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "PPC Awesome",
+      "mech_id": 14,
+      "mech": {
+        "id": 14,
+        "name": "aws-8q",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=14&l=fdbe1f69f616d5fdd1d623131a1b9da2d51b4b8d"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Gauss Vomit Ebon Jaguar",
+      "mech_id": 280,
+      "mech": {
+        "id": 280,
+        "name": "ebj-prime",
+        "chassis": "ebonjaguar",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=280&l=4ee067e12a284ed701fedcd7ec4573b12715fe93"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Laser Vomit Hellbringer",
+      "mech_id": 230,
+      "mech": {
+        "id": 230,
+        "name": "hbr-prime",
+        "chassis": "hellbringer",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=230&l=99abbb104c02f5e6754e694525775e53b2ad62f5"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Laser Vomit Stormcrow",
+      "mech_id": 183,
+      "mech": {
+        "id": 183,
+        "name": "scr-prime",
+        "chassis": "stormcrow",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=183&l=d119a7f3590b0ddb8ed99bdb5af12e9715a6d68e"
+    },
+    {
+      "tier": "Tier 3 High",
+      "label": "Laser Skirmisher Blackjack BJ-1X",
+      "mech_id": 79,
+      "mech": {
+        "id": 79,
+        "name": "bj-1x",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=79&l=aef58e3eb8b56f6a2d1476d103a030309d3a6902"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Dakka Vomit Highlander IIC",
+      "mech_id": 380,
+      "mech": {
+        "id": 380,
+        "name": "hgn-iic-c",
+        "chassis": "highlanderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=380&l=93e85f51270fdbd3cd951929da1248a1fb05fc12"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Gauss Vomit Warhawk",
+      "mech_id": 271,
+      "mech": {
+        "id": 271,
+        "name": "whk-c",
+        "chassis": "warhawk",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=271&l=386b98ac1c3b3f0b00f337f2e4dc455b07fdf359"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Dakka Vomit Orion",
+      "mech_id": 100,
+      "mech": {
+        "id": 100,
+        "name": "on1-v",
+        "chassis": "orion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=100&l=3baed752de834204fed36e042c3a479ca431b771"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "SPlat Summoner",
+      "mech_id": 189,
+      "mech": {
+        "id": 189,
+        "name": "smn-d",
+        "chassis": "summoner",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=189&l=94d5607c3e1b12e3c327fd8dd3f4c0175183626e"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Splat Catapult CPLT-A1",
+      "mech_id": 13,
+      "mech": {
+        "id": 13,
+        "name": "cplt-a1",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=13&l=7fa6b268564e64c249b3a81aad492025ef449ced"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Large Laser Quickdraw",
+      "mech_id": 84,
+      "mech": {
+        "id": 84,
+        "name": "qkd-5k",
+        "chassis": "quickdraw",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=84&l=d99381ba9878c64fbe2b0df160564356f5cf6495"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Large Pulse Wolverine",
+      "mech_id": 131,
+      "mech": {
+        "id": 131,
+        "name": "wvr-6k",
+        "chassis": "wolverine",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=131&l=0a805ab59229cc4022ef39f22d50b536d8f71fcb"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Laser Vomit Executioner",
+      "mech_id": 285,
+      "mech": {
+        "id": 285,
+        "name": "exe-prime",
+        "chassis": "executioner",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=285&l=346fc6105828337372dc327205c81b48b2cea449"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Splat Mad Dog",
+      "mech_id": 214,
+      "mech": {
+        "id": 214,
+        "name": "mdd-b",
+        "chassis": "maddog",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=214&l=b1d9b53b0590831e3d536879e99aa4aad52c0b4d"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Large Pulse Crab",
+      "mech_id": 332,
+      "mech": {
+        "id": 332,
+        "name": "crb-27b",
+        "chassis": "crab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=332&l=09b8c111f321277b8e7afaa2d233294f0f67c4de"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "PPC Blackjack BJ-3",
+      "mech_id": 80,
+      "mech": {
+        "id": 80,
+        "name": "bj-3",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=80&l=9c43f228d440eb9c699fe6665a36f9bb5e95331c"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Large Pulse Shadow Cat",
+      "mech_id": 296,
+      "mech": {
+        "id": 296,
+        "name": "shc-prime",
+        "chassis": "shadowcat",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=296&l=a432bd9d8e28650aeb27c379154edb27cc6a3f36"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Med Laser Cicada",
+      "mech_id": 37,
+      "mech": {
+        "id": 37,
+        "name": "cda-2a",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=37&l=691c60e96e76cf8166da97447df8e5c8a8e9c8b9"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Med Pulse Firestarter",
+      "mech_id": 138,
+      "mech": {
+        "id": 138,
+        "name": "fs9-s",
+        "chassis": "firestarter",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=138&l=51f1355f16afdc0c7f86b0069e28635744859857"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Laser Vomit Rifleman",
+      "mech_id": 389,
+      "mech": {
+        "id": 389,
+        "name": "rfl-5d",
+        "chassis": "rifleman",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=389&l=47098182e5f097cd4b727e38d7591b3e24473b20"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Laser Vomit Hunchback",
+      "mech_id": 2,
+      "mech": {
+        "id": 2,
+        "name": "hbk-4p",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=2&l=58d65d75cb5cc998608859755d3068853ff2332e"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "Laser Vomit Trebuchet",
+      "mech_id": 61,
+      "mech": {
+        "id": 61,
+        "name": "tbt-5j",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=61&l=f99c691ec805a52aed0d9c295ed8065fbf2d897b"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "ER Med Ice Ferret",
+      "mech_id": 221,
+      "mech": {
+        "id": 221,
+        "name": "ifr-c",
+        "chassis": "iceferret",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=221&l=9bc902df05b3ac5bb1d2efb37fa4814c0a17ab1d"
+    },
+    {
+      "tier": "Tier 3 Low",
+      "label": "PPC Panther",
+      "mech_id": 244,
+      "mech": {
+        "id": 244,
+        "name": "pnt-10k",
+        "chassis": "panther",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=244&l=eeabbcab54c17a7c41f0b0a5623edab61be0fb22"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Brawler Gargoyle",
+      "mech_id": 236,
+      "mech": {
+        "id": 236,
+        "name": "gar-d",
+        "chassis": "gargoyle",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=236&l=f2409bfc92bd4a480a7c3a2a535f61139f661663"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Dakka Vomit Orion IIC",
+      "mech_id": 375,
+      "mech": {
+        "id": 375,
+        "name": "on1-iic-c",
+        "chassis": "orioniic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=375&l=42ee8e649fb21ca14b2266425831499dc36e3b88"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Laser Vomit Adder",
+      "mech_id": 167,
+      "mech": {
+        "id": 167,
+        "name": "adr-prime",
+        "chassis": "adder",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=167&l=d685cc7e1fcace37de30f5f0488c43ff32a95913"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Large Pulse Raven",
+      "mech_id": 35,
+      "mech": {
+        "id": 35,
+        "name": "rvn-4x",
+        "chassis": "raven",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=35&l=e0f63c8327fe0393be12a4e22d9478c5d526ad2d"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Med Laser Wolfhound",
+      "mech_id": 335,
+      "mech": {
+        "id": 335,
+        "name": "wlf-2",
+        "chassis": "wolfhound",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=335&l=3b01d6574b88fd544e9e635e7ff9e74a2394e89c"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Poptart Victor",
+      "mech_id": 87,
+      "mech": {
+        "id": 87,
+        "name": "vtr-ds",
+        "chassis": "victor",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=87&l=b4cb519416931607938b5a9ce2a65c6eeb3fdf7c"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Laser Vomit Zeus",
+      "mech_id": 259,
+      "mech": {
+        "id": 259,
+        "name": "zeu-9s",
+        "chassis": "zeus",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=259&l=048eb19baa9e883a57b2ef4276d782b6f6dd60e2"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Large Pulse Centurion",
+      "mech_id": 28,
+      "mech": {
+        "id": 28,
+        "name": "cn9-al",
+        "chassis": "centurion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=28&l=bba9be4d06eb91a2028018a065a2f0b52f5df9cc"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Laser Vomit Archer",
+      "mech_id": 395,
+      "mech": {
+        "id": 395,
+        "name": "arc-t",
+        "chassis": "archer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=395&l=e4201b03c1dd5c18555b98ee4ed69dd6a30a959c"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Small Pulse Kit Fox",
+      "mech_id": 175,
+      "mech": {
+        "id": 175,
+        "name": "kfx-prime",
+        "chassis": "kitfox",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=175&l=ed4bfb37948d71e1db2bca23cc5c7df01c19ad15"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Laser Vomit Urbanmech",
+      "mech_id": 277,
+      "mech": {
+        "id": 277,
+        "name": "um-r60l",
+        "chassis": "urbanmech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=277&l=fcab8f332e56ce5838fe809612776a01333ae006"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Large Laser Dragon",
+      "mech_id": 11,
+      "mech": {
+        "id": 11,
+        "name": "drg-1c",
+        "chassis": "dragon",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=11&l=bed60e9b6793932176a7e99c5e50fd0cde603379"
+    },
+    {
+      "tier": "Tier 4 High",
+      "label": "Laser Vomit Viper",
+      "mech_id": 423,
+      "mech": {
+        "id": 423,
+        "name": "vpr-a",
+        "chassis": "viper",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=423&l=b55dfa4d7cc4bff26d5bfb48ed6c9d846167b320"
+    },
+    {
+      "tier": "Tier 4 Low",
+      "label": "Large Pulse Kintaro",
+      "mech_id": 94,
+      "mech": {
+        "id": 94,
+        "name": "kto-20",
+        "chassis": "kintaro",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=94&l=4ba4f7b39a2bf2311fae9444af68d333d88a8af3"
+    },
+    {
+      "tier": "Tier 4 Low",
+      "label": "PPC Vindicator",
+      "mech_id": 207,
+      "mech": {
+        "id": 207,
+        "name": "vnd-1aa",
+        "chassis": "vindicator",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=207&l=0fb05c0e3d59403aa3ea6a96cc6ab1c7af15e5ba"
+    },
+    {
+      "tier": "Tier 4 Low",
+      "label": "Med Laser Phoenix Hawk",
+      "mech_id": 415,
+      "mech": {
+        "id": 415,
+        "name": "pxh-1k",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=415&l=a01b196883a002a829d1b5c0aac08302251e75ba"
+    },
+    {
+      "tier": "Tier 4 Low",
+      "label": "Med Laser Commando",
+      "mech_id": 57,
+      "mech": {
+        "id": 57,
+        "name": "com-tdk",
+        "chassis": "commando",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=57&l=1244f5ba3434a999da7257fccc9a9249cb396c69"
+    },
+    {
+      "tier": "Tier 4 Low",
+      "label": "ER Med Mist Lynx",
+      "mech_id": 225,
+      "mech": {
+        "id": 225,
+        "name": "mlx-prime",
+        "chassis": "mistlynx",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=225&l=28140fda7286b03bcb00acdc0fbbd5ae2cf15d8c"
+    }
+  ],
+  "comp_tier_list_jan_2017": [
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Battlemaster BLR-2C",
+      "mech_id": 310,
+      "mech": {
+        "id": 310,
+        "name": "blr-2c",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=310&l=cc4b2d60a893c1a2c74ada89daf32ed316eda14c"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Battlemaster BLR-1G",
+      "mech_id": 118,
+      "mech": {
+        "id": 118,
+        "name": "blr-1g",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=118&l=ac628d3efb62d62dc7cf72eb6603b56e4026dcdf"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Grasshopper GHR-5P",
+      "mech_id": 314,
+      "mech": {
+        "id": 314,
+        "name": "ghr-5p",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=314&l=be43495946b9ea5bfe095a4964361e5b3e09cd0a"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Hunchback IIC HBK-IIC-A",
+      "mech_id": 368,
+      "mech": {
+        "id": 368,
+        "name": "hbk-iic-a",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=368&l=5949938fbec6b75c8a4ed42bdbcf681768fb22e0"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Night Gyr NTG-Prime/A/B/C/D/JK",
+      "mech_id": 442,
+      "mech": {
+        "id": 442,
+        "name": "ntg-prime",
+        "chassis": "nightgyr",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=442&l=703c18de0d772e829cb8556f43b056bdcab74d52"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Hunchback IIC HBK-IIC",
+      "mech_id": 367,
+      "mech": {
+        "id": 367,
+        "name": "hbk-iic",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=367&l=469eeaccc14106bad28b38b8825e04ba3fa3dc33"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Shadow Cat\u00a0SHC-Prime>P/A/B",
+      "mech_id": 296,
+      "mech": {
+        "id": 296,
+        "name": "shc-prime",
+        "chassis": "shadowcat",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=296&l=13946623236519c279adf18be80c9fe2268e4ee8"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Kodiak KDK-3",
+      "mech_id": 408,
+      "mech": {
+        "id": 408,
+        "name": "kdk-3",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=408&l=449fddbc86565d5d29c32a64f37284e6f7b8b9fa"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Stalker STK-3H",
+      "mech_id": 48,
+      "mech": {
+        "id": 48,
+        "name": "stk-3h",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=48&l=7c037d10d8d67bbd4a429e296666e3cb0f27782d"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Blackjack BJ-3",
+      "mech_id": 80,
+      "mech": {
+        "id": 80,
+        "name": "bj-3",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=80&l=af23aa5de2f09ba76bbf749e3543237c2c8ea5f0"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Timber Wolf TBR-A/C/D",
+      "mech_id": 309,
+      "mech": {
+        "id": 309,
+        "name": "tbr-a",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=309&l=826e46114ce031c9594bcbc6df01ed6071d896b6"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Quickdraw QKD-5K",
+      "mech_id": 84,
+      "mech": {
+        "id": 84,
+        "name": "qkd-5k",
+        "chassis": "quickdraw",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=84&l=52cb8f6339fd387690c2c5358e5ad3138f7dfe16"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Grasshopper GHR-5H",
+      "mech_id": 254,
+      "mech": {
+        "id": 254,
+        "name": "ghr-5h",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=254&l=3cb5fbe53fe280b7ef87370908b3dbcb6f22280b"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Stalker STK-4N",
+      "mech_id": 49,
+      "mech": {
+        "id": 49,
+        "name": "stk-4n",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=49&l=32f8c2bf3a3e6d3960a939afbef9b131ff7e7e72"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Black Knight BL-7-KNT-L",
+      "mech_id": 323,
+      "mech": {
+        "id": 323,
+        "name": "bl-7-knt-l",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=323&l=c7f6beb8bb062d24698bd0eaa32194672e505a38"
+    },
+    {
+      "section": "Extreme\u00a0Range (750+ meters)",
+      "tier": "Tier 2",
+      "label": "Hellbringer HBR-Prime/A/B/F",
+      "mech_id": 230,
+      "mech": {
+        "id": 230,
+        "name": "hbr-prime",
+        "chassis": "hellbringer",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=230&l=44a11234cde485b0dd4a36e1af9756a79e8750ee"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Kodiak KDK-3",
+      "mech_id": 408,
+      "mech": {
+        "id": 408,
+        "name": "kdk-3",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=408&l=05472094d5ce580b1fc72122cc0bde865cd2794f"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Night Gyr NTG-Prime/A/B/C/D/JK",
+      "mech_id": 442,
+      "mech": {
+        "id": 442,
+        "name": "ntg-prime",
+        "chassis": "nightgyr",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=442&l=696cb692026f8e099821a69599327a76960407ab"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Timber Wolf TBR-S",
+      "mech_id": 165,
+      "mech": {
+        "id": 165,
+        "name": "tbr-s",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=165&l=d965e82e1cec792e5c49d7d987b5067724731c20"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Hunchback IIC HBK-IIC-A",
+      "mech_id": 368,
+      "mech": {
+        "id": 368,
+        "name": "hbk-iic-a",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=368&l=6aec52bd35dd7735f943224ad80064bbf2b1706f"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Warhammer WHM-6R",
+      "mech_id": 382,
+      "mech": {
+        "id": 382,
+        "name": "whm-6r",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=382&l=d1250fe0c9afe9eaa5daca7456ef0ebe48cb9b8a"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Mauler MAL-MX90",
+      "mech_id": 326,
+      "mech": {
+        "id": 326,
+        "name": "mal-mx90",
+        "chassis": "mauler",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=326&l=3571fb1ff01f8eb013a573241206ea24b6e6fe94"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Summoner SMN-D>B/C/F/M>Prime/PD",
+      "mech_id": 189,
+      "mech": {
+        "id": 189,
+        "name": "smn-d",
+        "chassis": "summoner",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=189&l=9dbabda6d864ee49dbd3eaae5d9e38974b08576c"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Nova NVA-A",
+      "mech_id": 267,
+      "mech": {
+        "id": 267,
+        "name": "nva-a",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=267&l=cc76e42b349fad6c39cd68ef0cc4f8c0c3064881"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Enforcer ENF-4R",
+      "mech_id": 249,
+      "mech": {
+        "id": 249,
+        "name": "enf-4r",
+        "chassis": "enforcer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=249&l=6d621d3e3795612c43e981848db96be6659ef8c7"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Trebuchet TBT-5J",
+      "mech_id": 61,
+      "mech": {
+        "id": 61,
+        "name": "tbt-5j",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=61&l=221062c8e7d7c9f93c28dccdcec992e143d3d6b6"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Marauder IIC MAD-IIC-A",
+      "mech_id": 495,
+      "mech": {
+        "id": 495,
+        "name": "mad-iic-a",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=495&l=84d994ac98e80e87b1706894c2bd9b65f667c316"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Stalker STK-4N",
+      "mech_id": 49,
+      "mech": {
+        "id": 49,
+        "name": "stk-4n",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=49&l=43029eaa8c26107225bc1d341598f14c902cf53b"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Ebon Jaguar EBJ-Prime/A/B/C",
+      "mech_id": 280,
+      "mech": {
+        "id": 280,
+        "name": "ebj-prime",
+        "chassis": "ebonjaguar",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=280&l=4437fff94b11c8e7971104535394df7749ef46b0"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Dire Wolf DWF-B/W",
+      "mech_id": 173,
+      "mech": {
+        "id": 173,
+        "name": "dwf-b",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=173&l=9372e0e6388fc142357337f1d40eeec406e0ecca"
+    },
+    {
+      "section": "Long Range (500-750 meters)",
+      "tier": "Tier 2",
+      "label": "Shadow Cat\u00a0SHC-Prime>A/P/B",
+      "mech_id": 296,
+      "mech": {
+        "id": 296,
+        "name": "shc-prime",
+        "chassis": "shadowcat",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=296&l=a432bd9d8e28650aeb27c379154edb27cc6a3f36"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Kodiak KDK-3",
+      "mech_id": 408,
+      "mech": {
+        "id": 408,
+        "name": "kdk-3",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=408&l=7aa2092fe4cfbf27ddad5adb52dc9e1dda85839f"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Warhammer Black Widow,",
+      "mech_id": 385,
+      "mech": {
+        "id": 385,
+        "name": "whm-bw",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=385&l=b5a5f3dbd32509ac4a19f0aec3c672dadd077a46"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Night Gyr NTG-Prime/A/B/C/D/JK",
+      "mech_id": 442,
+      "mech": {
+        "id": 442,
+        "name": "ntg-prime",
+        "chassis": "nightgyr",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=442&l=fbf03c940113def3eb7a8b2300262e499608e208"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Hunchback IIC HBK-IIC",
+      "mech_id": 367,
+      "mech": {
+        "id": 367,
+        "name": "hbk-iic",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=367&l=a73c7b6c2da4c23dfab8f4b9dfa443b1f2a900cc"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Battlemaster BLR-2C",
+      "mech_id": 310,
+      "mech": {
+        "id": 310,
+        "name": "blr-2c",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=310&l=816c9ede172ebbff2c07a973d87c56e5d7a5dd76"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Marauder MAD-3R",
+      "mech_id": 345,
+      "mech": {
+        "id": 345,
+        "name": "mad-3r",
+        "chassis": "marauder",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=345&l=abf2d40860b98504024f26247cdb0c8afa996d75"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Battlemaster BLR-1G",
+      "mech_id": 118,
+      "mech": {
+        "id": 118,
+        "name": "blr-1g",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=118&l=52a30e1b60ecd745ff032e8155a94e924b749eca"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Black Knight BL-7-KNT-L",
+      "mech_id": 323,
+      "mech": {
+        "id": 323,
+        "name": "bl-7-knt-l",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=323&l=4841abad699c652d446262953e39ba32bc86288b"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Banshee BNC-3M",
+      "mech_id": 145,
+      "mech": {
+        "id": 145,
+        "name": "bnc-3m",
+        "chassis": "banshee",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=145&l=8c89ae1099c5fa324bce5b8fd8a521b97b688f65"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Jagermech JM6-DD",
+      "mech_id": 65,
+      "mech": {
+        "id": 65,
+        "name": "jm6-dd",
+        "chassis": "jagermech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=65&l=82799aa9634b58e0707abedb18f6fb9bfaf58a03"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Dire Wolf DWF-Prime/A/B/W/UV",
+      "mech_id": 171,
+      "mech": {
+        "id": 171,
+        "name": "dwf-prime",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=171&l=8e79cb33d95bd7ae896b0beee0b92527aaefbaea"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Blackjack BJ-1X",
+      "mech_id": 79,
+      "mech": {
+        "id": 79,
+        "name": "bj-1x",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=79&l=aef58e3eb8b56f6a2d1476d103a030309d3a6902"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Hellbringer HBR-Prime/A/B/F",
+      "mech_id": 230,
+      "mech": {
+        "id": 230,
+        "name": "hbr-prime",
+        "chassis": "hellbringer",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=230&l=99abbb104c02f5e6754e694525775e53b2ad62f5"
+    },
+    {
+      "section": "Medium Range (250-500 meters)",
+      "tier": "Tier 2",
+      "label": "Ice Ferret IFR-C",
+      "mech_id": 221,
+      "mech": {
+        "id": 221,
+        "name": "ifr-c",
+        "chassis": "iceferret",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=221&l=4ab23d49ab32dd1aeb476fb9d623e723ed9a1a6a"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Griffin GRF-3M",
+      "mech_id": 128,
+      "mech": {
+        "id": 128,
+        "name": "grf-3m",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=128&l=5e91ee24f99a315aff4e9b9bdf97549881d33128"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Atlas AS7-S",
+      "mech_id": 241,
+      "mech": {
+        "id": 241,
+        "name": "as7-s-std",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=241&l=56cbb0b712941979b6d5effcd479fb29fdd9a77e"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Kodiak Spirit Bear",
+      "mech_id": 411,
+      "mech": {
+        "id": 411,
+        "name": "kdk-sb",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=411&l=59983565b2f664a3e14383c353d7145f1def166b"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Griffin GRF-2N",
+      "mech_id": 300,
+      "mech": {
+        "id": 300,
+        "name": "grf-2n",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=300&l=19eb7ea94a2d48b550f8ae423471935f097f6721"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Timber Wolf TBR-A/C/D",
+      "mech_id": 309,
+      "mech": {
+        "id": 309,
+        "name": "tbr-a",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=309&l=cd4eee1dd81653f2b8b48e9944d78e889efe58b9"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Hunchback HBK-4SP",
+      "mech_id": 22,
+      "mech": {
+        "id": 22,
+        "name": "hbk-4sp",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=22&l=ba61b37775f8518d57b0ab11da90307e4a6f53d6"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Huntsman HMN-Prime/A/B/C/P/PA",
+      "mech_id": 457,
+      "mech": {
+        "id": 457,
+        "name": "hmn-prime",
+        "chassis": "huntsman",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=457&l=06c689e8a9c777abb86e00c2123d0f86337778d1"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Shadowhawk SHD-2D2",
+      "mech_id": 111,
+      "mech": {
+        "id": 111,
+        "name": "shd-2d2",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=111&l=55889fd6c66ef992e566298740a1d14743b558e3"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Nova NVA-A/C/S/BK>B>D>Prime",
+      "mech_id": 307,
+      "mech": {
+        "id": 307,
+        "name": "nva-c",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=307&l=e158d8d8243cba614ccb85451578e3568b559b0a"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Catapult CPLT-A1",
+      "mech_id": 13,
+      "mech": {
+        "id": 13,
+        "name": "cplt-a1",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=13&l=7fa6b268564e64c249b3a81aad492025ef449ced"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Bushwacker BSW-P1",
+      "mech_id": 504,
+      "mech": {
+        "id": 504,
+        "name": "bsw-p1",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=504&l=1fc7c3a190018f77e5afd097289f4969889e61d4"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Stormcrow SCR-Prime/A/B/C/D",
+      "mech_id": 183,
+      "mech": {
+        "id": 183,
+        "name": "scr-prime",
+        "chassis": "stormcrow",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=183&l=bc4403dff2650a7e07e19ebdfda660933eadc12d"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Mad Dog MDD-B>A>C>Prime",
+      "mech_id": 214,
+      "mech": {
+        "id": 214,
+        "name": "mdd-b",
+        "chassis": "maddog",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=214&l=ee31aa881cabb4922cac9f9b2440c7ce0671517a"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Cyclops CP-10-Q",
+      "mech_id": 435,
+      "mech": {
+        "id": 435,
+        "name": "cp-10-q",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=435&l=75293ba023e795bf6a9d3391b579b62574b1e315"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Atlas AS7-D-DC",
+      "mech_id": 17,
+      "mech": {
+        "id": 17,
+        "name": "as7-d-dc",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=17&l=733af78fbc9bdfefb837c181161d151fc8843e6c"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Catapult CPLT-C4",
+      "mech_id": 24,
+      "mech": {
+        "id": 24,
+        "name": "cplt-c4",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=24&l=29fba8f7799e9c58f42b2db56282462e6a05afb8"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Gargoyle GAR-D",
+      "mech_id": 236,
+      "mech": {
+        "id": 236,
+        "name": "gar-d",
+        "chassis": "gargoyle",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=236&l=4624a87e6d1d651cc4f604b26bac3859f10257bf"
+    },
+    {
+      "section": "Short Range (0-250 meters)",
+      "tier": "Tier 2",
+      "label": "Marauder IIC Scorch",
+      "mech_id": 499,
+      "mech": {
+        "id": 499,
+        "name": "mad-iic-sc",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=499&l=9553c2eec8e4a996264400d7f7e902663282deb2"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Arctic Cheetah ACH-Prime>A>B>C",
+      "mech_id": 291,
+      "mech": {
+        "id": 291,
+        "name": "ach-prime",
+        "chassis": "arcticcheetah",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=291&l=2dbb0cd2c06b90a0ff9b849dacba0f2d212ab85c"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Jenner IIC JR7-IIC",
+      "mech_id": 362,
+      "mech": {
+        "id": 362,
+        "name": "jr7-iic",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=362&l=be8d47f0429ed7436b9ffc9beee6f06fbfe5e8d3"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Jenner Oxide",
+      "mech_id": 123,
+      "mech": {
+        "id": 123,
+        "name": "jr7-o",
+        "chassis": "jenner",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=123&l=1f6ef956408b7e95dca77cbba50300f2eb6f7a8b"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Spider SDR-5K",
+      "mech_id": 53,
+      "mech": {
+        "id": 53,
+        "name": "sdr-5k",
+        "chassis": "spider",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=53&l=be5352f2671ca7d0f48a3447600d785d9640711d"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Jenner IIC JR7-IIC-A",
+      "mech_id": 365,
+      "mech": {
+        "id": 365,
+        "name": "jr7-iic-a",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=365&l=03a98f673198c0abb1e51eab4072ad3fcee38a1b"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Jenner IIC JR7-IIC",
+      "mech_id": 362,
+      "mech": {
+        "id": 362,
+        "name": "jr7-iic",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=362&l=c241310d9676879554032cf97ba771c712d84dd7"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Jenner IIC JR7-IIC-A",
+      "mech_id": 365,
+      "mech": {
+        "id": 365,
+        "name": "jr7-iic-a",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=365&l=be580cda2cfa53d37a9ffa45aeed7c8c8cc78a7b"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Locust LCT-1E",
+      "mech_id": 151,
+      "mech": {
+        "id": 151,
+        "name": "lct-1e",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=151&l=d332c75508b5aee4d6674ec62bad2bef0e3d9a3b"
+    },
+    {
+      "section": "Lights",
+      "tier": "Tier 2",
+      "label": "Raven RVN-4X",
+      "mech_id": 35,
+      "mech": {
+        "id": 35,
+        "name": "rvn-4x",
+        "chassis": "raven",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=35&l=c36ef6cebb9baf8b01d4d6f1f9800192b4c5e000"
+    }
+  ],
+  "comp_tier_list_sep_2014": [
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 1",
+      "mech": "Stalker STK-3F"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 1",
+      "mech": "Shadowhawk SHD-2K"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Stalker Misery"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Summoner SMN-Prime/B/D"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Victor Dragon Slayer"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Jagermech JM6-DD/S"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Quickdraw QKD-5K"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Quickdraw QKD-4G"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 2",
+      "mech": "Cataphract CTF-3D"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 3",
+      "mech": "Blackjack BJ-3"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 3",
+      "mech": "Catapult CPLT-K2"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 3",
+      "mech": "Battlemaster BLR-1D/3S"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 3",
+      "mech": "Banshee BNC-3M"
+    },
+    {
+      "bracket": "Long Range (700-1100 meters)",
+      "tier": "Tier 3",
+      "mech": "Hunchback HBK-4P"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 1",
+      "mech": "Victor Dragon Slayer"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 1",
+      "mech": "Summoner SMN-Prime/B/D"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 1",
+      "mech": "Cataphract CTF-3D"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 2",
+      "mech": "Highlander 733C"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 2",
+      "mech": "Stalker Misery"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 2",
+      "mech": "Banshee BNC-3E"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 2",
+      "mech": "Nova NVA-Prime/B/S"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 2",
+      "mech": "Shadowhawk SHD-2D/2D2"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 2",
+      "mech": "Shadowhawk SHD-5M"
+    },
+    {
+      "bracket": "Medium Range (300-700 meters)",
+      "tier": "Tier 3",
+      "mech": "Orion Protector"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 1",
+      "mech": "Victor VTR-9S"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 1",
+      "mech": "Summoner SMN-Prime/B/D"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 1",
+      "mech": "Griffin GRF-3M"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Trebuchet Loup de Guerre"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Atlas D-DC"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Cataphract CTF-3D"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Griffin Sparky"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Nova NVA-Prime/B/S"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Shadowhawk SHD-2D"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Shadowhawk SHD-2K"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Blackjack Arrow"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Centurion CN9-A"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Hunchback HBK-4P"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Quickdraw QKD-4H"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 2",
+      "mech": "Quickdraw QKD-5K"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Catapult K2"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Jagermech JM6-DD/S"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Trebuchet TBT-7K"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Highlander HGN-733C"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Vindicator St. Ives\u2019 Blues"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Kintaro KTO-18"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Dragon Flame"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Awesome AWS-9M"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Battlemaster BLR-3M"
+    },
+    {
+      "bracket": "Short Range (0-300 meters)",
+      "tier": "Tier 3",
+      "mech": "Stalker STK-5M"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 1",
+      "mech": "Firestarter Ember"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 1",
+      "mech": "Jenner JR7-F"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 2",
+      "mech": "Raven RVN-3L"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 2",
+      "mech": "Kit Fox FKX-Prime/D/S"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 2",
+      "mech": "Spider SDR-5D"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 2",
+      "mech": "Jenner Oxide"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 3",
+      "mech": "Raven RVN-3L"
+    },
+    {
+      "bracket": "Lights",
+      "tier": "Tier 3",
+      "mech": "Jenner JR7-D"
+    }
+  ],
+  "is_variants_jan_2017": [
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster BLR-2C",
+      "mech_id": 310,
+      "mech": {
+        "id": 310,
+        "name": "blr-2c",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=310&l=1d8b8c45bb717ccd1f89a45cfac14ce1615d0ff6"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster BLR-1G",
+      "mech_id": 118,
+      "mech": {
+        "id": 118,
+        "name": "blr-1g",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=118&l=49f3ab0e209d75c04c1df0a3f650e3c9d2382392"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Banshee BNC-3M",
+      "mech_id": 145,
+      "mech": {
+        "id": 145,
+        "name": "bnc-3m",
+        "chassis": "banshee",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=145&l=70481bd86ce6c47aaa47671c48edcbf5feefee29"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Mauler MAL-MX90",
+      "mech_id": 326,
+      "mech": {
+        "id": 326,
+        "name": "mal-mx90",
+        "chassis": "mauler",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=326&l=1e931011526215abfe8f278b625fc9c38ebab8dd"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker STK-4N",
+      "mech_id": 49,
+      "mech": {
+        "id": 49,
+        "name": "stk-4n",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=49&l=f96f24d8fe2718080d11d7d500fdf069919a9d58"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Mauler MAL-1P",
+      "mech_id": 327,
+      "mech": {
+        "id": 327,
+        "name": "mal-1p",
+        "chassis": "mauler",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=327&l=37e93e3cf7c1df67e336dc843dc0c7f8f6a3f7c4"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster BLR-3S",
+      "mech_id": 150,
+      "mech": {
+        "id": 150,
+        "name": "blr-3s",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=150&l=ac4cf23baa5a7c4026fb3dac7b6fd5622b55ec53"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker STK-3H",
+      "mech_id": 48,
+      "mech": {
+        "id": 48,
+        "name": "stk-3h",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=48&l=a929ec651e33851bc4b07edd4a687dd4bab839fa"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker STK-5S",
+      "mech_id": 50,
+      "mech": {
+        "id": 50,
+        "name": "stk-5s",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=50&l=c570cb2a9e13911fad4d2d46cc2f0a6ab65a5c2f"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "King Crab KGC-000",
+      "mech_id": 238,
+      "mech": {
+        "id": 238,
+        "name": "kgc-000",
+        "chassis": "kingcrab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=238&l=20e2eaea8ff2b416e97a64dc54c13414dc245207"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Banshee BNC-3E",
+      "mech_id": 144,
+      "mech": {
+        "id": 144,
+        "name": "bnc-3e",
+        "chassis": "banshee",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=144&l=ffd4e50e9e7af72d493063054442ac28d4601aa6"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Cyclops Sleipnir",
+      "mech_id": 439,
+      "mech": {
+        "id": 439,
+        "name": "cp-s",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=439&l=cd8b6d78cacdf046961c47d55cd216fff8295b7a"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker Misery",
+      "mech_id": 75,
+      "mech": {
+        "id": 75,
+        "name": "stk-m",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=75&l=304d50191916fe8766f03d894fa734f520e6cbe0"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Atlas AS7-S",
+      "mech_id": 241,
+      "mech": {
+        "id": 241,
+        "name": "as7-s-std",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=241&l=00960b89d377d25680704b93351dffd2cb6608da"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Atlas AS7-D-DC",
+      "mech_id": 17,
+      "mech": {
+        "id": 17,
+        "name": "as7-d-dc",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=17&l=8c2989e507e35e118d7426fb411d69eb6cee7de5"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Cyclops CP-10-Q",
+      "mech_id": 435,
+      "mech": {
+        "id": 435,
+        "name": "cp-10-q",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=435&l=75293ba023e795bf6a9d3391b579b62574b1e315"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Cyclops CP-11-P",
+      "mech_id": 438,
+      "mech": {
+        "id": 438,
+        "name": "cp-11-p",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=438&l=1aae4e917649146000db13d7a24bca8aea547670"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Cyclops CP-11-A",
+      "mech_id": 434,
+      "mech": {
+        "id": 434,
+        "name": "cp-11-a",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=434&l=be32bd99cb52d959aa87218e0c581b56c626ccee"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster BLR-1S",
+      "mech_id": 120,
+      "mech": {
+        "id": 120,
+        "name": "blr-1s",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=120&l=4c32945e86a1bfe1c72301c08edae50315b1bf12"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander HGN-732B",
+      "mech_id": 301,
+      "mech": {
+        "id": 301,
+        "name": "hgn-732b",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=301&l=302b7bd2ded8a517373d522fc39791c178846c52"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander HGN-732",
+      "mech_id": 70,
+      "mech": {
+        "id": 70,
+        "name": "hgn-732",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=70&l=444acce7b9ea1d6b7f96c39bd32f7de9f604a5a4"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Mauler MAL-2P",
+      "mech_id": 328,
+      "mech": {
+        "id": 328,
+        "name": "mal-2p",
+        "chassis": "mauler",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=328&l=dbc3411408296704a1ce4f736142248f4922653c"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Zeus ZEU-9S",
+      "mech_id": 259,
+      "mech": {
+        "id": 259,
+        "name": "zeu-9s",
+        "chassis": "zeus",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=259&l=048eb19baa9e883a57b2ef4276d782b6f6dd60e2"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster BLR-1D",
+      "mech_id": 119,
+      "mech": {
+        "id": 119,
+        "name": "blr-1d",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=119&l=2f5732bc173449de935971a1dd4c09224e193019"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster BLR-3M",
+      "mech_id": 149,
+      "mech": {
+        "id": 149,
+        "name": "blr-3m",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=149&l=8c03d23bb3f20266c7a6bcbe3023b0eba3254870"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Battlemaster Hellslinger",
+      "mech_id": 204,
+      "mech": {
+        "id": 204,
+        "name": "blr-1ghe",
+        "chassis": "battlemaster",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=204&l=5c7438f04de172ea1c534468f773c003ccb419f0"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker STK-3F",
+      "mech_id": 47,
+      "mech": {
+        "id": 47,
+        "name": "stk-3f",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=47&l=4af56d95b4b224b6bb10222d9f2675d538fc9d78"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "King Crab KGC-000B",
+      "mech_id": 240,
+      "mech": {
+        "id": 240,
+        "name": "kgc-000b",
+        "chassis": "kingcrab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=240&l=da63980c19fda7be747626364aaf3ce651692fef"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Awesome AWS-8Q",
+      "mech_id": 14,
+      "mech": {
+        "id": 14,
+        "name": "aws-8q",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=14&l=82048d8ac2d057219559da2c07326581bb066b4f"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker STK-3Fb",
+      "mech_id": 465,
+      "mech": {
+        "id": 465,
+        "name": "stk-3fbl",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=465&l=aee4809e087983b655571f6798278428a527f24a"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Awesome AWS-8R",
+      "mech_id": 15,
+      "mech": {
+        "id": 15,
+        "name": "aws-8r",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=15&l=c65995f00432aef816476a662df648d07f57cd4f"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Stalker STK-5M",
+      "mech_id": 46,
+      "mech": {
+        "id": 46,
+        "name": "stk-5m",
+        "chassis": "stalker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=46&l=2cdfbdf08a278bca3c884421d3352a9a3903fd7c"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Atlas Boar\u2019s Head",
+      "mech_id": 103,
+      "mech": {
+        "id": 103,
+        "name": "as7-bh",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=103&l=36d0ea521aa529223500e19bf1d1e3aa14070fdb"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Cyclops CP-10-Z",
+      "mech_id": 436,
+      "mech": {
+        "id": 436,
+        "name": "cp-10-z",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=436&l=73a857fcf5f48d5cdc6cc79e6e043a087c8b41fd"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "King Crab KGC-0000",
+      "mech_id": 239,
+      "mech": {
+        "id": 239,
+        "name": "kgc-0000",
+        "chassis": "kingcrab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=239&l=1906a6c701baa99c3cb4a94d066c2d8d36ad3d10"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Victor Dragon Slayer",
+      "mech_id": 87,
+      "mech": {
+        "id": 87,
+        "name": "vtr-ds",
+        "chassis": "victor",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=87&l=b67f505ffad01e0b60f4921eac9602b9d13c4b4c"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Victor VTR-9B",
+      "mech_id": 89,
+      "mech": {
+        "id": 89,
+        "name": "vtr-9b",
+        "chassis": "victor",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=89&l=27ee46fbd16bec5f59bd469f3c0de61f12232345"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Zeus ZEU-5S",
+      "mech_id": 315,
+      "mech": {
+        "id": 315,
+        "name": "zeu-5s",
+        "chassis": "zeus",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=315&l=46b246e447ff9e0e6591c7e1df5f50a3e66f5e5f"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander HGN-733P",
+      "mech_id": 73,
+      "mech": {
+        "id": 73,
+        "name": "hgn-733p",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=73&l=e7865a1c8bc53fe9aaddf2990d039d06dfa06eff"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Awesome AWS-9M",
+      "mech_id": 32,
+      "mech": {
+        "id": 32,
+        "name": "aws-9m",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=32&l=fb8a3adf59da646b5650536f94f73553da6cdedd"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Zeus ZEU-6S",
+      "mech_id": 257,
+      "mech": {
+        "id": 257,
+        "name": "zeu-6s",
+        "chassis": "zeus",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=257&l=bdbbf246ac1eb069ea6cf5942ef15515b8e9bee9"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Zeus ZEU-6T",
+      "mech_id": 258,
+      "mech": {
+        "id": 258,
+        "name": "zeu-6t",
+        "chassis": "zeus",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=258&l=35ec4287502d346857c2bd22ee314508cb8893cd"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Victor VTR-9K",
+      "mech_id": 88,
+      "mech": {
+        "id": 88,
+        "name": "vtr-9k",
+        "chassis": "victor",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=88&l=20273be9500a054008d54a21d00ad4f1c694cd23"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Victor VTR-9S",
+      "mech_id": 90,
+      "mech": {
+        "id": 90,
+        "name": "vtr-9s",
+        "chassis": "victor",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=90&l=6228e1256575686d24eb7dcafb1edd5224dd02cb"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Zeus ZEU-9S2",
+      "mech_id": 341,
+      "mech": {
+        "id": 341,
+        "name": "zeu-9s2l",
+        "chassis": "zeus",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=341&l=2ce7f95462c1d192d8d865655f03626db569b944"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander HGN-733",
+      "mech_id": 71,
+      "mech": {
+        "id": 71,
+        "name": "hgn-733",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=71&l=b6ffa6cec3f8b4c652e0adaa0affab04d3272dd7"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander HGN-733C",
+      "mech_id": 72,
+      "mech": {
+        "id": 72,
+        "name": "hgn-733c",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=72&l=2fdec42e3b73f26429f89d49959655c451c5e84b"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander Heavy Metal",
+      "mech_id": 69,
+      "mech": {
+        "id": 69,
+        "name": "hgn-hm",
+        "chassis": "highlander",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=69&l=aca617e344f88f04183cc5a1d692e230c52548ea"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Mauler MAL-1R",
+      "mech_id": 325,
+      "mech": {
+        "id": 325,
+        "name": "mal-1r",
+        "chassis": "mauler",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=325&l=c50cbe35f5e42ac46e381b715cb8e3ef99a0fbc7"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Cyclops CP-11-A-DC",
+      "mech_id": 437,
+      "mech": {
+        "id": 437,
+        "name": "cp-11-a-dc",
+        "chassis": "cyclops",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=437&l=e031273e944b39cf525d95a38643753269f09dda"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Banshee BNC-3S",
+      "mech_id": 146,
+      "mech": {
+        "id": 146,
+        "name": "bnc-3s",
+        "chassis": "banshee",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=146&l=5a04b79f2e23378b8cb70c29cca3e24496a6b3e2"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Banshee La Malinche",
+      "mech_id": 143,
+      "mech": {
+        "id": 143,
+        "name": "bnc-lm",
+        "chassis": "banshee",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=143&l=3b3ba5f6f22e32dfa0ec6d941f69217328b9421a"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Atlas AS7-D",
+      "mech_id": 16,
+      "mech": {
+        "id": 16,
+        "name": "as7-d",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=16&l=dd3145935bff65b1d3ca98fce21c954eb134ac79"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Atlas AS7-K",
+      "mech_id": 25,
+      "mech": {
+        "id": 25,
+        "name": "as7-k",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=25&l=e0b7be8a7f4494b223fe5e4d7abd995d073ac573"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Atlas AS7-RS",
+      "mech_id": 18,
+      "mech": {
+        "id": 18,
+        "name": "as7-rs",
+        "chassis": "atlas",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=18&l=f48adff143d705187657006fd7b860cd7801f067"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Awesome AWS-8T",
+      "mech_id": 30,
+      "mech": {
+        "id": 30,
+        "name": "aws-8t",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=30&l=a65f2b4bfcbced4a51847da0c9f1a71d42998548"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Awesome AWS-8V",
+      "mech_id": 31,
+      "mech": {
+        "id": 31,
+        "name": "aws-8v",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=31&l=365e1a1c5705696a2af08c5a0b211712b42df30c"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Awesome Pretty Baby",
+      "mech_id": 58,
+      "mech": {
+        "id": 58,
+        "name": "aws-pb",
+        "chassis": "awesome",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=58&l=59a92a449000a3d5e492abe348f53f55f4a9bd82"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Grasshopper GHR-5P",
+      "mech_id": 314,
+      "mech": {
+        "id": 314,
+        "name": "ghr-5p",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=314&l=e6edc2880ec8b8d884ec6ea64d4b455be3833b68"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Warhammer Black Widow",
+      "mech_id": 385,
+      "mech": {
+        "id": 385,
+        "name": "whm-bw",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=385&l=b5a5f3dbd32509ac4a19f0aec3c672dadd077a46"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Warhammer WHM-6R",
+      "mech_id": 382,
+      "mech": {
+        "id": 382,
+        "name": "whm-6r",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=382&l=5020041330e6606d5c97acdd582f8fd3417fd617"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Warhammer WHM-6D",
+      "mech_id": 383,
+      "mech": {
+        "id": 383,
+        "name": "whm-6d",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=383&l=a400df7a99133e51e38d2b457193cb24ecb914a6"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Grasshopper GHR-5H",
+      "mech_id": 254,
+      "mech": {
+        "id": 254,
+        "name": "ghr-5h",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=254&l=ad022558c625b5b3dfafe5004d78631f64a9b92e"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Black Knight BL-7-KNT-L",
+      "mech_id": 323,
+      "mech": {
+        "id": 323,
+        "name": "bl-7-knt-l",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=323&l=e5cdf333dfa4f1ef4e42591845a6928945440c4b"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Black Knight BL-6-KNT",
+      "mech_id": 320,
+      "mech": {
+        "id": 320,
+        "name": "bl-6-knt",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=320&l=de5795c2205202815991274bf65ec8eb530364ad"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Thunderbolt TDR-9SE",
+      "mech_id": 116,
+      "mech": {
+        "id": 116,
+        "name": "tdr-9se",
+        "chassis": "thunderbolt",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=116&l=353d27d557730bd03e67032d1c8b8d66b679af74"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Catapult Jester",
+      "mech_id": 121,
+      "mech": {
+        "id": 121,
+        "name": "cplt-j",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=121&l=b408c10a7659cb366cef7a3ee44e39fbdfd1321f"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Jagermech JM6-DD",
+      "mech_id": 65,
+      "mech": {
+        "id": 65,
+        "name": "jm6-dd",
+        "chassis": "jagermech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=65&l=82799aa9634b58e0707abedb18f6fb9bfaf58a03"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Marauder MAD-3R",
+      "mech_id": 345,
+      "mech": {
+        "id": 345,
+        "name": "mad-3r",
+        "chassis": "marauder",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=345&l=07e8960ad54e05004c16d9c6180e7c0162273b8e"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Quickdraw QKD-5K",
+      "mech_id": 84,
+      "mech": {
+        "id": 84,
+        "name": "qkd-5k",
+        "chassis": "quickdraw",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=84&l=a940cf444787f66af24118ca029d7704daabf489"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Quickdraw QKD-4G",
+      "mech_id": 82,
+      "mech": {
+        "id": 82,
+        "name": "qkd-4g",
+        "chassis": "quickdraw",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=82&l=35ca0e0ad194efa7d5e2932de2db2621931e20f3"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Black Knight BL-6B-KNT",
+      "mech_id": 321,
+      "mech": {
+        "id": 321,
+        "name": "bl-6b-knt",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=321&l=fca1b8c036f62a638d8dfcd048e8ce77fd2cb50d"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Black Knight BL-7-KNT",
+      "mech_id": 322,
+      "mech": {
+        "id": 322,
+        "name": "bl-7-knt",
+        "chassis": "blackknight",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=322&l=30b894befaceb5b816ace504584898d54ac7f3dd"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Thunderbolt Top Dog",
+      "mech_id": 289,
+      "mech": {
+        "id": 289,
+        "name": "tdr-5s-t",
+        "chassis": "thunderbolt",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=289&l=a8187cacfdc74eb765cc2d264f062e1a8ca66b12"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion ON1-V",
+      "mech_id": 100,
+      "mech": {
+        "id": 100,
+        "name": "on1-v",
+        "chassis": "orion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=100&l=3baed752de834204fed36e042c3a479ca431b771"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Marauder Bounty Hunter II",
+      "mech_id": 348,
+      "mech": {
+        "id": 348,
+        "name": "mad-bh2",
+        "chassis": "marauder",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=348&l=62c22330e6bd0f508395173c6cb221a5bc185b9f"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Catapult CPLT-K2",
+      "mech_id": 19,
+      "mech": {
+        "id": 19,
+        "name": "cplt-k2",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=19&l=39c725ec9d2e2c8a918c5d860e33eff1dd9cb306"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Rifleman RFL-5D",
+      "mech_id": 389,
+      "mech": {
+        "id": 389,
+        "name": "rfl-5d",
+        "chassis": "rifleman",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=389&l=f1d0ba843dfda3b543f43b32598bf553bd639859"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Rifleman RFL-3N",
+      "mech_id": 387,
+      "mech": {
+        "id": 387,
+        "name": "rfl-3n",
+        "chassis": "rifleman",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=387&l=147f24d8e466499c8a8c860b9dd87b735fe7df6b"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Catapult CPLT-A1",
+      "mech_id": 13,
+      "mech": {
+        "id": 13,
+        "name": "cplt-a1",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=13&l=7fa6b268564e64c249b3a81aad492025ef449ced"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Catapult Butterbee",
+      "mech_id": 420,
+      "mech": {
+        "id": 420,
+        "name": "cplt-bb",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=420&l=5690d3c82aa299c35f056140bb9f8e02310be10d"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Rifleman Legend Killer",
+      "mech_id": 390,
+      "mech": {
+        "id": 390,
+        "name": "rfl-lk",
+        "chassis": "rifleman",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=390&l=2f598ce2c088264c730c8b01cba4495f99a2dda9"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Rifleman RFL-3C",
+      "mech_id": 388,
+      "mech": {
+        "id": 388,
+        "name": "rfl-3c",
+        "chassis": "rifleman",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=388&l=ad2e3ebfe0585eae6d017c439816ca5c3cc2aaed"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Marauder MAD-5M",
+      "mech_id": 347,
+      "mech": {
+        "id": 347,
+        "name": "mad-5m",
+        "chassis": "marauder",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=347&l=eff4576d6e11381b47b5d25b640e374a31e3e608"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Thunderbolt TDR-5SS",
+      "mech_id": 115,
+      "mech": {
+        "id": 115,
+        "name": "tdr-5ss",
+        "chassis": "thunderbolt",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=115&l=af6bc5fecde6ff9f78673b0b015b57df307dbda0"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract CTF-3D",
+      "mech_id": 40,
+      "mech": {
+        "id": 40,
+        "name": "ctf-3d",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=40&l=dd1d6d1e8394d382a12c6cf7829c838f89e5609c"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Thunderbolt TDR-5S",
+      "mech_id": 114,
+      "mech": {
+        "id": 114,
+        "name": "tdr-5s",
+        "chassis": "thunderbolt",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=114&l=644a386a247104b679ba3939a4c9191e2de271b7"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Grasshopper GHR-5N",
+      "mech_id": 255,
+      "mech": {
+        "id": 255,
+        "name": "ghr-5n",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=255&l=6218958fb3673d33d931028f8be655e942853fa9"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Jagermech JM6-S",
+      "mech_id": 67,
+      "mech": {
+        "id": 67,
+        "name": "jm6-s",
+        "chassis": "jagermech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=67&l=13e02ebd66d7b9e632af745d259a4031bd2ec494"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Quickdraw QKD-4H",
+      "mech_id": 83,
+      "mech": {
+        "id": 83,
+        "name": "qkd-4h",
+        "chassis": "quickdraw",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=83&l=f9f55b249f0b996d4f264a10029b621627f3b65a"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Catapult CPLT-C4",
+      "mech_id": 24,
+      "mech": {
+        "id": 24,
+        "name": "cplt-c4",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=24&l=29fba8f7799e9c58f42b2db56282462e6a05afb8"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Jagermech JM6-A",
+      "mech_id": 66,
+      "mech": {
+        "id": 66,
+        "name": "jm6-a",
+        "chassis": "jagermech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=66&l=3150d2d7d4e84564f59cc3e3ad63b5eb7e03960c"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Jagermech Firebrand",
+      "mech_id": 81,
+      "mech": {
+        "id": 81,
+        "name": "jm6-fb",
+        "chassis": "jagermech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=81&l=5e7c12662138952a7282d055fadd904cbee7c356"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract CTF-0XP",
+      "mech_id": 311,
+      "mech": {
+        "id": 311,
+        "name": "ctf-0xp",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=311&l=bff0519669dfae18485833380f26fd23cca3393e"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Marauder MAD-5D",
+      "mech_id": 346,
+      "mech": {
+        "id": 346,
+        "name": "mad-5d",
+        "chassis": "marauder",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=346&l=f96ff993cf1fe02d3cfc9076165c12b1f945ae54"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract Ilya Muromets",
+      "mech_id": 54,
+      "mech": {
+        "id": 54,
+        "name": "ctf-im",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=54&l=45fc57eba4ffa788d0956f41758e88b87dbc86b8"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Archer Tempest",
+      "mech_id": 395,
+      "mech": {
+        "id": 395,
+        "name": "arc-t",
+        "chassis": "archer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=395&l=e4201b03c1dd5c18555b98ee4ed69dd6a30a959c"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "ARC-5W",
+      "mech_id": 394,
+      "mech": {
+        "id": 394,
+        "name": "arc-5w",
+        "chassis": "archer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=394&l=213f3fc5534f9e193bebe4c4cc97128b8baddb34"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract CTF-3L",
+      "mech_id": 464,
+      "mech": {
+        "id": 464,
+        "name": "ctf-3ll",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=464&l=50c8b8db2838cc76a0af8b4dc506a09a5b04a8c5"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Catapult CPLT-C1",
+      "mech_id": 12,
+      "mech": {
+        "id": 12,
+        "name": "cplt-c1",
+        "chassis": "catapult",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=12&l=d1a6329c09a3e451acf42b7566c4415f7a3f19dc"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Warhammer WHM-7S",
+      "mech_id": 384,
+      "mech": {
+        "id": 384,
+        "name": "whm-7s",
+        "chassis": "warhammer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=384&l=212255bb6e6442aeaba8a9635f03a9896584cdce"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Thunderbolt TDR-9S",
+      "mech_id": 155,
+      "mech": {
+        "id": 155,
+        "name": "tdr-9s",
+        "chassis": "thunderbolt",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=155&l=27234ab2922b1dbc780dc9541c67c28a05d757e9"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract CTF-1X",
+      "mech_id": 41,
+      "mech": {
+        "id": 41,
+        "name": "ctf-1x",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=41&l=7d9ebeddb166a717653c56a82cddce5d32c44dfb"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract CTF-4X",
+      "mech_id": 44,
+      "mech": {
+        "id": 44,
+        "name": "ctf-4x",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=44&l=1ef7072e317476f5e6f8cad425083c711cc2e272"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion Protector",
+      "mech_id": 97,
+      "mech": {
+        "id": 97,
+        "name": "on1-p",
+        "chassis": "orion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=97&l=53d6bceabd3d3790720fa855c75b82cc8cd4f6a4"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Grasshopper GHR-5J",
+      "mech_id": 253,
+      "mech": {
+        "id": 253,
+        "name": "ghr-5j",
+        "chassis": "grasshopper",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=253&l=1d6adb8cb4d6b13ddf5a7cff87f94d524bf96aec"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion ON1-VA",
+      "mech_id": 101,
+      "mech": {
+        "id": 101,
+        "name": "on1-va",
+        "chassis": "orion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=101&l=f9dfbe82207298daad6d67406908301aacdb49ad"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion ON1-K",
+      "mech_id": 99,
+      "mech": {
+        "id": 99,
+        "name": "on1-k",
+        "chassis": "orion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=99&l=89b9ae3c0493b217535d1263805b88056132d6cc"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Dragon Flame",
+      "mech_id": 56,
+      "mech": {
+        "id": 56,
+        "name": "drg-flame",
+        "chassis": "dragon",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=56&l=dd67b1df84638e2c1e7c1fd19d557a062d431cc7"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Dragon DRG-1N",
+      "mech_id": 10,
+      "mech": {
+        "id": 10,
+        "name": "drg-1n",
+        "chassis": "dragon",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=10&l=8e47b50bd3e4594155448c7442a25a81dfafbdf2"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Archer ARC-5S",
+      "mech_id": 393,
+      "mech": {
+        "id": 393,
+        "name": "arc-5s",
+        "chassis": "archer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=393&l=59db0efb59855177b1f94818db66330c10695572"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Archer ARC-2R",
+      "mech_id": 392,
+      "mech": {
+        "id": 392,
+        "name": "arc-2r",
+        "chassis": "archer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=392&l=b5c1369b7719772b4b5d242294fe7ab18d96ccaf"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Cataphract CTF-2X",
+      "mech_id": 42,
+      "mech": {
+        "id": 42,
+        "name": "ctf-2x",
+        "chassis": "cataphract",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=42&l=8e264e00f0073f440a19d03bbbc30ac6e141ef28"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion ON1-M",
+      "mech_id": 98,
+      "mech": {
+        "id": 98,
+        "name": "on1-m",
+        "chassis": "orion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=98&l=161b35e82181afbfc0b8c1e6e6ffa3ac02ec7363"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Quickdraw IV-Four",
+      "mech_id": 158,
+      "mech": {
+        "id": 158,
+        "name": "qkd-iv4",
+        "chassis": "quickdraw",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=158&l=efaca29211056e577a6272c6fa8570d4902aff9d"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Dragon DRG-1C",
+      "mech_id": 11,
+      "mech": {
+        "id": 11,
+        "name": "drg-1c",
+        "chassis": "dragon",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=11&l=31f71d5c3de8a4200d88b1a43e18450a2005b6ab"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Dragon Fang",
+      "mech_id": 55,
+      "mech": {
+        "id": 55,
+        "name": "drg-fang",
+        "chassis": "dragon",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=55&l=fd946028076caa72f1f706152293210d00b42037"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Dragon DRG-5N",
+      "mech_id": 23,
+      "mech": {
+        "id": 23,
+        "name": "drg-5n",
+        "chassis": "dragon",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=23&l=520b569881f571be6bbf1e6a0651f6bc63dd7684"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Enforcer ENF-4R",
+      "mech_id": 249,
+      "mech": {
+        "id": 249,
+        "name": "enf-4r",
+        "chassis": "enforcer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=249&l=8a52fb06a67cc2e47a2da3a6f3777c2a738c15ed"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Griffin Sparky",
+      "mech_id": 210,
+      "mech": {
+        "id": 210,
+        "name": "grf-1e",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=210&l=6456fa30d8aedd7ee3fd2c78b722dbb97f544e36"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Trebuchet TBT-5J",
+      "mech_id": 61,
+      "mech": {
+        "id": 61,
+        "name": "tbt-5j",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=61&l=f99c691ec805a52aed0d9c295ed8065fbf2d897b"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Griffin GRF-3M",
+      "mech_id": 128,
+      "mech": {
+        "id": 128,
+        "name": "grf-3m",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=128&l=5e91ee24f99a315aff4e9b9bdf97549881d33128"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Wolverine WVR-6K",
+      "mech_id": 131,
+      "mech": {
+        "id": 131,
+        "name": "wvr-6k",
+        "chassis": "wolverine",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=131&l=ade0bddc4700dec8e91b39941d577b4a663d369b"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback HBK-4P",
+      "mech_id": 2,
+      "mech": {
+        "id": 2,
+        "name": "hbk-4p",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=2&l=58d65d75cb5cc998608859755d3068853ff2332e"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Blackjack BJ-1",
+      "mech_id": 77,
+      "mech": {
+        "id": 77,
+        "name": "bj-1",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=77&l=6eb1b24706f903f3f0fc155533008b9eeb5202af"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Blackjack BJ-1DC",
+      "mech_id": 78,
+      "mech": {
+        "id": 78,
+        "name": "bj-1dc",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=78&l=9a65a91734f978f698bbd52a9e05ef8d0ede669c"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Blackjack Arrow",
+      "mech_id": 159,
+      "mech": {
+        "id": 159,
+        "name": "bj-a",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=159&l=ff8addffe985219e15f443e514af9c1c17923af0"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Crab CRB-27B",
+      "mech_id": 332,
+      "mech": {
+        "id": 332,
+        "name": "crb-27b",
+        "chassis": "crab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=332&l=9589474d71a123739816033fac64b18c63edd6e3"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback HBK-4J",
+      "mech_id": 21,
+      "mech": {
+        "id": 21,
+        "name": "hbk-4j",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=21&l=a9e88f8400b4a93ce0b1c56e3f69d9176557d785"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback HBK-4SP",
+      "mech_id": 22,
+      "mech": {
+        "id": 22,
+        "name": "hbk-4sp",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=22&l=9ac3caa641a4f1e98deb68db4a3bee5e39e4af5e"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Griffin GRF-2N",
+      "mech_id": 300,
+      "mech": {
+        "id": 300,
+        "name": "grf-2n",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=300&l=19eb7ea94a2d48b550f8ae423471935f097f6721"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Blackjack BJ-3",
+      "mech_id": 80,
+      "mech": {
+        "id": 80,
+        "name": "bj-3",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=80&l=22eb5cdeec6b7af026130b32d015e9307d25fc34"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Blackjack BJ-1X",
+      "mech_id": 79,
+      "mech": {
+        "id": 79,
+        "name": "bj-1x",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=79&l=aef58e3eb8b56f6a2d1476d103a030309d3a6902"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadowhawk SHD-2D2",
+      "mech_id": 111,
+      "mech": {
+        "id": 111,
+        "name": "shd-2d2",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=111&l=55889fd6c66ef992e566298740a1d14743b558e3"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Bushwacker BSW-P1",
+      "mech_id": 504,
+      "mech": {
+        "id": 504,
+        "name": "bsw-p1",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=504&l=1fc7c3a190018f77e5afd097289f4969889e61d4"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadowhawk SHD-2H",
+      "mech_id": 110,
+      "mech": {
+        "id": 110,
+        "name": "shd-2h",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=110&l=bd368f757025890120e6dfe1d6aed0ce8c3c1781"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Bushwacker BSW-X1",
+      "mech_id": 501,
+      "mech": {
+        "id": 501,
+        "name": "bsw-x1",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=501&l=bda2b7b176a4a50504b47a9fe4a9b53a5d6450d6"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Bushwacker BSW-X2",
+      "mech_id": 502,
+      "mech": {
+        "id": 502,
+        "name": "bsw-x2",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=502&l=f5b7538ac5f8eae364f693f17fa3b535055bd1c8"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback HBK-4G",
+      "mech_id": 1,
+      "mech": {
+        "id": 1,
+        "name": "hbk-4g",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=1&l=4ec2f97fd1d4ba977a747f5f92f625503311ade8"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadowhawk SHD-2K",
+      "mech_id": 154,
+      "mech": {
+        "id": 154,
+        "name": "shd-2k",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=154&l=9e8b36787a906ad967040f9cc187861ccec30183"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Blackjack BJ-2",
+      "mech_id": 463,
+      "mech": {
+        "id": 463,
+        "name": "bj-2l",
+        "chassis": "blackjack",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=463&l=68d8a29537249580df94ed534e183a620094dd2c"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Cicada CDA-3M",
+      "mech_id": 36,
+      "mech": {
+        "id": 36,
+        "name": "cda-3m",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=36&l=ff8acbb11ee95978f0a622ff9b3811614a176a36"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadowhawk SHD-5M",
+      "mech_id": 112,
+      "mech": {
+        "id": 112,
+        "name": "shd-5m",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=112&l=038626ee4e5a9fa8b4cdc527058d774b08aea016"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Centurion CN9-AL",
+      "mech_id": 28,
+      "mech": {
+        "id": 28,
+        "name": "cn9-al",
+        "chassis": "centurion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=28&l=bba9be4d06eb91a2028018a065a2f0b52f5df9cc"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Crab CRB-27SL",
+      "mech_id": 333,
+      "mech": {
+        "id": 333,
+        "name": "crb-27sl",
+        "chassis": "crab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=333&l=c197536ac80255db36d179457943ae78b446ca09"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Bushwacker High Roller",
+      "mech_id": 506,
+      "mech": {
+        "id": 506,
+        "name": "bsw-hr",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=506&l=7fa4adf8a8d10c9e7eee2b2015f7c0811cf2de5e"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Bushwacker BSW-P2",
+      "mech_id": 505,
+      "mech": {
+        "id": 505,
+        "name": "bsw-p2",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=505&l=73391e4efafab6efa2c145d2335e23c6f1608e84"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Bushwacker BSW-S2",
+      "mech_id": 503,
+      "mech": {
+        "id": 503,
+        "name": "bsw-s2",
+        "chassis": "bushwacker",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=503&l=834be5a88cae92b6a5779dba557b222527adde56"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Cicada CDA-2A",
+      "mech_id": 37,
+      "mech": {
+        "id": 37,
+        "name": "cda-2a",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=37&l=691c60e96e76cf8166da97447df8e5c8a8e9c8b9"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Cicada CDA-3F",
+      "mech_id": 339,
+      "mech": {
+        "id": 339,
+        "name": "cda-3fl",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=339&l=86f34a927912a3638e14b9d7680e11db4ed0ed3c"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Cicada CDA-2B",
+      "mech_id": 38,
+      "mech": {
+        "id": 38,
+        "name": "cda-2b",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=38&l=e0fa4b5b44907eda728766fb1b3fd8cfc7c14116"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Cicada X-5",
+      "mech_id": 64,
+      "mech": {
+        "id": 64,
+        "name": "cda-x5",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=64&l=994d7a521a09ee4c418cf0bd15d78975186504a1"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Enforcer ENF-5P",
+      "mech_id": 250,
+      "mech": {
+        "id": 250,
+        "name": "enf-5p",
+        "chassis": "enforcer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=250&l=a2cecc765791fe6d9c5f5be73db93f416c4b3fa6"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk PXH-2",
+      "mech_id": 416,
+      "mech": {
+        "id": 416,
+        "name": "pxh-2",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=416&l=89e6bc13198bb74383a4016ed6bdbe5a3d629c4a"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk PXH-1K",
+      "mech_id": 415,
+      "mech": {
+        "id": 415,
+        "name": "pxh-1k",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=415&l=a01b196883a002a829d1b5c0aac08302251e75ba"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk PXH-1B",
+      "mech_id": 414,
+      "mech": {
+        "id": 414,
+        "name": "pxh-1b",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=414&l=d1ec55096856d6de92328efece88dc7904348117"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback HBK-4H",
+      "mech_id": 9,
+      "mech": {
+        "id": 9,
+        "name": "hbk-4h",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=9&l=3ffcf9a06a9c69ff8158e8fdeccb0e7c0a42f1aa"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Trebuchet TBT-7M",
+      "mech_id": 59,
+      "mech": {
+        "id": 59,
+        "name": "tbt-7m",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=59&l=b731bc114197ec30195573ad95212e065ce10c2b"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Trebuchet Loup de Guerre",
+      "mech_id": 157,
+      "mech": {
+        "id": 157,
+        "name": "tbt-lg",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=157&l=f667afd36be5dfa97097340934019885f28d463e"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Kintaro KTO-20",
+      "mech_id": 94,
+      "mech": {
+        "id": 94,
+        "name": "kto-20",
+        "chassis": "kintaro",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=94&l=4db73da4da82640dc10334268b44a23e0b5ff892"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadowhawk Gray Death",
+      "mech_id": 223,
+      "mech": {
+        "id": 223,
+        "name": "shd-gd",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=223&l=71716f30f11a08c0fa695cf799c6d52ce0f9f917"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Wolverine WVR-6R",
+      "mech_id": 130,
+      "mech": {
+        "id": 130,
+        "name": "wvr-6r",
+        "chassis": "wolverine",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=130&l=2e0b0dea69b7e1c2b47531cf78e7b8ef25ba9f79"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Wolverine WVR-7K",
+      "mech_id": 132,
+      "mech": {
+        "id": 132,
+        "name": "wvr-7k",
+        "chassis": "wolverine",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=132&l=ee8386f76cc77002283561dc264df02a4aa7f5e0"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadowhawk SHD-2D",
+      "mech_id": 153,
+      "mech": {
+        "id": 153,
+        "name": "shd-2d",
+        "chassis": "shadowhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=153&l=565184c3ab43e796b8fabf164c80cf65337a300e"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Wolverine WVR-Q",
+      "mech_id": 316,
+      "mech": {
+        "id": 316,
+        "name": "wvr-q",
+        "chassis": "wolverine",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=316&l=45ca271503a556298a43047ab929d0eae59db965"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Vindicator VND-1AA",
+      "mech_id": 207,
+      "mech": {
+        "id": 207,
+        "name": "vnd-1aa",
+        "chassis": "vindicator",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=207&l=0fb05c0e3d59403aa3ea6a96cc6ab1c7af15e5ba"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Vindicator VND-1R",
+      "mech_id": 206,
+      "mech": {
+        "id": 206,
+        "name": "vnd-1r",
+        "chassis": "vindicator",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=206&l=139850af37aba5b1741b5668577c914c8a9077a1"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Crab CRB-27",
+      "mech_id": 330,
+      "mech": {
+        "id": 330,
+        "name": "crb-27",
+        "chassis": "crab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=330&l=f77b1bcaca9d4b303247addb3635425e95c61355"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Wolverine WVR-7D",
+      "mech_id": 340,
+      "mech": {
+        "id": 340,
+        "name": "wvr-7dl",
+        "chassis": "wolverine",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=340&l=7056ace6ecb0c3bd978abcf3d2696f04edca9ac5"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Trebuchet TBT-7K",
+      "mech_id": 63,
+      "mech": {
+        "id": 63,
+        "name": "tbt-7k",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=63&l=15c373179d1aad0d139c326194a4f212d99a9bc7"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Griffin GRF-1N",
+      "mech_id": 126,
+      "mech": {
+        "id": 126,
+        "name": "grf-1n",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=126&l=151dea7bc641fc4c1e9910d1f7033a19d463d61f"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Centurion CN9-A",
+      "mech_id": 7,
+      "mech": {
+        "id": 7,
+        "name": "cn9-a",
+        "chassis": "centurion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=7&l=c6316f20b4da807a0fbf95a0107603ff9ebd350b"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Centurion Yen Lo Wang",
+      "mech_id": 45,
+      "mech": {
+        "id": 45,
+        "name": "cn9-ylw",
+        "chassis": "centurion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=45&l=0a6108629e691afa31fa41575146bf3c60c5a512"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Trebuchet TBT-3C",
+      "mech_id": 60,
+      "mech": {
+        "id": 60,
+        "name": "tbt-3c",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=60&l=2a607da2eaf17ed65e239b54bb1b7c041860f4f5"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Centurion CN9-AH",
+      "mech_id": 242,
+      "mech": {
+        "id": 242,
+        "name": "cn9-ah-std",
+        "chassis": "centurion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=242&l=3c5832346960927e6ac1dec6cb52f6edc3b43553"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Crab CRB-20",
+      "mech_id": 331,
+      "mech": {
+        "id": 331,
+        "name": "crb-20",
+        "chassis": "crab",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=331&l=b80fb0786997604cca4ef17ded5e8d72bac49b4c"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Enforcer ENF-4P",
+      "mech_id": 313,
+      "mech": {
+        "id": 313,
+        "name": "enf-4p",
+        "chassis": "enforcer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=313&l=e57e63b2a8833aeb8620ceeab739be9bdc2c2acb"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Enforcer ENF-5D",
+      "mech_id": 248,
+      "mech": {
+        "id": 248,
+        "name": "enf-5d",
+        "chassis": "enforcer",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=248&l=33279a602b636719543e8f351d06be84d308e8e4"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Trebuchet TBT-5N",
+      "mech_id": 62,
+      "mech": {
+        "id": 62,
+        "name": "tbt-5n",
+        "chassis": "trebuchet",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=62&l=d4f45d276a1155e9834cece7a771e87cda904736"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Griffin GRF-1S",
+      "mech_id": 127,
+      "mech": {
+        "id": 127,
+        "name": "grf-1s",
+        "chassis": "griffin",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=127&l=6810ffab6b70890d993dbf0a7019b4c264ebe9d4"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Kintaro KTO-18",
+      "mech_id": 95,
+      "mech": {
+        "id": 95,
+        "name": "kto-18",
+        "chassis": "kintaro",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=95&l=72f844be28862d8789ff796cbb44ac90b6d52c0a"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Kintaro KTO-19",
+      "mech_id": 96,
+      "mech": {
+        "id": 96,
+        "name": "kto-19",
+        "chassis": "kintaro",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=96&l=5b36b07336f968e8d4ab9f1926ed3537027ed412"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Kintaro Golden Boy",
+      "mech_id": 93,
+      "mech": {
+        "id": 93,
+        "name": "kto-gb",
+        "chassis": "kintaro",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=93&l=3592c8289feb3fac95111c0c7e34d63dc5b256a5"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback Grid Iron",
+      "mech_id": 133,
+      "mech": {
+        "id": 133,
+        "name": "hbk-gi",
+        "chassis": "hunchback",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=133&l=cf58604e931c3e6306d740c787be518dc32d96af"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Centurion CN9-D",
+      "mech_id": 29,
+      "mech": {
+        "id": 29,
+        "name": "cn9-d",
+        "chassis": "centurion",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=29&l=1824caa25967a709e626ae690f09a16c6bfd5d65"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk\u00a0PXH-1",
+      "mech_id": 413,
+      "mech": {
+        "id": 413,
+        "name": "pxh-1",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=413&l=f3bb1061d170d0793e58c588b121576c52ded0d5"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk PXH-3S",
+      "mech_id": 417,
+      "mech": {
+        "id": 417,
+        "name": "pxh-3s",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=417&l=17cc98ebe1bf354feabbb7d0b282b0c692e7ab36"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk Kuroi Kiri",
+      "mech_id": 419,
+      "mech": {
+        "id": 419,
+        "name": "pxh-kk",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=419&l=a54461b04778c7438f313c69725c6dd322d120a4"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Phoenix Hawk Roc",
+      "mech_id": 418,
+      "mech": {
+        "id": 418,
+        "name": "pxh-r",
+        "chassis": "phoenixhawk",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=418&l=87f88fda39993c1cd83d430370c2dc252a5eac32"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Vindicator VND-1X",
+      "mech_id": 208,
+      "mech": {
+        "id": 208,
+        "name": "vnd-1x",
+        "chassis": "vindicator",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=208&l=b657c559ca0e8cd6fa4ac0bdfe820faf41ac5051"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Cicada CDA-3C",
+      "mech_id": 39,
+      "mech": {
+        "id": 39,
+        "name": "cda-3c",
+        "chassis": "cicada",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=39&l=29641aad7a63e2e416a83117488e9906bca39821"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Vindicator St. Ives\u2019 Blues",
+      "mech_id": 205,
+      "mech": {
+        "id": 205,
+        "name": "vnd-1sib",
+        "chassis": "vindicator",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=205&l=2533455467ef646df2f866c23f11b84ebf0bcecc"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Spider SDR-5K",
+      "mech_id": 53,
+      "mech": {
+        "id": 53,
+        "name": "sdr-5k",
+        "chassis": "spider",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=53&l=be5352f2671ca7d0f48a3447600d785d9640711d"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner Oxide",
+      "mech_id": 123,
+      "mech": {
+        "id": 123,
+        "name": "jr7-o",
+        "chassis": "jenner",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=123&l=1f6ef956408b7e95dca77cbba50300f2eb6f7a8b"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Raven RVN-4X",
+      "mech_id": 35,
+      "mech": {
+        "id": 35,
+        "name": "rvn-4x",
+        "chassis": "raven",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=35&l=e0f63c8327fe0393be12a4e22d9478c5d526ad2d"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Wolfhound WLF-2",
+      "mech_id": 335,
+      "mech": {
+        "id": 335,
+        "name": "wlf-2",
+        "chassis": "wolfhound",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=335&l=4af589cfb266ee1c82c6035c136f3d5ada74cc87"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Firestarter FS9-S",
+      "mech_id": 138,
+      "mech": {
+        "id": 138,
+        "name": "fs9-s",
+        "chassis": "firestarter",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=138&l=8e85371538bf318a8daa1d4111b376db008a7f7a"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Firestarter FS9-A",
+      "mech_id": 139,
+      "mech": {
+        "id": 139,
+        "name": "fs9-a",
+        "chassis": "firestarter",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=139&l=a8dcc098168b0b95ee353ae674c857b9fad1571e"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Firestarter FS9-K",
+      "mech_id": 141,
+      "mech": {
+        "id": 141,
+        "name": "fs9-k",
+        "chassis": "firestarter",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=141&l=76c769eb42db2384ef5473adcdf126600d3a858e"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Raven RVN-2X",
+      "mech_id": 34,
+      "mech": {
+        "id": 34,
+        "name": "rvn-2x",
+        "chassis": "raven",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=34&l=a0b7329fad1eaf85309eabfb15dc8a5a7f703974"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Panther PNT-10K",
+      "mech_id": 244,
+      "mech": {
+        "id": 244,
+        "name": "pnt-10k",
+        "chassis": "panther",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=244&l=eeabbcab54c17a7c41f0b0a5623edab61be0fb22"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust LCT-1E",
+      "mech_id": 151,
+      "mech": {
+        "id": 151,
+        "name": "lct-1e",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=151&l=5c8f3e598f6051050022dcc77cba70f7ab907803"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust Pirates\u2019 Bane",
+      "mech_id": 222,
+      "mech": {
+        "id": 222,
+        "name": "lct-pb",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=222&l=177832eb94235b1dc4cd9c776f6b9c435ab25c68"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust LCT-1V",
+      "mech_id": 106,
+      "mech": {
+        "id": 106,
+        "name": "lct-1v",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=106&l=32757982bc3167c76e35de1a22b25e057d6b07da"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner JR7-F",
+      "mech_id": 4,
+      "mech": {
+        "id": 4,
+        "name": "jr7-f",
+        "chassis": "jenner",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=4&l=46e21eabed3363453f61d76d0fafbc440267d6dc"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Firestarter FS9-H",
+      "mech_id": 140,
+      "mech": {
+        "id": 140,
+        "name": "fs9-h",
+        "chassis": "firestarter",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=140&l=c525e2654166433d54760376791a0f2b4e61e315"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Firestarter Ember",
+      "mech_id": 137,
+      "mech": {
+        "id": 137,
+        "name": "fs9-e",
+        "chassis": "firestarter",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=137&l=0247ea83c7262f87d6e797e46fbc05d89611eb52"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Wolfhound WLF-1A",
+      "mech_id": 337,
+      "mech": {
+        "id": 337,
+        "name": "wlf-1a",
+        "chassis": "wolfhound",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=337&l=19f93571279782a15ac561e7afe1836d01af1f88"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Wolfhound WLF-1",
+      "mech_id": 336,
+      "mech": {
+        "id": 336,
+        "name": "wlf-1",
+        "chassis": "wolfhound",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=336&l=b7b63691ff3b5509220068270cd0cf16f89b8c53"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Raven RVN-3L",
+      "mech_id": 33,
+      "mech": {
+        "id": 33,
+        "name": "rvn-3l",
+        "chassis": "raven",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=33&l=e3dcf56031e6841cd8246191868462d4aae44f58"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Wolfhound WLF-1B",
+      "mech_id": 338,
+      "mech": {
+        "id": 338,
+        "name": "wlf-1b",
+        "chassis": "wolfhound",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=338&l=8950fe222a7632f0be877baa68e3a3d9ce1a7717"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Urbanmech UM-R60L",
+      "mech_id": 277,
+      "mech": {
+        "id": 277,
+        "name": "um-r60l",
+        "chassis": "urbanmech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=277&l=41167c9c7e3a21932cda5f0ec8006d81c61f28fb"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner JR7-D",
+      "mech_id": 3,
+      "mech": {
+        "id": 3,
+        "name": "jr7-d",
+        "chassis": "jenner",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=3&l=23547a8c8b586b5e38908be8d614bc77505a3729"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner JR7-K",
+      "mech_id": 20,
+      "mech": {
+        "id": 20,
+        "name": "jr7-k",
+        "chassis": "jenner",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=20&l=93728cc25e33dedcfa41de93b8aa70d17d0c2e53"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Spider SDR-5D",
+      "mech_id": 52,
+      "mech": {
+        "id": 52,
+        "name": "sdr-5d",
+        "chassis": "spider",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=52&l=47e8137053f5b393b281d5ccb2773ea9325dc820"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Panther PNT-9R",
+      "mech_id": 246,
+      "mech": {
+        "id": 246,
+        "name": "pnt-9r",
+        "chassis": "panther",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=246&l=4037879f0e4290d5de4868fb9d1a4a2c386f8309"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Panther PNT-8Z",
+      "mech_id": 245,
+      "mech": {
+        "id": 245,
+        "name": "pnt-8z",
+        "chassis": "panther",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=245&l=faa6c2494ec5dddf4d7d17caa2693055582efd26"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust LCT-3M",
+      "mech_id": 107,
+      "mech": {
+        "id": 107,
+        "name": "lct-3m",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=107&l=ea5479bf9a81b147b9aced49d97e5d6caf7539e9"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Raven Huginn",
+      "mech_id": 148,
+      "mech": {
+        "id": 148,
+        "name": "rvn-h",
+        "chassis": "raven",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=148&l=feb30cde4ecca754dea3926d49c53a389f84077f"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Commando Death\u2019s Knell",
+      "mech_id": 57,
+      "mech": {
+        "id": 57,
+        "name": "com-tdk",
+        "chassis": "commando",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=57&l=1244f5ba3434a999da7257fccc9a9249cb396c69"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Urbanmech UM-R60",
+      "mech_id": 276,
+      "mech": {
+        "id": 276,
+        "name": "um-r60",
+        "chassis": "urbanmech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=276&l=d954fc123ab8fae242f06fde95ddec95caaea9b3"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust LCT-1M",
+      "mech_id": 152,
+      "mech": {
+        "id": 152,
+        "name": "lct-1m",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=152&l=0ff0720ab0a40d539d9fed9c6ac33528b186fe29"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust LCT-3S",
+      "mech_id": 108,
+      "mech": {
+        "id": 108,
+        "name": "lct-3s",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=108&l=7be2dc8ae9d310832372ff56fda4dae1733ba9d6"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Urbanmech UM-R63",
+      "mech_id": 275,
+      "mech": {
+        "id": 275,
+        "name": "um-r63",
+        "chassis": "urbanmech",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=275&l=dc61785a7ff2f5729e666969a11a7de2237ed3c4"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Panther PNT-10P",
+      "mech_id": 312,
+      "mech": {
+        "id": 312,
+        "name": "pnt-10p",
+        "chassis": "panther",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=312&l=3944dede344986b40149b8473a6b5cbdbb0ff78c"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Locust LCT-3V",
+      "mech_id": 302,
+      "mech": {
+        "id": 302,
+        "name": "lct-3v",
+        "chassis": "locust",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=302&l=d7dae0fdc2f4b4fad56581bd78a51a14a875dad0"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Commando COM-1D",
+      "mech_id": 27,
+      "mech": {
+        "id": 27,
+        "name": "com-1d",
+        "chassis": "commando",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=27&l=e1db55169c311b206947deae857d5273c753c942"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Commando COM-1B",
+      "mech_id": 26,
+      "mech": {
+        "id": 26,
+        "name": "com-1b",
+        "chassis": "commando",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=26&l=8d45e1a5ffc856c89bf71032169f5f0d58fdf8fb"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Commando COM-3A",
+      "mech_id": 6,
+      "mech": {
+        "id": 6,
+        "name": "com-3a",
+        "chassis": "commando",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=6&l=191666c67f54d0917d8a133841ab5e8f94097521"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Commando COM-2D",
+      "mech_id": 5,
+      "mech": {
+        "id": 5,
+        "name": "com-2d",
+        "chassis": "commando",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=5&l=835f551af572d778e9f4d8fe021c5218c8c7ea5e"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Spider SDR-5V",
+      "mech_id": 51,
+      "mech": {
+        "id": 51,
+        "name": "sdr-5v",
+        "chassis": "spider",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=51&l=a565d1f2fd5ceccc71fcfc7fa31ddb68d51c59de"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Spider Anansi",
+      "mech_id": 203,
+      "mech": {
+        "id": 203,
+        "name": "sdr-a",
+        "chassis": "spider",
+        "faction": "InnerSphere",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=203&l=c6ccca02e33fa66aaf1412ae3f42dac74b9b5123"
+    }
+  ],
+  "clan_variants_jan_2017": [
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Kodiak KDK-3",
+      "mech_id": 408,
+      "mech": {
+        "id": 408,
+        "name": "kdk-3",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=408&l=bc071ff0316dd0ea0b872e822c4d96cac5bdd684"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Kodiak KDK-4",
+      "mech_id": 409,
+      "mech": {
+        "id": 409,
+        "name": "kdk-4",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=409&l=0f526261baa9af14e24e036e49793cfddb3d3e6c"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Kodiak Spirit Bear",
+      "mech_id": 411,
+      "mech": {
+        "id": 411,
+        "name": "kdk-sb",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=411&l=59983565b2f664a3e14383c353d7145f1def166b"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Dire Wolf DWF-Prime/A",
+      "mech_id": 171,
+      "mech": {
+        "id": 171,
+        "name": "dwf-prime",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=171&l=8e79cb33d95bd7ae896b0beee0b92527aaefbaea"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder IIC MAD-IIC-A",
+      "mech_id": 495,
+      "mech": {
+        "id": 495,
+        "name": "mad-iic-a",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=495&l=84d994ac98e80e87b1706894c2bd9b65f667c316"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Dire Wolf DWF-S",
+      "mech_id": 261,
+      "mech": {
+        "id": 261,
+        "name": "dwf-s",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=261&l=8846d75b27d2454a114600c24f269f9709a7963a"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Dire Wolf DWF-W",
+      "mech_id": 303,
+      "mech": {
+        "id": 303,
+        "name": "dwf-w",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=303&l=47099d8b3149fe39887f395ac91969c1e3ce1cc7"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Dire Wolf DWF-B",
+      "mech_id": 173,
+      "mech": {
+        "id": 173,
+        "name": "dwf-b",
+        "chassis": "direwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=173&l=10eab4149dd7a7fcdb4584ec78c547f70d448170"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder IIC Scorch",
+      "mech_id": 499,
+      "mech": {
+        "id": 499,
+        "name": "mad-iic-sc",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=499&l=2b542765b10c33692351885b42f4cf6201de5e40"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder MAD-IIC",
+      "mech_id": 493,
+      "mech": {
+        "id": 493,
+        "name": "mad-iic",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=493&l=4829c2eb1a2096a3b05fb7d17c0a4e78f1e7eef6"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Kodiak KDK-2",
+      "mech_id": 407,
+      "mech": {
+        "id": 407,
+        "name": "kdk-2",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=407&l=8aeea99b506ffdfee57ad97e58a7c87dbc9cdf0c"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Kodiak KDK-5",
+      "mech_id": 410,
+      "mech": {
+        "id": 410,
+        "name": "kdk-5",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=410&l=c6169e401a0db38aa6ae34ecc0beeedc7a7d7c8d"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Kodiak KDK-1",
+      "mech_id": 406,
+      "mech": {
+        "id": 406,
+        "name": "kdk-1",
+        "chassis": "kodiak",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=406&l=90d75f05fd7d80427f4b41660f6e72f5573199bb"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder IIC MAD-IIC-C",
+      "mech_id": 497,
+      "mech": {
+        "id": 497,
+        "name": "mad-iic-c",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=497&l=9c6b2e119831d0ab2157af65b50eb9d1e45e06f1"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder IIC MAD-IIC-D",
+      "mech_id": 498,
+      "mech": {
+        "id": 498,
+        "name": "mad-iic-d",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=498&l=eb512dbbe54912159772936b0d7e9c1cd32484fa"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Executioner EXE-Prime/A/B/C/D",
+      "mech_id": 285,
+      "mech": {
+        "id": 285,
+        "name": "exe-prime",
+        "chassis": "executioner",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=285&l=e4e867a96afe756b317c70e4be4f8f36ff2ff577"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder IIC MAD-IIC-B",
+      "mech_id": 496,
+      "mech": {
+        "id": 496,
+        "name": "mad-iic-b",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=496&l=0775d0f9c7a604cdc9b7c3159e8d71a0f677f175"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Marauder IIC MAD-IIC-8",
+      "mech_id": 494,
+      "mech": {
+        "id": 494,
+        "name": "mad-iic-8",
+        "chassis": "marauderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=494&l=8a5817d4357d34ad88f6e2076ca862ca438dee04"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander IIC HGN-IIC-C",
+      "mech_id": 380,
+      "mech": {
+        "id": 380,
+        "name": "hgn-iic-c",
+        "chassis": "highlanderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=380&l=93e85f51270fdbd3cd951929da1248a1fb05fc12"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Warhawk WHK-C",
+      "mech_id": 271,
+      "mech": {
+        "id": 271,
+        "name": "whk-c",
+        "chassis": "warhawk",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=271&l=8454e56052bc97c9500a38051214d8006fe8da07"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Warhawk WHK-Prime",
+      "mech_id": 191,
+      "mech": {
+        "id": 191,
+        "name": "whk-prime",
+        "chassis": "warhawk",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=191&l=7d9d6160528c40d4143d6e450f3efaac92fdebce"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Warhawk WHK-B",
+      "mech_id": 193,
+      "mech": {
+        "id": 193,
+        "name": "whk-b",
+        "chassis": "warhawk",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=193&l=0ab7ac772b9dfc8295643e81750b71e6d99e7335"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Warhawk WHK-A",
+      "mech_id": 192,
+      "mech": {
+        "id": 192,
+        "name": "whk-a",
+        "chassis": "warhawk",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=192&l=c9a6389e3dec13e9f3c33f25652a0a5ee3b68790"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander IIC HGN-IIC",
+      "mech_id": 377,
+      "mech": {
+        "id": 377,
+        "name": "hgn-iic",
+        "chassis": "highlanderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=377&l=6fa83980ab03e83cdabcd54c30c69c5fddbe9df8"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Gargoyle GAR-D",
+      "mech_id": 236,
+      "mech": {
+        "id": 236,
+        "name": "gar-d",
+        "chassis": "gargoyle",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=236&l=08d82f24dd848c1394bb8c97ffb970fed3c60030"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander IIC HGN-IIC-B",
+      "mech_id": 379,
+      "mech": {
+        "id": 379,
+        "name": "hgn-iic-b",
+        "chassis": "highlanderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=379&l=4e1fe3b8c458a10ffc13d108517e4b53703e2cce"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Highlander IIC HGN-IIC-A",
+      "mech_id": 378,
+      "mech": {
+        "id": 378,
+        "name": "hgn-iic-a",
+        "chassis": "highlanderiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=378&l=f62f50907599dd90e19ebdf61ed3b6fedbc8d327"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Gargoyle GAR-Prime",
+      "mech_id": 234,
+      "mech": {
+        "id": 234,
+        "name": "gar-prime",
+        "chassis": "gargoyle",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=234&l=88a7e10ab48371c5898652b7809890721f2eebdc"
+    },
+    {
+      "section": "Assaults",
+      "tier": "",
+      "label": "Gargoyle GAR-A>B/C",
+      "mech_id": 235,
+      "mech": {
+        "id": 235,
+        "name": "gar-a",
+        "chassis": "gargoyle",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=235&l=fa9201837f34d6046e94b5f7f1cdb8dd19d6d227"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Night Gyr NTG-Prime/A/B/C/D/JK",
+      "mech_id": 442,
+      "mech": {
+        "id": 442,
+        "name": "ntg-prime",
+        "chassis": "nightgyr",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=442&l=696cb692026f8e099821a69599327a76960407ab"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Timber Wolf TBR-Prime/A/C/D",
+      "mech_id": 163,
+      "mech": {
+        "id": 163,
+        "name": "tbr-prime",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=163&l=fbcb0d638c91b2b78e9bcd9a8346ca48ef4bd724"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Timber Wolf TBR-S",
+      "mech_id": 165,
+      "mech": {
+        "id": 165,
+        "name": "tbr-s",
+        "chassis": "timberwolf",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=165&l=e2abe09060fa70971bac3a99ca9ddd6a9c56a8e5"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Summoner SMN-D>B/C/F/M>Prime/PD",
+      "mech_id": 189,
+      "mech": {
+        "id": 189,
+        "name": "smn-d",
+        "chassis": "summoner",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=189&l=9dbabda6d864ee49dbd3eaae5d9e38974b08576c"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Hellbringer HBR-Prime/A/B/F",
+      "mech_id": 230,
+      "mech": {
+        "id": 230,
+        "name": "hbr-prime",
+        "chassis": "hellbringer",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=230&l=99abbb104c02f5e6754e694525775e53b2ad62f5"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Ebon Jaguar EBJ-Prime/A/B/C",
+      "mech_id": 280,
+      "mech": {
+        "id": 280,
+        "name": "ebj-prime",
+        "chassis": "ebonjaguar",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=280&l=4ee067e12a284ed701fedcd7ec4573b12715fe93"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion IIC ON1-IIC-C",
+      "mech_id": 375,
+      "mech": {
+        "id": 375,
+        "name": "on1-iic-c",
+        "chassis": "orioniic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=375&l=42ee8e649fb21ca14b2266425831499dc36e3b88"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion IIC ON1-IIC-B",
+      "mech_id": 374,
+      "mech": {
+        "id": 374,
+        "name": "on1-iic-b",
+        "chassis": "orioniic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=374&l=a3509c9854fbca2be6db6a1934f2984faa1f1105"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion IIC ON1-IIC-A",
+      "mech_id": 373,
+      "mech": {
+        "id": 373,
+        "name": "on1-iic-a",
+        "chassis": "orioniic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=373&l=0ec2e52c5c81f8ef0ef75fa30396723de0c38579"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Linebacker LBK-Prime",
+      "mech_id": 470,
+      "mech": {
+        "id": 470,
+        "name": "lbk-prime",
+        "chassis": "linebacker",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=470&l=257d0e7be34fb9a6e7f2976e51b9f8f1f1935ff3"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Linebacker LBK-Prime/A/B/C/D/RL,",
+      "mech_id": 470,
+      "mech": {
+        "id": 470,
+        "name": "lbk-prime",
+        "chassis": "linebacker",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=470&l=ace626526c6d4e9aadc975e90dc65970c03121ea"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Orion IIC ON1-IIC",
+      "mech_id": 372,
+      "mech": {
+        "id": 372,
+        "name": "on1-iic",
+        "chassis": "orioniic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=372&l=af907dec0f208632d4ca41c8d130156c56b7449e"
+    },
+    {
+      "section": "Heavies",
+      "tier": "",
+      "label": "Mad Dog MDD-B>A>C>Prime",
+      "mech_id": 214,
+      "mech": {
+        "id": 214,
+        "name": "mdd-b",
+        "chassis": "maddog",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=214&l=6d22ccf34b78d268e01e885a32d2cd16c03fdc95"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback IIC HBK-IIC-A",
+      "mech_id": 368,
+      "mech": {
+        "id": 368,
+        "name": "hbk-iic-a",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=368&l=9ca393743063845758ecb367dc0a1f9d4ec4cb84"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback IIC HBK-IIC",
+      "mech_id": 367,
+      "mech": {
+        "id": 367,
+        "name": "hbk-iic",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=367&l=84ffa1fb1602a0f7dd881073ac74603448d0ee29"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback IIC HBK-IIC-C",
+      "mech_id": 370,
+      "mech": {
+        "id": 370,
+        "name": "hbk-iic-c",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=370&l=89af4cfe0db632db11becab89fb04b189cfb5388"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Nova NVA-A",
+      "mech_id": 267,
+      "mech": {
+        "id": 267,
+        "name": "nva-a",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=267&l=cc76e42b349fad6c39cd68ef0cc4f8c0c3064881"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Huntsman HMN-A/B/C/P",
+      "mech_id": 457,
+      "mech": {
+        "id": 457,
+        "name": "hmn-prime",
+        "chassis": "huntsman",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=457&l=a05113ebd1f3f5ef0d7879ba5718e41b652a34dd"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Nova NVA-A/C/S/BK>B>D>Prime",
+      "mech_id": 307,
+      "mech": {
+        "id": 307,
+        "name": "nva-c",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=307&l=e158d8d8243cba614ccb85451578e3568b559b0a"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Huntsman Pakhet",
+      "mech_id": 462,
+      "mech": {
+        "id": 462,
+        "name": "hmn-pa",
+        "chassis": "huntsman",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=462&l=51f06e92f84a3857bc5e9f496fa04a74c16b3c9e"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Nova NVA-Prime",
+      "mech_id": 179,
+      "mech": {
+        "id": 179,
+        "name": "nva-prime",
+        "chassis": "nova",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=179&l=9bf9f26bf46b62633810a0894dc8c28780bc9707"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Huntsman HMN-Prime",
+      "mech_id": 457,
+      "mech": {
+        "id": 457,
+        "name": "hmn-prime",
+        "chassis": "huntsman",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=457&l=694479d25844bb2aa10f9685a0e6c94eb4c3557f"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Stormcrow SCR-Prime/A/B/C/D",
+      "mech_id": 183,
+      "mech": {
+        "id": 183,
+        "name": "scr-prime",
+        "chassis": "stormcrow",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=183&l=c18b1c5dcca3c3f632f0b479236f62938b9b72b0"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Shadow Cat SHC-Prime>A>P>B",
+      "mech_id": 296,
+      "mech": {
+        "id": 296,
+        "name": "shc-prime",
+        "chassis": "shadowcat",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=296&l=a432bd9d8e28650aeb27c379154edb27cc6a3f36"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Hunchback IIC HBK-IIC-B",
+      "mech_id": 369,
+      "mech": {
+        "id": 369,
+        "name": "hbk-iic-b",
+        "chassis": "hunchbackiic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=369&l=907a966331f973eafc0f79bb2cc2427d2b9d914a"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Ice Ferret IFR-C>B>A",
+      "mech_id": 221,
+      "mech": {
+        "id": 221,
+        "name": "ifr-c",
+        "chassis": "iceferret",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=221&l=9bc902df05b3ac5bb1d2efb37fa4814c0a17ab1d"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Ice Ferret IFR-D",
+      "mech_id": 263,
+      "mech": {
+        "id": 263,
+        "name": "ifr-d",
+        "chassis": "iceferret",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=263&l=e1b7d757cc4eb98e942df55ef8bfd6d760f0b3df"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Ice Ferret IFR-Prime",
+      "mech_id": 219,
+      "mech": {
+        "id": 219,
+        "name": "ifr-prime",
+        "chassis": "iceferret",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=219&l=832c145fc5277c36bdfbeae5d2075d4e1efd11db"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Viper VPR-A",
+      "mech_id": 423,
+      "mech": {
+        "id": 423,
+        "name": "vpr-a",
+        "chassis": "viper",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=423&l=b55dfa4d7cc4bff26d5bfb48ed6c9d846167b320"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Viper Medusa",
+      "mech_id": 427,
+      "mech": {
+        "id": 427,
+        "name": "vpr-m",
+        "chassis": "viper",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=427&l=ee7b78a9d311e679a8cb8972ec17c57903dfcda5"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Viper VPR-C",
+      "mech_id": 425,
+      "mech": {
+        "id": 425,
+        "name": "vpr-c",
+        "chassis": "viper",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=425&l=9df5567cfa3f124f78c1e48a36756c077ee0dab6"
+    },
+    {
+      "section": "Mediums",
+      "tier": "",
+      "label": "Viper VPR-Prime/B/D",
+      "mech_id": 422,
+      "mech": {
+        "id": 422,
+        "name": "vpr-prime",
+        "chassis": "viper",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=422&l=2edf873e9fbafb0cefdabc3bcb9b32d3765f29b4"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Arctic Cheetah ACH-Prime>A>B>C",
+      "mech_id": 291,
+      "mech": {
+        "id": 291,
+        "name": "ach-prime",
+        "chassis": "arcticcheetah",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=291&l=e26a69ccce3a2ed2ed6486943e0ca629500a4d36"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner IIC JR7-IIC",
+      "mech_id": 362,
+      "mech": {
+        "id": 362,
+        "name": "jr7-iic",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=362&l=2b0dc85772dfde2982f0f9b78d4a26dceb025573"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner IIC JR7-IIC-A",
+      "mech_id": 365,
+      "mech": {
+        "id": 365,
+        "name": "jr7-iic-a",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=365&l=f0adb3997831d2cd6212f66bd2fe5627249a9f00"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner IIC JR7-IIC-3",
+      "mech_id": 364,
+      "mech": {
+        "id": 364,
+        "name": "jr7-iic-3",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=364&l=dac14162256b0c429eb546dcbef528786076ea04"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Jenner IIC JR7-IIC-2",
+      "mech_id": 363,
+      "mech": {
+        "id": 363,
+        "name": "jr7-iic-2",
+        "chassis": "jenneriic",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=363&l=0e10f0c41d6ac2ae1094ccd7a4b8b263d5daef23"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Kit Fox KFX-Prime/C/D/S/PR",
+      "mech_id": 175,
+      "mech": {
+        "id": 175,
+        "name": "kfx-prime",
+        "chassis": "kitfox",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=175&l=ed4bfb37948d71e1db2bca23cc5c7df01c19ad15"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Adder ADR-Prime/A/B/D",
+      "mech_id": 167,
+      "mech": {
+        "id": 167,
+        "name": "adr-prime",
+        "chassis": "adder",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=167&l=d685cc7e1fcace37de30f5f0488c43ff32a95913"
+    },
+    {
+      "section": "Lights",
+      "tier": "",
+      "label": "Mist Lynx MLX-Prime/A/B/C/D",
+      "mech_id": 225,
+      "mech": {
+        "id": 225,
+        "name": "mlx-prime",
+        "chassis": "mistlynx",
+        "faction": "Clan",
+        "tons": 0
+      },
+      "url": "http://mwo.smurfy-net.de/mechlab#i=225&l=a609667f245bdc2c0f1fd88a94bcb514dcca4e8f"
+    }
+  ]
+}

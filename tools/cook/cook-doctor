@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -u
+export PATH="$HOME/.local/bin:$PATH"
+if [[ -s "$HOME/.nvm/nvm.sh" ]]; then
+  export NVM_DIR="$HOME/.nvm"
+  set +u
+  . "$NVM_DIR/nvm.sh"
+  set -u
+fi
+[ ! -f "$HOME/.config/cook/env.sh" ] || . "$HOME/.config/cook/env.sh"
+printf 'Distro: %s\nWorkspace: %s\n' "${WSL_DISTRO_NAME:-not-WSL}" "$PWD"
+missing=0
+for tool in bash git tmux node npm python3 uv rg fd fzf codex claude; do
+  if command -v "$tool" >/dev/null; then
+    printf '%-10s %s\n' "$tool" "$(command -v "$tool")"
+  else
+    printf '%-10s MISSING\n' "$tool"; missing=1
+  fi
+done
+printf '\nCook permissions: unrestricted, as explicitly selected during setup.\n'
+printf '\nProvider versions (do not prove authentication):\n'
+for tool in codex claude; do command -v "$tool" >/dev/null && "$tool" --version; done
+printf '\nCodex authentication status:\n'
+command -v codex >/dev/null && codex login status
+printf '\nClaude authentication status:\n'
+command -v claude >/dev/null && claude auth status
+printf '\nCook uses Codex + Claude. Gemini is optional and is not required.\n'
+printf 'Live readiness requires a new agent reply, not a successful process launch.\n'
+exit "$missing"

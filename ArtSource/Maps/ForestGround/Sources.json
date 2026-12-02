@@ -1,0 +1,107 @@
+{
+  "aerial_beach_02": {
+    "artists": [
+      "Rob Tuytel (All)"
+    ],
+    "files": {
+      "normal": {
+        "md5": "499ae923c3b41fce1b051cac8ba62dd2",
+        "name": "aerial_beach_02_nor_dx_2k.png",
+        "size": 9690224,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/aerial_beach_02/aerial_beach_02_nor_dx_2k.png"
+      },
+      "roughness": {
+        "md5": "7b4bb89b6a7a11b496f96afe6c46894d",
+        "name": "aerial_beach_02_rough_2k.png",
+        "size": 1780616,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/aerial_beach_02/aerial_beach_02_rough_2k.png"
+      }
+    },
+    "license": "CC0-1.0",
+    "size_m": [
+      20.0,
+      20.0
+    ],
+    "source": "https://polyhaven.com/a/aerial_beach_02",
+    "title": "Aerial Beach 02"
+  },
+  "aerial_rocks_02": {
+    "artists": [
+      "Rob Tuytel (All)"
+    ],
+    "files": {
+      "normal": {
+        "md5": "e14404311a35bb0f21a6c928be602ee0",
+        "name": "aerial_rocks_02_nor_dx_2k.png",
+        "size": 8795605,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/aerial_rocks_02/aerial_rocks_02_nor_dx_2k.png"
+      },
+      "roughness": {
+        "md5": "3c60088a402a38e47afa02f8a43f40f7",
+        "name": "aerial_rocks_02_rough_2k.png",
+        "size": 2352937,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/aerial_rocks_02/aerial_rocks_02_rough_2k.png"
+      }
+    },
+    "license": "CC0-1.0",
+    "size_m": [
+      50.0,
+      50.0
+    ],
+    "source": "https://polyhaven.com/a/aerial_rocks_02",
+    "title": "Aerial Rocks 02"
+  },
+  "coast_land_rocks_01": {
+    "artists": [
+      "Rob Tuytel (Photography, Processing)",
+      "Rico Cilliers (Tiling, Adjustments)"
+    ],
+    "files": {
+      "normal": {
+        "md5": "79447b755f20e49cbc1f88338faf73cf",
+        "name": "coast_land_rocks_01_nor_dx_2k.png",
+        "size": 23480426,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/coast_land_rocks_01/coast_land_rocks_01_nor_dx_2k.png"
+      },
+      "roughness": {
+        "md5": "4ee987dbd4e792b0ee619ee312457c14",
+        "name": "coast_land_rocks_01_rough_2k.png",
+        "size": 10086323,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/coast_land_rocks_01/coast_land_rocks_01_rough_2k.png"
+      }
+    },
+    "license": "CC0-1.0",
+    "size_m": [
+      20.0,
+      20.0
+    ],
+    "source": "https://polyhaven.com/a/coast_land_rocks_01",
+    "title": "Coast Land Rocks 01"
+  },
+  "marble_cliff_03": {
+    "artists": [
+      "Amal Kumar (All)"
+    ],
+    "files": {
+      "normal": {
+        "md5": "93196d18f8e42378fdd4aadf5fb96c60",
+        "name": "marble_cliff_03_nor_dx_2k.png",
+        "size": 21211411,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/marble_cliff_03/marble_cliff_03_nor_dx_2k.png"
+      },
+      "roughness": {
+        "md5": "03a466bd0f43fa6756520c262132a9a7",
+        "name": "marble_cliff_03_rough_2k.png",
+        "size": 6733574,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/marble_cliff_03/marble_cliff_03_rough_2k.png"
+      }
+    },
+    "license": "CC0-1.0",
+    "size_m": [
+      5.748,
+      5.748
+    ],
+    "source": "https://polyhaven.com/a/marble_cliff_03",
+    "title": "Marble Cliff 03"
+  }
+}

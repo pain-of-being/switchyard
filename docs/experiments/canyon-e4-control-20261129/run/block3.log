@@ -1,0 +1,32 @@
+Canyon 2017 AI Trainer | map=RetailCanyon2017(Survey+Terrain+Proxy) | threads=32 | format=8v8+12v12 | parent builds=75 | seed=20171022 | variants=0% | experiment
+Loaded init checkpoint /workspace/e4/run/block2/canyon_pilot_candidate.bin
+[Init | val] score=0.4676
+  close 30W-34L- 0D | dmg=1983 vs 2036 | focus=1588 | ff=92.5 | score=0.467
+  full  30W-34L- 0D | dmg=2299 vs 2321 | focus=1711 | ff=41.7 | score=0.468
+  8v8   30W-34L- 0D | dmg=1739 vs 1740 | focus=1325 | ff=43.3 | score=0.469
+  12v12 30W-34L- 0D | dmg=2543 vs 2617 | focus=1974 | ff=90.9 | score=0.466
+  PPO actor: 2 minibatches, peak sampled KL 0.0228
+[MAPPO Iter  1/ 6] timing | live decisions 617064 | collect 15.33s | update 52.07s
+  PPO actor: 321 minibatches, peak sampled KL 0.0230
+[MAPPO Iter  2/ 6] timing | live decisions 604577 | collect 17.83s | update 52.89s
+[MAPPO Iter  2/ 6] steps=604577 mean_r=0.0087 variants=0/64 eps, 0/1280 fits | val=0.4830 (close 0.547 full 0.419) [NEW BEST]
+  PPO actor: 171 minibatches, peak sampled KL 0.0237
+[MAPPO Iter  3/ 6] timing | live decisions 590371 | collect 15.23s | update 50.82s
+  PPO actor: 42 minibatches, peak sampled KL 0.0240
+[MAPPO Iter  4/ 6] timing | live decisions 632268 | collect 17.04s | update 53.54s
+[MAPPO Iter  4/ 6] steps=632268 mean_r=0.0085 variants=0/64 eps, 0/1280 fits | val=0.3801 (close 0.435 full 0.325)
+  PPO actor: 43 minibatches, peak sampled KL 0.0272
+[MAPPO Iter  5/ 6] timing | live decisions 642818 | collect 17.76s | update 54.44s
+  PPO actor: 133 minibatches, peak sampled KL 0.0322
+[MAPPO Iter  6/ 6] timing | live decisions 607100 | collect 17.10s | update 51.93s
+[MAPPO Iter  6/ 6] steps=607100 mean_r=0.0079 variants=0/64 eps, 0/1280 fits | val=0.3887 (close 0.405 full 0.372)
+[Selected | test] score=0.3784
+  close 20W-44L- 0D | dmg=1901 vs 2127 | focus=1537 | ff=88.9 | score=0.306
+  full  29W-35L- 0D | dmg=2233 vs 2343 | focus=1624 | ff=44.5 | score=0.450
+  8v8   21W-43L- 0D | dmg=1628 vs 1793 | focus=1203 | ff=42.3 | score=0.323
+  12v12 28W-36L- 0D | dmg=2506 vs 2677 | focus=1958 | ff=91.0 | score=0.434
+PPO variant usage: 0/384 episodes, 0/7680 fits (requested 0%)
+Timing | PPO collect 100.3s + update 315.7s for 3694198 live decisions | evaluation 114.5s | BC 0.0s
+
+=== DONE in 531.3s | best iter 2 | val 0.4830 | test 0.3784 ===
+Saved /workspace/e4/run/block3/canyon_pilot_candidate.bin

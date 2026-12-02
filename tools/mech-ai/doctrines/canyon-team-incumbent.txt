@@ -1,0 +1,4 @@
+bTradeTiming 1
+bTeamTempo 1
+bTeamRoutes 1
+LaneRadiusCm 500

@@ -1,0 +1,215 @@
+CANYON NETWORK
+Switchyard Windows playtest
+
+Extract the ZIP, then run MechPrototype.exe from the extracted folder.
+Double-click Scripts\Benchmark-Canyon.cmd for a 90-second Cinematic benchmark.
+Per-view and overall FPS are saved in Saved\CanyonBenchmarks with the run's game log.
+If Windows requests the Visual C++ runtime, the x64 installer is included under
+Engine/Extras/Redist/en-us. Press F1 in the cockpit for the full key reference.
+Scroll for more pages. The game opens in the hangar on October 2017 Canyon Network. If multiple training maps
+are installed, choose a Location on Home. Testing Grounds enters that map.
+Open Select Mech > My Bays and search by variant, such as JR7-D for the Jenner.
+Imported stock variants come with their factory weapons and are free to fly.
+On the Locust LCT-1E, 1 fires the paired medium lasers and 2 fires the paired smalls.
+Choose Standard under Settings > Audio to hear their original Switchyard sounds.
+Escape pauses the range with the cockpit HUD visible.
+Choose MechLab to refit during training, or Quit Match to return to the hangar.
+Open Settings in the hangar or pause menu. Controls lets you rebind keys and
+add alternates. Apply saves them for later launches. Display & View adjusts the window
+mode, resolution, VSync, frame limit, cockpit vertical FOV and menu scale.
+Graphics offers Low through Cinematic presets and independent render scale.
+Choose Run Benchmark in Graphics to measure Canyon with the settings you selected.
+Keep any new display mode or resolution first. Live FPS is visible in the
+cockpit and during the flythrough. Results return to this panel with average FPS
+for each area. Open Report Folder shows Summary.csv and the run's Settings.txt.
+Esc cancels.
+Textures controls sharpness. Shading & materials controls surface relief and
+close-up detail. Choose Apply, then Keep within 15 seconds if the display changed.
+Under Graphics, choose Renderer (next launch), Apply, and restart to use a supported
+renderer. New Windows profiles use DirectX 12 with Shader Model 6 on supported
+adapters. A renderer you have saved takes precedence. For a single launch, run
+MechPrototype.exe -d3d12 -sm6 for DX12, or use -vulkan for Vulkan. If the game
+closes during DX12 startup, launch it normally to recover on
+DirectX 11. You can also start it once with MechPrototype.exe -d3d11 -sm5.
+The game loops one recording for the session, including through deployment, pause and Mech Lab.
+During a match it fades to 25% of your chosen volume. Returning to the hangar restores your
+chosen level. Under Settings > Audio, switch Music on or off and adjust Music volume.
+Switching it off remembers the volume.
+Choose Apply to save both settings for the next launch, or Back to undo the preview.
+New pilots start with the Donald Trump sound pack. Under Settings > Audio, choose
+Standard or Donald Trump and select Apply to save your choice for future launches.
+Play Sample auditions a sound pack. Donald Trump voices cover weapons, engines,
+footsteps and canyon ambience. Each ER laser shuffles four vocal takes. Fit an AC/5 on either
+right-arm ballistic station of the Victor to hear “China” on each shot and a
+drawn-out take when the shared bin empties.
+
+DRIVE AND AIM
+W / S          Forward / reverse. Release to brake with throttle decay enabled.
+A / D          Steer the legs. The compass and minimap show leg and torso headings.
+Space          Hold for jump thrust. The sights shake while rising under power.
+               Projectiles leave along the sight at release. Each laser keeps its
+               firing offset for that burn and still follows your mouse.
+               Release thrust to steady your aim immediately. In flight the mech coasts
+               at its takeoff speed and heading. Steering and braking resume on contact.
+               You can select a new throttle for touchdown. Fuel recharges on landing.
+X              Cut throttle and brake.
+Numpad 1–9, 0  Cruise at 10–90% or 100%. Numpad + / - adjusts it by 10%.
+Numpad decimal Invert the throttle. Numpad * toggles throttle decay.
+               Top speed is 87.1 km/h forward or 58.0 km/h in reverse.
+               Num5 cruises at 47.7 km/h forward or 34.9 km/h in reverse.
+               The green mark is your command. The cyan pointer follows your speed.
+Mouse          Aim. C centers the torso. F brings the legs under the torso.
+Left Shift     Hold to invert arm lock. Right Shift also works. G toggles it.
+               The inner square follows the arms. Six group cooldown marks
+               stay with the torso. Locked aim responds immediately at the actuator rate.
+               A red reticle confirms damage dealt. Red arcs show where you took fire.
+Left Ctrl      Hold to look around independently of the weapons.
+Z / middle     Cycle 1x, 1.5x and 2x. Brackets step zoom. Top-row 0 resets it.
+V               Toggle 4.4x magnification inside the central cockpit sight.
+7 / 8 / 9      Set zoom level 1, 2 or maximum. Hold Shift to toggle that level.
+H / N          Toggle thermal or night vision. Press the active key for daylight.
+F3             Switch to the chase camera to see the walking legs and jump jets.
+               Press again to return to the cockpit.
+P              Shut down or start the reactor. Each takes 1.34 seconds.
+O              Override heat shutdown. Excess heat damages internal structure.
+Period         Toggle the cockpit lamp. Apostrophe toggles the heading instrument.
+
+MECH LAB
+Pilot Account  Register, confirm the code from your email, then sign in to
+               take your bays, loadouts and weapon groups between PCs.
+Select Mech    Each installed chassis is already in your bays. Add Mech gives
+               you another free copy with its own fit and weapon groups. New
+               bays have empty weapon mounts. Select a bay, Open Loadout, fit a
+               compatible laser, then Apply & rearm. Check its group before firing.
+               Drag across the mech to orbit the live preview.
+Weapon Groups  Click a group number or use the arrows and Right Ctrl to assign
+               a fitted weapon. Save stores group edits for the selected mech.
+L              Open the Mech Lab in the cockpit or from pause.
+               Click a hardpoint and then a compatible weapon, or drag the weapon
+               onto the hardpoint. Drag between compatible guns to swap them.
+               The Timber Wolf uses swappable OmniPods. The Victor has fixed
+               energy, ballistic, missile and AMS hardpoints.
+               Drag ammo onto an arm, torso or leg. Move a fitted bin to another
+               section, or drag a weapon or bin back to the warehouse to remove it.
+               Apply & rearm saves the selected bay's fit locally. Escape cancels.
+               Restore starter fit restores the ordinary unarmed starting configuration.
+Clan Gauss     Fit the rifle in a ballistic hardpoint on the Timber Wolf and
+               add Clan Gauss ammunition. Hold its weapon group for 0.75 s and
+               release while the charge bars are full. Each bin holds 10 shots.
+Large pulse    Fit the Clan laser to a Timber Wolf energy hardpoint or the IS
+               laser to a Victor energy hardpoint. Launch with -AuthoredAudio
+               to try the new recordings. The Standard track uses the 2017 voices.
+Engines        On the Victor, choose a standard or XL engine rated 160–400.
+               A higher rating increases top speed. The Timber Wolf uses its fixed XL 375.
+Armor          Select a section to adjust its plating. Torso sections have front
+               and rear sliders. The tonnage display updates as you edit. To deploy,
+               stay at or below 75 t on the Timber Wolf or 80 t on the Victor.
+
+FACTORY REFERENCE WEAPONS AND SENSORS
+These controls describe the armed Timber Wolf Prime reference fit. Fresh bays use
+the weapons you install and assign in the Lab. The Victor reference groups follow.
+1 / left mouse       Both arm-mounted ER large lasers
+2 / right mouse      Both arm-mounted ER medium lasers
+3 / mouse button 4   Left-torso medium pulse laser
+4 / mouse button 5   Both machine guns
+5                    Both LRM 20 launchers
+6                    Sixth weapon group, initially empty
+Victor factory fit   1 fires the PPC, 2 charges the Gauss rifle, 3 fires SRMs, and 4
+                     fires the paired pulse lasers. Hold 2 to fill the cockpit charge
+                     bars, then release while charged to fire.
+Arrow keys           Move the weapon/group cursor in the lower-right matrix
+Right Ctrl           Add or remove the selected mount in the highlighted group
+Backspace            Switch that group between volley and chain fire
+Backslash            Alpha strike
+Slash                Fire the highlighted group
+R                    Select a detected enemy. Personal sensors cover 60° either side of
+                     your sight. Repeated presses with steady aim step to the next contact
+                     and wrap. A lone contact stays selected. A wingman can share an enemy
+                     spot. A target that leaves your sensors stays tracked for 5 s, then is
+                     lost. Press R to acquire it again.
+= / -                Cycle forward / back through detected hostiles. Comma clears.
+Q                    Hold for detected enemy IDs and friendly pilot, chassis, range and health.
+Semicolon            Show or hide friendly identification.
+B                    Open the north-up canyon relief map. I toggles landmark and sensor information.
+Tab                  Hold for elapsed time, damage, kills and missile defense totals.
+
+The eight training targets use the original 2017 positions. The armor scan takes
+2 seconds below 300 m, 4.5 from 300 to under 500 m, and 7 at 500 m or more.
+To test guided fire, face a target, press R and keep the arm sight on it.
+When the rings turn red and the confirmation tone sounds, fire your fitted LRM group.
+The armed Prime reference fit uses group 5.
+The brackets mark the last known position
+through brief cover. Cover can intercept missiles.
+To try chain fire, highlight the first group, press Backspace and hold 1.
+A half-second volley can fire 2 Clan ER larges, 3 IS large/ER larges, 2 PPCs
+or 6 mediums per family at normal heat. Extra barrels in that family add heat.
+The stock Prime can fire every mount together at normal heat.
+Sweep a laser across a nearby target as it turns to leave a glowing cut.
+Watch it cool on the struck panel. Group 4 leaves pits and sparks. Group 5
+launches separate missiles that flash and smoke where they land.
+F6 repairs the targets and player, clears impact marks, refills stores and preserves group edits.
+
+CANYON ROUTES
+The default drop uses the October 2017 Testing Grounds position and heading.
+Press B for the relief map. The stone bridge carries the mech over the wash,
+with room to pass underneath. F3 shows the jump exhausts from behind the mech.
+For a team insertion, start MechPrototype.exe from a command prompt with
+/Game/LocalPlaytests/CanyonNetwork2017?Drop=Scouting_B_Alpha_3 -SkipHangar
+
+OPTIONAL EQUIPMENT DRILL
+F10 installs the range test equipment and activates the hostile lock simulator.
+Press F10 again to return to the canyon loadout. The combined drill equipment
+and its timings are training fixtures. Jump jets are fitted in both modes.
+Left Alt        Hold for MASC boost. Sustained stress damages the legs.
+J               Switch ECM between disrupt and counter. Counter reveals the far
+                target through jamming. Disrupt delays hostile lock acquisition.
+M               Toggle stealth armor. It breaks hostile acquisition and adds heat.
+Tilde           Toggle AMS. Armed AMS expends ammunition to intercept incoming fire.
+Insert / Home   Use cool shot / deploy a radar UAV.
+Page Up / Delete Designate an artillery / air strike on the surface under the sight.
+End             Use consumable slot 5. The test loadout carries four items.
+F6              Refill the current drill.
+
+CAMERAS AND RANGE TOOLS
+F4              Cycle the external model, range overlook and cockpit. Mouse orbits
+                the model. Scroll changes the inspection distance.
+F5              Enter or leave the observer. WASD flies, R/F changes altitude,
+                Left Shift boosts, and the mouse looks. P releases the pointer.
+                Tilde returns to the cockpit. F7 toggles the observer display.
+K               Eject into the observer. F6 redeploys.
+F8              Inspect the bounds of the target's posed parts and its per-section health table.
+F9              Show frame timing and the build ID.
+Shift + F11     Toggle the cockpit HUD.
+Print Screen    Save a screenshot. F12 also works. Alt + F4 exits.
+
+The lower-left pair shows your front and rear armor. R starts a scan. The upper-right
+pair and weapon list appear after 2 s below 300 m, 4.5 s from 300 to under 500 m,
+or 7 s from 500 m to the stock 800 m sensor limit. The scan and the readout keep
+running through the 5 s a lost target stays tracked. After that the target is lost
+and its banked scan time drains. The outline shows the armor on that facing and
+disappears when stripped. The fill shows structure, shared across both torso
+views. Destroyed structure disappears too. Missile lock has separate sight
+rings and cockpit tones. F8 shows exact points.
+The armed Prime reference has 460 armor and 237 structure. Its center torso has
+72 front and 18 rear armor over 46 shared structure. The Lab can change either plate.
+Damage left over after stripping the struck facing reaches structure on that hit.
+A broken arm or leg passes 40% of any excess to its side torso. A broken side
+torso passes 40% to the center torso, on the same facing.
+AC/5 rounds drop below the muzzle line over distance. Gauss and PPC shots fly straight.
+F6 repairs and rearms the drill. The center minimap is heading-up. Its gauges
+show speed, requested throttle, jump fuel and reactor heat in both training and duels.
+Incoming hits play a muffled cabin sound. Weapon impulse can jolt the view. The clock shows time
+on the range. Its blue and red tallies count targets disabled and incoming hits.
+
+Press F9 to see the build ID when reporting a playtest issue.
+Screenshots and logs are under MechPrototype/Saved in a writable extracted
+folder or %LOCALAPPDATA%/MechPrototype/Saved. Testing Grounds is single-player.
+Practice offline as a guest from Home and Testing Grounds; no sign-in is needed.
+For online play, run MechPrototype.exe from the matching private Windows playtest,
+sign in under Pilot Account, equip your mech, then choose Join Playtest.
+The first side to win two rounds wins the match. Rounds last up to five minutes.
+The result screen lists each pilot's damage. Choose Rematch to vote for a new
+series with the same fits, or Return to Hangar to leave.
+docs\canyon-duel.md covers duel controls, marking a disputed hit and the
+replay viewer in Replay\Replay-CanyonDuel.py.
+Range photographs and scans are credited in ArtCredits.txt.

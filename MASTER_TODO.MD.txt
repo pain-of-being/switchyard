@@ -1,0 +1,188 @@
+# Switchyard master TODO
+
+Updated November 22, 2026. This is the active backlog. [What is playable today](docs/development-status.md) ·
+[Private multiplayer playtest](docs/canyon-duel.md)
+
+## What counts as finished?
+
+The proposed first release is a private Windows PvP game. Two friends can install it, arm free mechs, join the
+same Canyon match from different homes, understand who won, play again, and come back another day with their
+fits intact. The same loop should work for two teams of two before we expand the roster. Solo training remains
+available with no account. Larger teams, additional modes and a public release are separate scope decisions.
+
+The first milestone uses first-to-two elimination with five-minute rounds. Survivors and then enemy damage
+decide a timeout. A disconnect grace period remains open. Published player capacity and hardware requirements
+should follow measurements on the intended host and PCs.
+
+## 1. Finish one online match from hangar to rematch
+
+- [ ] **Arm a fresh pilot.** The imported stock chassis arrive armed. New Timber Wolf and Victor bays have empty mounts. Offer
+  a one-click armed example or guide the pilot through fitting and grouping a gun. Preserve the empty build
+  option and saved custom fits. A first-time pilot should be able to deploy, fire and identify the group they
+  fired without help. [Bay defaults](Source/MechPrototype/RangeMechInventory.cpp)
+- [ ] **Get the right pilots into a match.** The shared host already wakes from Join Playtest. Show the
+  intended session, seats, teams, readiness and fitted mech before launch. Give friends a dependable way to
+  play together and a clear choice when the host is full, asleep, updating or running another version. Start
+  with the existing two- and four-seat formats. [Current join flow](docs/canyon-duel.md)
+- [x] **End the match.** Canyon uses the first side to two wins, a visible round clock, and drawn rounds
+  that replay. Pilots see a shared final score, personal result and individual damage. Everyone can vote for
+  a fresh series with the same fits or return to the hangar. [Match rules and local playtests](docs/canyon-duel.md#match-rules)
+- [ ] **Handle a missing pilot.** Today a replacement starts a fresh pairing. Specify what happens if a pilot
+  leaves while waiting, in combat or at the result screen. Support returning to the same seat during the grace
+  period and a forfeit or replacement after it. A finished match should score once even if somebody
+  disconnects at the finish.
+- [ ] **Complete the team cockpit.** Show allies, headings, known contacts, team state and the round objective
+  on a usable online map/scoreboard. Give a downed pilot a useful teammate view with the same sensor limits as
+  the surviving team. The online cockpit now has the heading-up minimap, sensor contacts, lance roster,
+  throttle, jump fuel, heat and round banner. The expanded battlegrid and teammate spectator view remain. [HUD routing](Source/MechPrototype/RangeHUD.cpp)
+
+## 2. Prove hit registration and capacity on the intended network
+
+- [ ] Run an ordinary signed-in duel between independent home connections, then run a hosted 2v2. Existing
+  evidence includes authenticated AWS duels, a deliberately impaired target, and four local game clients.
+  Capture a disputed exchange from both cockpits and the host with **U**. Exercise a moving limb, an exposed
+  rear plate, a fast peek back behind a ridge, a projectile crossing, and a teammate blocking a shot.
+  [How shots resolve and how to replay them](docs/canyon-duel.md)
+- [ ] Use those exchanges to set the fairness rule for late inputs and cover. Record ping, jitter, loss, input
+  age, rewind used, fallback to host history, and the two observed impact surfaces when a shot is disputed.
+  Verify that a poor connection on the target cannot make that target consistently unhittable for the other
+  pilots. Keep the 150 ms bound as the current baseline while collecting evidence.
+  [Host history](Source/MechPrototype/RangeDuelHistory.cpp) · [Replay viewer](Scripts/Replay-CanyonDuel.py)
+- [ ] Measure full rounds at the chosen pilot count with group fire, missiles, jumps and players
+  joining/leaving. Record host tick time against its 60 Hz budget, bandwidth per pilot, corrections and client
+  frame-time spikes. Check that score, ammunition, heat and armor agree at round end. Use the measured limit
+  to decide whether another host, a dedicated-server target or a larger team size earns its cost.
+  [Four-client scenario](Scripts/Test-CanyonTeams.ps1)
+
+## 3. Finish the combat and Mech Lab experience for the supported roster
+
+- [ ] **Pick the release arsenal.** The installed packs support 92 manual weapons and designators, including the October stock roster’s LB-X, Artemis, NARC, TAG, ATM and rotary families. The October roster has runtime definitions for every weapon required by its current donor fits. The remaining roster work is fitting and native integration. Omit both IS and Clan flamers
+  from playable stock fits and weapon priorities. For each promoted weapon, finish mount/exit, feed or cooldown, range/heat,
+  surface hits, sound, saved fits and authoritative online behavior.
+  [Playable table and known tuning differences](docs/weapon-balance-2017.md) ·
+  [Presentation by weapon](docs/weapon-presentation.md)
+- [ ] Decide which equipment belongs in real fits for this release. AMS already fits and uses ammunition.
+  Several electronic warfare, mobility and consumable controls belong to the equipment drill. For any module
+  offered to pilots, implement slot and mass costs where applicable, remote effects, HUD explanation and
+  counterplay. Decide explicitly which chassis upgrades, heat sinks and armor/structure types the Lab will
+  expose. [Training equipment](Source/MechPrototype/RangeEquipment.cpp)
+- [x] Wire incoming weapon impulse, directional arcs and cabin hit audio. Release the locked mouse filter,
+  preserve momentum during jumps, apply gravity to the AC/5 and transfer excess on the destroying hit.
+  The chosen damage rules exclude fall damage and random equipment criticals.
+- [ ] Close the remaining *feel* comparisons where they affect play. Measure uphill speed on the same grade,
+  an unlocked laser sweep across two sections and direct/indirect LRM flight and lock retention. Record which
+  live timings stay deliberate. Play both mechs against people to check hit readability, hardpoint exposure,
+  mount obstruction and disabled-section feedback. [Timber Wolf comparisons](docs/timber-wolf-parity.md)
+- [ ] **Polish the two existing mechs in play.** Judge cockpit sightlines, near and distant silhouettes,
+  walking and jump transitions, muzzle/tracer alignment, weapon audio and destroyed sections from the pilot's
+  and opponent's views in the same fight. Set the visual and audio quality bar for a new weapon using one
+  existing fit before producing a catalogue of assets. [Weapon presentation](docs/weapon-presentation.md)
+- [ ] Let a pilot see **why** a build cannot deploy, repair it from that screen and compare the result with
+  their previous fit. Review missing ammo, incompatible technology, mass/slot limits, empty groups, optional
+  assets and older saves. Exercise one guest-to-account and one two-PC edit with a named bay so a pilot can
+  recover their preferred fit after a sync conflict.
+  [Current fitting rules](Source/MechPrototype/MechLoadout.h) ·
+  [Account storage](tools/pilot-accounts/README.md)
+- [ ] Review the cockpit, hangar and result screen together at the supported resolutions. Make
+  selection/focus, bind conflicts, team identity, damage, heat, lock state and defeat readable with keyboard
+  and mouse, without relying on color or a single sound. Check the standard sound mix, volume and voice
+  priority under overlapping fire. Teach the first match through short contextual prompts and the existing
+  Testing Grounds.
+
+## 4. Make the private build supportable
+
+- [ ] **Performance and image quality.** Use the existing benchmark and a live four-mech fight to choose
+  minimum/recommended settings. Measure cold and warm frame times, memory use, first weapon effects and map
+  travel on representative desktop hardware. The current graphics plan proposes 1440p/60 targets. Publish the
+  tiers after measuring them. Check silhouettes, shadows and water in motion from the cockpit.
+  [Desktop targets and outstanding comparisons](docs/canyon-dx12-implementation-plan.md)
+- [ ] **Install, update, recover.** Hand the intended client to a fresh Windows PC. Verify prerequisites,
+  renderer recovery, locating the correct online build, an understandable version mismatch, and a client/host
+  upgrade or rollback with fits and keybinds intact. Track a reproducible build and compatible host for each
+  shared playtest. [Windows playtest](Playtest.txt) · [Host operations](tools/canyon-duel/README.md)
+- [ ] **Account and host operations.** Expose password recovery in game. Rehearse restoring a pilot bay,
+  recovering a stopped or interrupted match host and rolling back a release. Give the operator a small view of
+  join failures, crashes, host health and costs, plus a way for a pilot to submit a build ID and a
+  disputed-hit clip. Set retention and access for pilot data and shared clips. The current host already has
+  ticket checks, idle shutdown, a watchdog and release staging.
+  [Pilot service](tools/pilot-accounts/README.md) · [Host runbook](tools/canyon-duel/README.md)
+- [ ] **Distribution.** Identify which maps, mech/cockpit meshes, voices, music and optional sound packs can
+  go in the intended build. Keep provenance and credits with it. For wider distribution, obtain permission or
+  use distributable replacements and test that edition on a clean install. A private imported-content build
+  and a source checkout can have different inventories.
+
+## 5. Expand only after that loop works
+
+- [ ] Add more chassis and maps last. A new playable chassis needs a seat, visible physical mounts, posed
+  damage geometry, movement, a legal free fit, a bay entry and an online opponent. A new competitive map needs
+  traversable spawns for the intended teams, cover/sightline review, readable lighting, performance and a
+  complete match. Forest Colony already serves as a second training world. Caustic Valley's partial import can
+  wait. [Forest Colony status, including remaining art work](ArtSource/Maps/ForestColony.md)
+- [x] Bring the stock STK-3F, CN9-A, CPLT-C1, TBT-5N and fast light LCT-1E into the free bay with measured firing points and
+  original body, fitting and empty-cover collision. Import the AC/10 and LRM15 for their factory loadouts. [Stock chassis workflow](ArtSource/Chassis/StockPort/README.md)
+- [ ] After more chassis are imported, build the proposed hitbox comparison tool. Use the same seeded shots,
+  angles, ranges, aim error, torso poses and loadouts across revisions. Report exposed area, share of hits per
+  section, time/shots to disable and the section lost first. Keep geometry changes reviewable and compare the
+  results with real match bookmarks before adopting them.
+## If the goal grows to public, MWO-sized team play
+
+These are additional gaps beyond the private release. Set the target match size, regions and supported modes
+before expanding.
+
+- [ ] Provide party invitations, discoverable matches or a queue, team balancing and a response when a region
+  is full. Run several simultaneous full matches at peak load with a failed host or rolling update. Measure
+  queue time, latency, host capacity and cost per match.
+- [ ] Pick an objective mode and build its complete rules, HUD, scoring and timeout on an existing map. Add
+  map rotation and optional pilot match history if repeat play calls for them. Keep all equipment unlocked.
+- [ ] Establish content permissions and a distributable client, player reporting and moderation, server-side
+  checks for fair play, account support and a patch/crash-response process appropriate to strangers playing
+  together.
+
+## Disposition of the original TODOs
+
+- **Graphics presets, textures, shaders, renderer and resolution.** Five quality levels, separate
+  texture/material settings, display confirmation, saved settings, DX12/SM6, DX11 recovery and Vulkan. Canyon
+  has scanned surfaces, software Lumen, virtual shadows and revised water.
+  Follow-up — Qualify performance on desktop cards and in combat (§4).
+
+- **Material footsteps, PPC, Gauss, pulse lasers and “all sounds”.** Surface-selected sand/rock/dirt/water
+  steps, visible PPC bolt, Gauss charge gauge and impact, pulsing IS lasers, faction-specific large pulses,
+  cockpit warnings and selectable sound profiles. Lab ambience falls silent apart from music.
+  Follow-up — Finish the mix and coverage for the chosen release weapons (§3).
+
+- **Beam falloff, terrain hits and moving mech impacts.** Laser intensity falls with distance. Burns follow
+  struck armor or the fitted gun, terrain stops shots, and projectile contacts use target pose at arrival.
+  Follow-up — Check difficult network exchanges and readability in real matches (§2–3).
+
+- **Engines, per-facing armor, mass and Lab scaling.** Bays support editable armor, ammo and groups.
+  The Victor accepts XLR ratings 160–400. The Lab calculates mass and supports resized/high-DPI
+  layouts.
+  Follow-up — Improve first fit, validation messages and recovery (§1, §3).
+
+- **Small obstacles, bridge step and gravity.** Both chassis cleared 2.5 m steps and crossed the western
+  bridge in the drive checks. The 60 Hz peak bridge step fell from 156 cm to 23 cm (Timber Wolf) and 20 cm
+  (Victor). Gravity is 36.3 m/s².
+  Follow-up — Compare driving on measured grades (§3).
+
+- **Jump-jet inaccuracy and convergence.** Powered ascent shakes the sights. Simultaneously fired lasers on
+  the same sight share their initial offset and remain steerable. Projectiles retain their release direction.
+  Aim recovers as soon as thrust cuts.
+  Follow-up — Exercise these cases under network impairment (§2).
+
+- **Weapon ranges, weights and heat.** 118 October reference records, 26 playable manual types with the local
+  packs, plus automatic AMS. Four classic simultaneous-fire limits are active.
+  Follow-up — Complete only the chosen live arsenal and document timing choices (§3).
+
+- **Target acquisition and paper dolls.** R uses a 120° forward personal sensor arc and cycles contacts. Q
+  identifies contacts. The selected target gets brackets immediately and armor/weapon details after the
+  distance-based scan, without a progress bar. Missile lock has its own reticle.
+  Follow-up — Finish team navigation and evaluate clarity in online play (§1).
+
+On the development PC, earlier playtest results are in `Artifacts/Movement2017/Proof/CanyonRoad/Readme.md`,
+`Artifacts/WeaponSurfaceReview/Proof/Handoff.md`, `Saved/ImpactAttachmentAudit/Canyon2017/Results.md` and
+`Saved/CanyonPvP/PlaytestReceipt.json`. Use the running build's own ID when reporting a new issue.
+
+The game gives all pilots access to installed content and the classic fully trained handling. Currency, unlock
+grinds, a modern skill tree, variant bonus progression, map heat modifiers, random equipment crits/ammo
+explosions, fall/impact damage, PvE campaigns and voice comms sit outside this release. The four classic
+volley limits and the offline training bot remain intentional.

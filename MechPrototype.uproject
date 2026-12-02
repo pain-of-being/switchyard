@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Single-player component damage test range.",
+  "Plugins": [
+    { "Name": "AndroidFileServer", "Enabled": false }
+  ],
+  "Modules": [
+    { "Name": "MechPrototype", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}

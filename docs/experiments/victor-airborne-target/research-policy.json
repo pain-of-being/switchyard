@@ -1,0 +1,133 @@
+{
+  "features": [
+    "track_age",
+    "wing_cover",
+    "ready_in",
+    "range_m",
+    "heat",
+    "fuel"
+  ],
+  "minimum_gain": 2.0,
+  "trees": {
+    "peek": {
+      "feature": "wing_cover",
+      "threshold": 0.5,
+      "left": {
+        "feature": "range_m",
+        "threshold": 374.50498962402344,
+        "left": {
+          "feature": "ready_in",
+          "threshold": 1.25,
+          "left": {
+            "gain": 5.53746875,
+            "training_rows": 64
+          },
+          "right": {
+            "gain": -3.382831249999999,
+            "training_rows": 64
+          }
+        },
+        "right": {
+          "feature": "ready_in",
+          "threshold": 1.25,
+          "left": {
+            "gain": 23.06557812499999,
+            "training_rows": 32
+          },
+          "right": {
+            "gain": 7.4749625,
+            "training_rows": 32
+          }
+        }
+      },
+      "right": {
+        "feature": "track_age",
+        "threshold": 3.1500000059604645,
+        "left": {
+          "feature": "range_m",
+          "threshold": 347.26499938964844,
+          "left": {
+            "gain": 20.66067142857143,
+            "training_rows": 56
+          },
+          "right": {
+            "gain": 29.73993999999998,
+            "training_rows": 40
+          }
+        },
+        "right": {
+          "feature": "ready_in",
+          "threshold": 1.25,
+          "left": {
+            "gain": 18.89997916666667,
+            "training_rows": 48
+          },
+          "right": {
+            "gain": 6.6854104166666675,
+            "training_rows": 48
+          }
+        }
+      }
+    },
+    "trade": {
+      "feature": "wing_cover",
+      "threshold": 0.5,
+      "left": {
+        "feature": "range_m",
+        "threshold": 258.2200012207031,
+        "left": {
+          "feature": "range_m",
+          "threshold": 247.37000274658203,
+          "left": {
+            "gain": 0.0,
+            "training_rows": 13
+          },
+          "right": {
+            "gain": -16.06665185185185,
+            "training_rows": 27
+          }
+        },
+        "right": {
+          "feature": "range_m",
+          "threshold": 271.4150085449219,
+          "left": {
+            "gain": -83.38175454545457,
+            "training_rows": 22
+          },
+          "right": {
+            "gain": -42.69998153846153,
+            "training_rows": 130
+          }
+        }
+      },
+      "right": {
+        "feature": "range_m",
+        "threshold": 321.2799987792969,
+        "left": {
+          "feature": "range_m",
+          "threshold": 296.7550048828125,
+          "left": {
+            "gain": -4.028735000000003,
+            "training_rows": 80
+          },
+          "right": {
+            "gain": -24.815423076923075,
+            "training_rows": 13
+          }
+        },
+        "right": {
+          "feature": "range_m",
+          "threshold": 395.6549987792969,
+          "left": {
+            "gain": -3.0512743589743554,
+            "training_rows": 39
+          },
+          "right": {
+            "gain": -0.42497166666666714,
+            "training_rows": 60
+          }
+        }
+      }
+    }
+  }
+}

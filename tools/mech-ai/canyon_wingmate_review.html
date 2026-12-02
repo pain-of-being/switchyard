@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canyon match review</title>
+<style>
+:root{color-scheme:dark;font:16px/1.45 "Segoe UI",sans-serif;background:#12191c;color:#e8f0ed}
+*{box-sizing:border-box}body{margin:auto;max-width:1320px;padding:clamp(16px,3vw,42px)}h1{font-size:clamp(24px,4vw,40px);margin:0}h2{font-size:17px;margin:18px 0 6px}header,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:18px;border-bottom:1px solid #435350}.panel{display:grid;grid-template-columns:minmax(260px,1.2fr) minmax(290px,1fr);gap:24px;margin-top:12px}
+@media(max-width:780px){.panel{grid-template-columns:1fr}}
+video{width:100%;background:#101718;border-radius:5px}canvas{width:100%;background:#172326;border:1px solid #475755;border-radius:5px}
+button,input,select{font:inherit;accent-color:#a9e9bc}button,select{background:#293937;color:inherit;border:1px solid #60736e;border-radius:4px;padding:5px 10px}
+input[type=range]{flex:1;min-width:100px}small,.note{color:#b4c6bf}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 Consolas,monospace}
+.events{max-height:300px;overflow:auto}p{margin:6px 0 12px}output{font-variant-numeric:tabular-nums}.legend{margin:2px 0 14px} main[hidden]{display:none}
+</style>
+<header><h1>Canyon match review</h1><label>Open recording <input id="file" type="file" accept=".log,.txt"></label></header>
+<p id="status" role="status">Choose a native match log from Saved/CanyonWingmate/Matches.</p>
+<main hidden>
+<div class="controls"><label>Pilot <select id="seat"></select></label><button id="play">Play</button><input type="range" aria-label="Match time" id="time" min="0" step="0.05"><output id="clock" aria-live="off"></output><label>Speed <select id="rate"><option>1</option><option>2</option><option>4</option></select>×</label></div>
+<div class="panel"><section><video id="film" hidden playsinline preload="metadata" aria-label="Spectator camera at the selected match time"></video><p class="legend" id="cameraSubject" hidden></p><canvas width="720" height="530" id="map" aria-label="Overhead view of recorded walker positions"></canvas><p class="legend"><small>Observer map of actual positions · Team A in blue · Team B in coral · Last eight seconds of movement · Dashed line to planned destination · Dotted line marks direct contact at the last decision · Gold arrow shows last sampled aim request · Higher ground is lighter</small></p>
+<label><input id="wide" type="checkbox"> Include planned destinations on map</label><br><label>Jump to event <select id="jump"></select></label><p id="physical"></p></section>
+<section><h2>What the pilot chose</h2><p id="choice"></p><p id="ridgeChoice" hidden></p><p class="note" id="alternatives"></p><h2>What it knew</h2><p id="known"></p><h2>Command sent to the walker</h2><p id="command"></p>
+<h2 id="gunHeading" hidden>Gunner check at the command sample</h2><p id="gunnery" hidden></p>
+<h2>Recorded exchange</h2><p id="exchange"></p><p id="ridgeOutcome" hidden></p><h2>What happened after the decision</h2><p id="outcome"></p><h2>Nearby combat events</h2><div class="events" id="events"></div><details><summary>Decision evidence and source lines</summary><pre id="raw"></pre></details></section></div>
+</main>
+<script type="application/json" id="terrain">null</script>
+<script type="application/json" id="embedded">null</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+let seats, events, marks, bounds, end, raf, last, seed;
+let cameraTrack=[];
+const terrain=JSON.parse(el("terrain").textContent),relief=new Image();
+if(terrain){relief.onload=()=>{if(bounds)draw()};relief.src=terrain.image}
+const number = (s,k) => {const m=s.match(new RegExp("\\b"+k+" ([+-]?[\\d.]+)"));return m?Number(m[1]):null};
+const film=el("film");
+function stop(){film.pause();cancelAnimationFrame(raf);raf=0;last=0;el("play").textContent="Play"}
+function loadLog(text,name){
+  stop(); seed=null;seats=new Map();events=[];marks=[];end=0;let result="",build="",starts=0;const unreadable=[];
+  const get=i=>{if(!seats.has(i))seats.set(i,{i,team:null,fit:"",motion:[],notes:[]});return seats.get(i)};
+  text.split(/\r?\n/).forEach((line,idx)=>{
+    const msg=line.match(/LogTemp: (?:Display|Warning|Error): (Canyon.*)/)?.[1];if(!msg)return;
+    if(msg.startsWith("CanyonBattle recording build |"))build=msg.split(" | ")[1];
+    if(msg.startsWith("CanyonBattle started |"))starts++;
+    if(msg.startsWith("CanyonBattle complete |")){result=msg.split(" | ")[1];end=Math.max(end,number(msg,"t")??0)}
+    const spawn=msg.match(/^CanyonBattle seat (\d+) \| team (\d+) \| class \d+ \| ([^|]+)/);
+    if(spawn){Object.assign(get(+spawn[1]),{team:+spawn[2],fit:spawn[3].trim()});return}
+    if(msg.startsWith("CanyonMovement,")){const a=msg.split(",").slice(1).map(Number);
+      if(a.length>=10&&a.every(Number.isFinite)){const [t,i,x,y,z,yaw,throttle,speed,grounded,alive]=a;
+        get(i).motion.push({t,x,y,z,yaw,throttle,speed,grounded,alive});end=Math.max(end,t)}return}
+    if(msg.startsWith("CanyonWingmate ")){let d;try{d=JSON.parse(msg.slice(msg.indexOf("{")))}catch{unreadable.push(idx+1);return}
+      if(d.k==="header"){
+        seed=d.seed;
+        for(const actor of d.seats??[])Object.assign(get(actor.seat),{controller:actor.ctl,fit:actor.fit,team:actor.team,ally:actor.ally})
+      }
+      if(Number.isInteger(d.seat)&&Number.isFinite(d.t)){const kind=d.k??d.kind??d.type??d.event??d.record;
+        get(d.seat).notes.push({t:d.t,kind,d,line:idx+1,msg})}return}
+    const t=number(msg,"t"),i=number(msg,"seat");if(t===null||i===null)return;
+    if(msg.startsWith("CanyonBattle bookmark |"))marks.push({t,i});
+    if(msg.startsWith("CanyonPilot |"))get(i).notes.push({t,kind:"baseline",msg,line:idx+1});
+    if(/^CanyonBattle (fire|hit) \|/.test(msg))events.push({t,i,v:number(msg,"victim"),count:number(msg,"count")??0,mount:number(msg,"mount"),designated:number(msg,"designated"),damage:(number(msg,"armor")??0)+(number(msg,"structure")??0),friendly:number(msg,"friendly")===1,killed:number(msg,"killed")===1,msg,line:idx+1});
+  });
+  if(starts>1)throw Error("This file contains several battles. Open a single match recording.");
+  const positions=Array.from(seats.values()).flatMap(s=>s.motion);
+  if(!positions.length)throw Error("No movement samples in this log.");
+  setBounds(positions);
+  for(const s of seats.values()){s.notes.sort((a,b)=>a.t-b.t);s.motion.sort((a,b)=>a.t-b.t);s.intervals=intentIntervals(s)}
+  events.sort((a,b)=>a.t-b.t);
+  el("status").textContent=name+(build?" · build "+build:"")+(seed!==null?" · seed "+seed:"")+" · "+(result||"Partial recording")+" · "+end.toFixed(1)+" s"+(unreadable.length?" · unreadable record at "+unreadable.slice(0,4).map(i=>"L"+i).join(", "):"");
+  el("seat").replaceChildren(...Array.from(seats.values(),s=>new Option((s.team===0?"A":"B")+s.i+" · "+s.fit+(s.controller?" · "+prose(s.controller):""),s.i)));
+  const wing=Array.from(seats.values()).find(s=>s.notes.some(r=>r.kind==="decision"&&r.d.ctl==="wingmate"));
+  if(wing)el("seat").value=wing.i;el("time").max=end;el("time").value=Math.min(end,.25);document.querySelector("main").hidden=false;selectSeat()
+}
+function setBounds(positions){
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
+ const include=(x,y)=>{xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y)};
+ for(const p of positions)include(p.x,p.y);
+ if(el("wide").checked)for(const s of seats.values())for(const r of s.notes){const g=r.d?.goal;if(Array.isArray(g))include(g[0],g[1])}
+ bounds={cx:(xmin+xmax)/2,cy:(ymin+ymax)/2,scale:Math.min(650/Math.max(100,xmax-xmin),450/Math.max(100,ymax-ymin))}
+}
+el("wide").onchange=()=>{setBounds([...seats.values()].flatMap(s=>s.motion));draw()};
+function selectSeat(){
+ const s=seats.get(+el("seat").value);
+ const jumps=s.notes.filter(r=>r.kind==="maneuver"&&r.d.phase==="start").map(r=>[r.t,r.d.name]);
+ for(const r of s.notes.filter(r=>r.kind==="victor_choice"))jumps.push([r.t,r.d.action==="none"?"Ridge check · "+prose(r.d.reason):"Learned choice · "+prose(r.d.action)]);
+ for(const r of s.notes.filter(r=>r.kind==="ridge"))jumps.push([r.t,"Ridge · "+prose(r.d.phase)+" · "+prose(r.d.why)]);
+ jumps.sort((a,b)=>a[0]-b[0]);
+ if(!jumps.length){for(const r of events.filter(r=>r.i===s.i||r.v===s.i)){if(!jumps.length||r.t-jumps.at(-1)[0]>4)jumps.push([r.t,r.msg.split(" | ")[0].slice(12)])}}
+ // These are bookmarks for inspection. A stationary pilot can be holding a useful lane.
+ let run=null,marked=false;
+ for(const p of s.motion){
+   if(!run||!p.alive||Math.abs(p.throttle)<.6||Math.sign(p.throttle)!==Math.sign(run.throttle)||Math.hypot(p.x-run.x,p.y-run.y)>300||p.t-run.last>.5){
+     run=p.alive&&Math.abs(p.throttle)>=.6?{...p,last:p.t}:null;marked=false;continue
+   }
+   run.last=p.t;if(!marked&&p.t-run.t>=4){jumps.push([run.t,"Review · throttle held, within 3 m for 4 s"]);marked=true}
+ }
+ let dry=null;
+ for(const row of s.notes.filter(r=>r.kind==="decision")){
+   const c=row.d.ctx;
+   if(!c||c.tgt_seen!==1||c.lane!==0||c.ready<=0||!c.loaded){dry=null;continue}
+   if(!dry||row.t-dry.last>2.6)dry={t:row.t,last:row.t,marked:false};
+   dry.last=row.t;if(!dry.marked&&row.t-dry.t>=3){jumps.push([dry.t,"Review · seen target, ready guns, blocked lane"]);dry.marked=true}
+ }
+ for(const mark of marks.filter(m=>m.i===s.i||m.i<0))jumps.push([mark.t,"Pilot bookmark"]);
+ for(const r of s.notes.filter(r=>r.kind==="maneuver"&&r.d.phase==="end")){
+   const u=r.d.out??{},cause=r.d.reason;
+   if(cause==="no_shot"||cause==="cover_open"||cause==="support_lost"||u.died||u.ally_died){
+     const start=latest(s.notes,r.t,n=>n.kind==="maneuver"&&n.d.phase==="start"&&n.d.ep===r.d.ep);
+     if(start)jumps.push([start.t,"Inspect "+prose(r.d.name)+" · "+(u.died?"pilot destroyed":u.ally_died?"partner destroyed":prose(cause))+" at "+r.t.toFixed(1)+" s"])
+   }
+ }
+ for(const hit of events.filter(e=>e.killed&&e.v===s.i))jumps.push([Math.max(0,hit.t-3),"Three seconds before destruction"]);
+ jumps.sort((a,b)=>a[0]-b[0]);
+ el("jump").replaceChildren(new Option("Select an event",""),...jumps.map(([t,label])=>new Option(t.toFixed(1)+" s · "+label,t)));draw()
+}
+const latest=(rows,t,filter=()=>true)=>rows.findLast(r=>r.t<=t&&filter(r));
+function prose(value){return String(value??"unknown").replaceAll("_"," ")}
+function intentIntervals(s){
+ let base="",ep=null;const spans=[];
+ for(const r of s.notes){
+   if(r.kind==="decision"||r.kind==="tick")base=r.d.base_intent||"";
+   else if(r.kind==="maneuver"){
+     if(r.d.phase==="start")ep=r.d.ep;
+     if(r.d.phase==="end"&&ep===r.d.ep)ep=null;
+   }else continue;
+   const name=ep===null?base:"";
+   if(spans.at(-1)?.name!==name)spans.push({t:r.t,name})
+ }
+ return spans
+}
+function contextLine(ctx){
+ const pct=v=>v>=0?Math.round(v*100)+"%":"unknown";
+ const lane=ctx.lane===1?"clear":ctx.lane===0?"blocked":"unmeasured";
+ const ally=ctx.ally_alive===0?"wingmate down":ctx.ally_m>=0?"wingmate "+Math.round(ctx.ally_m)+" m away":"wingmate range unknown";
+ const contact=ctx.nav>=0?"navigating on seat "+ctx.nav+" ("+(ctx.tgt_seen===1?"direct sight":ctx.tgt_age>=0?"last track update "+ctx.tgt_age+" s ago":"track age unknown")+")":"no tracked contact";
+ return ["Hull "+pct(ctx.hull),"heat "+pct(ctx.heat),"guns ready "+pct(ctx.ready),"weapon lane "+lane,
+   ctx.sees+" direct contacts",ctx.spots+" allied spots",contact,ctx.tgt>=0?"selected enemy "+ctx.tgt:"no selected enemy",
+   ctx.exposed===1?"exposed to a known threat":ctx.exposed===0?"no known threat with sight here":"",
+   ally,ctx.ally_tgt>=0?"partner designated seat "+ctx.ally_tgt:"",ctx.ally_lane===1?"partner reports a ready lane":ctx.ally_lane===0?"partner reports no ready lane":"partner lane unknown",ctx.clock_left>=0?Math.round(ctx.clock_left)+" s left":"",ctx.own_alive>=0&&ctx.enemy_alive>=0?ctx.own_alive+" v "+ctx.enemy_alive+" alive":"",ctx.stance&&ctx.stance!=="early"?"late trading posture "+prose(ctx.stance):""].filter(Boolean).join(" · ")
+}
+function describeExchange(s,t,origin,ends){
+ let start,finish,heading;
+ if(origin){
+   const move=origin.d;
+   start=origin.t;finish=ends?.t??t;
+   heading=prose(move.name)+(move.target>=0?" · committed to seat "+move.target:"")+
+     (move.shooting>=0&&move.target>=0&&move.shooting!==move.target?" · gunner selected seat "+move.shooting+" at entry":"")+
+     (ends?" · ended "+prose(ends.d.reason):" · incomplete");
+ }else{
+   const i=s.intervals.findLastIndex(r=>r.t<=t),span=s.intervals[i];
+   if(!span?.name)return s.controller==="human"?"Player-controlled seat. The movement and combat events below were measured.":"No recorded maneuver or base intent at this time.";
+   start=span.t;finish=Math.min(s.intervals[i+1]?.t??end,s.motion.find(p=>!p.alive)?.t??end);
+   if(finish<start)return "Pilot destroyed.";
+   heading=prose(span.name)+" · between maneuvers"
+ }
+ const local=events.filter(r=>r.t>=start&&r.t<finish);
+ const fired=local.filter(r=>r.i===s.i&&r.v===null);
+ const hits=local.filter(r=>r.i===s.i&&r.v!==null),damage=new Map();
+ for(const hit of hits){
+   const key="seat "+hit.v+(hit.friendly?" (friendly)":"");damage.set(key,(damage.get(key)??0)+hit.damage)
+ }
+ const prior=hits.filter(h=>!fired.some(r=>r.mount===h.mount&&r.t<=h.t));
+ const received=local.filter(r=>r.v===s.i).reduce((n,r)=>n+r.damage,0);
+ const ally=origin?.d.ally??s.ally??[...seats.values()].find(p=>p.team===s.team&&p.i!==s.i)?.i;
+ const allyLost=local.filter(r=>r.v===ally).reduce((n,r)=>n+r.damage,0);
+ const designated=[...new Set(fired.map(r=>r.designated).filter(i=>i!==null))];
+ const locked=designated.length?" (designation at release: "+designated.map(i=>i<0?"none":"seat "+i).join(", ")+")":"";
+ const to=[...damage].map(([victim,n])=>n.toFixed(1)+" to "+victim).join(", ");
+ return heading+" · "+start.toFixed(2)+"–"+finish.toFixed(2)+" s. Weapons released: "+fired.reduce((n,r)=>n+r.count,0)+locked+". Damage that landed in that interval: "+(to||"none from this pilot")+". "+
+   (prior.length?"At least one impact had no preceding release from its mount inside this interval. ":"")+
+   "Pilot lost "+received.toFixed(1)+" HP"+(ally!==undefined?", wingmate lost "+allyLost.toFixed(1)+" HP":"")+"."
+}
+function commandDescription(tick, time, start) {
+  if (!tick?.d.cmd || time - tick.t >= 1.6) return "No recent final-command sample.";
+  const {cmd, base, motor, over = [], assist, rej} = tick.d;
+  const inputs = [];
+  if (cmd.trig) inputs.push("held " + cmd.trig);
+  if (cmd.taps) inputs.push("tapped " + cmd.taps);
+  if (tick.d.fire?.release_charged) inputs.push("charged release");
+  const parts = [
+    (start && tick.t < start.t ? "Previous command sample " : "Sample ") + tick.t.toFixed(2) + " s",
+    "drive " + cmd.drive,
+    "steer " + cmd.steer,
+    cmd.jets ? "jets on" : "jets off",
+    inputs.length ? "fire input active (" + inputs.join(", ") + ")" : "no fire input at this sample",
+    ["baseline", "ordinary"].includes(motor) ? "ordinary movement controller steered" : prose(motor) + " controlled movement"
+  ];
+  if (base && base.drive !== cmd.drive) parts.push("initial drive " + base.drive);
+  if (over.length) parts.push("overrides " + over.map(prose).join(", "));
+  if (assist) parts.push("assist " + prose(assist));
+  if (rej && rej !== "none") parts.push("recorded motion check " + prose(rej));
+  return parts.join(" · ");
+}
+function gunDescription(gun) {
+  if (!gun) return "";
+  const parts = [prose(gun.gate)];
+  if (gun.request >= 0) parts.push("requested seat " + gun.request);
+  if (gun.target >= 0) parts.push((gun.fallback ? "fallback to seat " : "aimed at seat ") + gun.target);
+  if (Number.isInteger(gun.deferred_target) && gun.deferred_target >= 0)
+    parts.push("holding the current sightline while seat " + gun.deferred_target + " comes into consideration");
+  if (Number.isInteger(gun.hud_target))
+    parts.push(gun.hud_target < 0 ? "no HUD target" : "HUD selected seat " + gun.hud_target + " · scan " + Math.round(gun.hud_scan * 100) + "%");
+  if (Number.isFinite(gun.optical_age_s) && gun.optical_age_s >= 0)
+    parts.push("steering from a personal sight sample " + Math.round(1000 * gun.optical_age_s) + " ms old");
+  if (gun.tolerance_deg >= 0) {
+    parts.push("arm error " + gun.arm_error_deg + "°, torso error " + gun.torso_error_deg + "°, base tolerance " + gun.tolerance_deg + "°");
+  }
+  for (const [mask, label] of [
+    [gun.aim_blocked_mounts, "aim rejected mounts"],
+    [gun.ally_blocked_mounts, "ally in line of mounts"],
+    [gun.out_of_range_mounts, "beyond maximum range on mounts"],
+    [gun.recycling_mounts, "in-range mounts cycling"],
+    [gun.waiting_for_ppc, "charged Gauss held for a PPC on mounts"],
+    [gun.release_charged, "charged release requested on mounts"]
+  ]) {
+    if (mask) {
+      const mounts = [];
+      for (let bit = 0; bit < 32; bit++) if ((mask >>> bit) & 1) mounts.push(bit);
+      parts.push(label + " " + mounts.join(", "));
+    }
+  }
+  if (gun.before_lane !== gun.after_lane) parts.push("lane check changed the requested groups");
+  if (gun.after_lane !== gun.after_budget) parts.push("fire budget changed the requested groups");
+  return parts.join(" · ");
+}
+function choiceDescription(origin, intent, decision, baseline) {
+  if (origin) {
+    const move = origin.d;
+    const parts = [prose(move.name), prose(move.why) + " (since " + origin.t.toFixed(2) + " s)"];
+    if (move.role && move.role !== "none") parts.push("role " + prose(move.role));
+    if (Number.isInteger(move.anchor) && move.anchor >= 0) parts.push("anchor seat " + move.anchor);
+    if (move.support) parts.push("support " + prose(move.support));
+    if (move.goal_m > 0) parts.push("planned travel " + move.goal_m + " m");
+    return parts.join(" · ");
+  }
+  if (intent) return prose(intent);
+  if (decision?.ctl === "baseline") {
+    const target = decision.ctx?.tgt;
+    const parts = ["Original pilot", target >= 0 ? "selected seat " + target : "no selected enemy"];
+    if (decision.act?.fire !== undefined) parts.push("fire mode " + decision.act.fire);
+    return parts.join(" · ");
+  }
+  if (decision) return prose(decision.owner) + " controlled the last decision";
+  if (baseline) return "Original pilot requested target seat " + number(baseline, "intent") + " and fire mode " + number(baseline, "fire");
+  return "No recorded decision at this time.";
+}
+function draw(){
+ const t=+el("time").value,s=seats.get(+el("seat").value);el("clock").textContent=t.toFixed(2)+" s";
+ const caption=el("cameraSubject");
+ caption.hidden=film.hidden;
+ if(!film.hidden){
+   const shot=latest(cameraTrack,t);
+   if(!shot||shot.seat<0||["OpeningEstablish","BattleGroupOverview"].includes(shot.mode))caption.textContent="Spectator overview · inspecting seat "+s.i;
+   else caption.textContent="Camera follows seat "+shot.seat+" · "+(seats.get(shot.seat)?.fit??"")+" · "+
+        (s.i===shot.seat?"this pilot is selected on the map":"inspecting seat "+s.i+" on the map")
+ }
+ const c=el("map").getContext("2d"),X=x=>360+(x-bounds.cx)*bounds.scale,Y=y=>265-(y-bounds.cy)*bounds.scale;
+ c.clearRect(0,0,720,530);c.font="14px sans-serif";c.fillStyle="#a6bcb2";
+ if(terrain&&relief.naturalWidth)c.drawImage(relief,X(terrain.origin),Y(terrain.origin+terrain.span),terrain.span*bounds.scale,terrain.span*bounds.scale);
+ c.fillRect(20,505,5000*bounds.scale,2);c.fillText("50 m",20,497);
+ for(const mech of seats.values()){const p=latest(mech.motion,t);if(!p)continue;
+  const color=mech.team===0?"#89d4ff":"#ffac91";c.strokeStyle=color;c.globalAlpha=.65;c.lineWidth=2;c.beginPath();
+  mech.motion.filter(q=>q.t>=t-8&&q.t<=t).forEach((q,j)=>j?c.lineTo(X(q.x),Y(q.y)):c.moveTo(X(q.x),Y(q.y)));c.stroke();
+  const x=X(p.x),y=Y(p.y);c.globalAlpha=p.alive?1:.4;c.save();c.translate(x,y);c.rotate(-p.yaw*Math.PI/180);
+  c.beginPath();c.moveTo(11,0);c.lineTo(-7,-6);c.lineTo(-5,0);c.lineTo(-7,6);c.closePath();c.fillStyle=color;c.fill();c.restore();
+  if(mech===s){c.strokeStyle="#fff";c.beginPath();c.arc(x,y,14,0,Math.PI*2);c.stroke()}c.fillStyle=color;c.fillText(mech.i,x+16,y-6);c.globalAlpha=1}
+ const p=latest(s.motion,t),dec=latest(s.notes,t,r=>r.kind==="decision"),man=latest(s.notes,t,r=>r.kind==="maneuver"),tick=latest(s.notes,t,r=>r.kind==="tick"),base=latest(s.notes,t,r=>r.kind==="baseline");
+ el("physical").textContent=p?'Measured at '+p.t.toFixed(2)+' s · '+(p.speed/100).toFixed(1)+' m/s · throttle '+p.throttle.toFixed(2)+' · '+(p.alive?(p.grounded?"grounded":"airborne"):"destroyed"):"Waiting for movement sample";
+ const d=dec?.d,b=base?.msg,active=man && man.d.phase!=="end";
+ const origin=active?latest(s.notes,t,r=>r.kind==="maneuver"&&r.d.phase==="start"&&r.d.ep===man.d.ep):null;
+ const entry=origin?.d;
+ const ends=entry?s.notes.find(r=>r.kind==="maneuver"&&r.d.ep===entry.ep&&r.d.phase==="end"):null;
+ el("exchange").textContent=describeExchange(s,t,origin,ends);
+ if(entry?.name==="ridge_volley"){
+   const phases=s.notes.filter(r=>r.kind==="ridge"&&r.d.ep===entry.ep&&r.t<=t);
+   const history=phases.map(r=>r.t.toFixed(2)+" s "+prose(r.d.phase)+" ("+prose(r.d.why)+")");
+   const aim=Number.isFinite(entry.rise_m)?" · planned lift "+entry.rise_m.toFixed(1)+" m":"";
+   el("exchange").textContent+="\nRidge sequence"+aim+" · "+(history.join(" → ")||"approaching cover");
+ }
+ const intent=latest(s.intervals,t)?.name;
+ el("choice").textContent=choiceDescription(origin,intent,d,b);
+ const sampledIntent = tick && (!dec || tick.t > dec.t) ? tick : dec;
+ if(!origin && sampledIntent && sampledIntent.d.base_intent===intent && sampledIntent.d.base_target>=0){
+   el("choice").textContent+=" · seat "+sampledIntent.d.base_target+" from "+prose(sampledIntent.d.base_source);
+ }
+ if(p&&!p.alive)el("choice").textContent="Destroyed · last recorded choice was "+el("choice").textContent;
+ if(entry?.goal&&p){const [gx,gy]=man.d.goal??entry.goal;c.strokeStyle="#e5e3b0";c.setLineDash([4,5]);c.beginPath();c.moveTo(X(p.x),Y(p.y));c.lineTo(X(gx),Y(gy));c.stroke();c.setLineDash([]);c.strokeRect(X(gx)-3,Y(gy)-3,6,6)}
+ el("alternatives").textContent=d?.elig?(d.ctl==="baseline"?"Experimental rules observed this seat at ":"Considered at ")+dec.t.toFixed(2)+" s · "+Object.entries(d.elig).map(([option,reason])=>prose(option)+" ("+prose(reason)+")").join(" · "):"";
+ const ctx=d?.ctx??d?.obs??d?.context;
+ if(p?.alive&&ctx?.tgt_seen===1&&ctx.nav>=0&&t-dec.t<2.6){
+   const atDecision=latest(s.motion,dec.t),sight=latest(seats.get(ctx.nav)?.motion??[],dec.t);
+   if(atDecision&&sight){
+     c.save();c.strokeStyle=ctx.lane===1?"#b1f1d2":"#e6af92";c.setLineDash([2,6]);
+     c.beginPath();c.moveTo(X(atDecision.x),Y(atDecision.y));c.lineTo(X(sight.x),Y(sight.y));c.stroke();c.restore()
+   }
+ }
+ el("known").textContent=ctx?contextLine(ctx):b?"Observed contacts "+number(b,"sees")+" · team spots "+number(b,"spots")+" · heat "+number(b,"heat")+"%":"Context unavailable.";
+ const view=latest(s.notes,t,r=>r.kind==="human_view"||r.kind==="pilot_view"||r.kind==="tick"&&r.d.cockpit);
+ if(view&&view.d.cockpit&&t-view.t<1.6){
+   const v=view.d.cockpit;
+   const members=mask=>Array.from({length:32},(_,i)=>i).filter(i=>(mask>>>i)&1).join(", ")||"none";
+   const snapshot="Cockpit at "+view.t.toFixed(2)+" s · in view "+members(v.sight)+" · radar "+members(v.radar)+
+     " · allied R "+members(v.allied_r)+" · selected "+(v.selected<0?"none":v.selected+" ("+Math.round(v.scan*100)+"%)")+
+     " · ready mounts "+members(v.ready)+" · charging "+members(v.charging)+" · fully charged "+members(v.charged)+
+     " · firing "+members(v.firing)+" · heat "+Math.round(v.heat*100)+"%";
+   el("known").textContent=ctx?el("known").textContent+" · "+snapshot:snapshot;
+ }
+ const cmd=tick?.d.cmd;
+ if(p?.alive&&Number.isFinite(cmd?.yaw)&&t-tick.t<1.6){
+   c.save();c.translate(X(p.x),Y(p.y));c.rotate(-((tick.d.act?.yaw??p.yaw)+cmd.yaw)*Math.PI/180);
+   c.strokeStyle="#f4d78d";c.beginPath();c.moveTo(15,0);c.lineTo(37,0);c.lineTo(31,-4);c.moveTo(37,0);c.lineTo(31,4);c.stroke();c.restore()
+ }
+ el("command").textContent=commandDescription(tick,t,origin);
+ let gun=tick && t-tick.t<1.6 ? gunDescription(tick.d.fire) : "";
+ const aim=latest(s.notes,t,r=>r.kind==="aim");
+ if(aim && t-aim.t<2.5){
+   const a=aim.d;
+   const detail=a.phase==="select"?
+     "Selected seat "+a.target+" at "+aim.t.toFixed(2)+" s · "+Math.round(1000*a.reaction_left_s)+" ms of reaction remaining":
+     "First tap or charged release requested against seat "+a.target+" after "+a.after_s.toFixed(2)+" s";
+   gun=[gun,detail].filter(Boolean).join(" · ");
+ }
+ el("gunHeading").hidden=el("gunnery").hidden=!gun;
+ el("gunnery").textContent=gun;
+ const observed=d?s.notes.find(r=>r.kind==="outcome"&&r.d.dec===d.id):null;
+ const after=observed?.d;
+ const horizon=(seconds,h)=>h?seconds+" s · pilot dealt "+h.dealt+" damage, lost "+h.hp_lost+" HP, wingmate lost "+h.ally_hp_lost+" HP"
+    +(h.died?" · pilot destroyed":"")+(h.ally_died?" · wingmate destroyed":""):seconds+" s · window incomplete";
+ el("outcome").textContent=after?[horizon(4,after.h4),horizon(12,after.h12)].join(" / "):"No linked outcome for this decision.";
+ const drop=latest(s.notes,t,r=>r.kind==="ridge"&&r.d.phase==="drop"&&r.d.drop_cause);
+ const ridgeOutcome=el("ridgeOutcome");
+ ridgeOutcome.hidden=!drop;
+ if(drop){
+   const v=drop.d;
+   ridgeOutcome.textContent="Last ridge jump at "+drop.t.toFixed(2)+" s · "+prose(v.drop_cause)+". "+
+     "During the lift, the gunner tracked the intended enemy for "+v.intended_frames+" frames and another visible enemy for "+
+     v.alternate_frames+". The whole group had clear barrels for "+v.clear_frames+" frames. "+
+     (v.release_frames?"The pilot requested the volley.":"The pilot held fire.")+
+     (Number.isInteger(v.shot_target)&&v.shot_target>=0?" Volley aimed at seat "+v.shot_target+".":"");
+ }
+ const ridgeChoice=latest(s.notes,t,r=>r.kind==="victor_choice");
+ const ridgeLine=el("ridgeChoice");
+ ridgeLine.hidden=!ridgeChoice;
+ if(ridgeChoice){
+   const v=ridgeChoice.d;
+   if(v.action==="none"){
+     ridgeLine.textContent="At "+ridgeChoice.t.toFixed(2)+" s the learned choice did not apply ("+prose(v.reason)+"). The ridge controller continued the approach.";
+   }else{
+   ridgeLine.textContent="Last learned ridge choice at "+ridgeChoice.t.toFixed(2)+" s · "+prose(v.action)+
+     " · target seat "+v.target+" · estimated lift "+v.rise_m.toFixed(1)+" m at "+v.range_m.toFixed(0)+" m"+
+     " · group ready in "+v.ready_in.toFixed(2)+" s · wing cover "+(v.wing_cover?"reported":"unconfirmed")+
+     ". Estimated gains over holding are "+v.peek_gain.toFixed(1)+" for peeking and "+v.trade_gain.toFixed(1)+
+     " for trading. The pilot applied "+prose(v.applied)+" ("+prose(v.reason)+").";
+   }
+ }
+ const sources=[dec,origin,man,ends,tick,base,observed,ridgeChoice,drop].filter(Boolean);
+ const uniqueSources=new Map(sources.map(row=>[row.line,row]));
+ el("raw").textContent=[...uniqueSources.values()].sort((a,b)=>a.line-b.line).map(r=>"L"+r.line+"  "+r.msg).join("\n\n");
+ el("events").replaceChildren(...events.filter(r=>(r.i===s.i||r.v===s.i)&&r.t<=t&&r.t>=t-3).slice(-10).map(r=>{const p=document.createElement("p");p.textContent="L"+r.line+" · "+r.msg.replace("CanyonBattle ","");return p}));
+ if(!el("events").childNodes.length)el("events").textContent="No recorded fire or hit involving this pilot in the preceding three seconds."
+}
+function show(text,name){try{loadLog(text,name)}catch(e){stop();document.querySelector("main").hidden=true;el("status").textContent=e.message}}
+function seek(value){stop();el("time").value=value;if(!film.hidden)film.currentTime=+el("time").value;draw()}
+el("file").onchange=async e=>{const file=e.target.files[0];if(!file)return;stop();cameraTrack=[];film.hidden=true;film.removeAttribute("src");film.load();show(await file.text(),file.name)};
+el("seat").onchange=selectSeat;el("time").oninput=e=>seek(e.target.value);
+el("jump").onchange=e=>{if(e.target.value!=="")seek(e.target.value)};
+el("rate").onchange=()=>{film.playbackRate=Number(el("rate").value)};
+el("play").onclick=()=>{
+ if(raf){stop();return}
+ let cursor=+el("time").value>=end?0:+el("time").value;
+ let useFilm=!film.hidden&&film.readyState>=1&&!film.error;
+ if(useFilm){film.currentTime=cursor;film.playbackRate=Number(el("rate").value);film.play().catch(()=>{useFilm=false})}
+ el("play").textContent="Pause";
+ const frame=now=>{
+   if(useFilm&&!film.error)cursor=film.ended?end:Math.min(end,film.currentTime);
+   else if(last)cursor=Math.min(end,cursor+(now-last)/1000*Number(el("rate").value));
+   last=now;el("time").value=cursor;draw();if(cursor>=end)stop();else raf=requestAnimationFrame(frame)
+ };raf=requestAnimationFrame(frame)
+};
+const embedded=JSON.parse(el("embedded").textContent);if(embedded){
+  cameraTrack=embedded.camera??[];
+  show(embedded.text,embedded.name);
+  if(embedded.video){film.hidden=false;film.addEventListener("loadedmetadata",()=>{film.currentTime=+el("time").value},{once:true});
+   film.onerror=()=>{film.hidden=true};film.src=encodeURIComponent(embedded.video);draw()}
+
+  const focus=new URLSearchParams(location.hash.slice(1));
+  if(focus.has("seat")&&seats?.has(Number(focus.get("seat")))){el("seat").value=focus.get("seat");selectSeat()}
+  if(focus.has("t")&&Number.isFinite(Number(focus.get("t")))){el("time").value=Number(focus.get("t"));draw()}
+}
+</script>
+</html>

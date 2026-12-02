@@ -1,0 +1,799 @@
+{
+  "train_starts": 960,
+  "test_starts": 400,
+  "train_sites": [
+    "ridge_01",
+    "ridge_02",
+    "ridge_04",
+    "ridge_05",
+    "ridge_07",
+    "ridge_08",
+    "ridge_10",
+    "ridge_11",
+    "ridge_13",
+    "ridge_14",
+    "ridge_16",
+    "ridge_17"
+  ],
+  "test_sites": [
+    "ridge_03",
+    "ridge_06",
+    "ridge_09",
+    "ridge_12",
+    "ridge_15",
+    "ridge_18"
+  ],
+  "best_training_constant": "peek",
+  "results": {
+    "hold": {
+      "starts": 400,
+      "choices": {
+        "hold": 400
+      },
+      "mean_score": -39.38928425,
+      "damage": 0.0375,
+      "own_loss": 0.0,
+      "wing_loss": 36.856775,
+      "exposed_s": 0.7816697499999999,
+      "clipped": 0.105,
+      "alpha": 0.0,
+      "end_exposed": 0.0025,
+      "returned": 0.0,
+      "precharge": 0.42283325,
+      "seen_s": 0.29241725,
+      "wing_dealt": 17.434525,
+      "peeks": 0.0,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "peek": {
+      "starts": 400,
+      "choices": {
+        "peek": 400
+      },
+      "mean_score": -31.1009955,
+      "damage": 30.2,
+      "own_loss": 14.501824999999998,
+      "wing_loss": 37.05445,
+      "exposed_s": 3.0015735,
+      "clipped": 0.37,
+      "alpha": 0.0,
+      "end_exposed": 0.0,
+      "returned": 0.9825,
+      "precharge": 0.15707125000000002,
+      "seen_s": 2.4032452500000003,
+      "wing_dealt": 17.74765,
+      "peeks": 0.9825,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "trade": {
+      "starts": 400,
+      "choices": {
+        "trade": 400
+      },
+      "mean_score": -123.2434085,
+      "damage": 37.774525,
+      "own_loss": 88.0292,
+      "wing_loss": 36.041725,
+      "exposed_s": 6.852494500000001,
+      "clipped": 0.4,
+      "alpha": 0.0,
+      "end_exposed": 0.7275,
+      "returned": 0.0525,
+      "precharge": 0.045500500000000006,
+      "seen_s": 6.69283875,
+      "wing_dealt": 18.846325,
+      "peeks": 0.0,
+      "arrived": 1.0,
+      "focal_alive": 0.63
+    },
+    "learned": {
+      "starts": 400,
+      "choices": {
+        "peek": 322,
+        "hold": 78
+      },
+      "mean_score": -29.702702,
+      "damage": 25.4875,
+      "own_loss": 10.30105,
+      "wing_loss": 36.867174999999996,
+      "exposed_s": 2.530659,
+      "clipped": 0.2075,
+      "alpha": 0.0,
+      "end_exposed": 0.0025,
+      "returned": 0.795,
+      "precharge": 0.23432574999999997,
+      "seen_s": 1.9341635,
+      "wing_dealt": 17.3935,
+      "peeks": 0.795,
+      "arrived": 0.0,
+      "focal_alive": 1.0
+    },
+    "hindsight": {
+      "starts": 400,
+      "choices": {
+        "peek": 299,
+        "hold": 99,
+        "trade": 2
+      },
+      "mean_score": -22.872975,
+      "damage": 23.425,
+      "own_loss": 1.7304,
+      "wing_loss": 36.88285,
+      "exposed_s": 2.3965750000000003,
+      "clipped": 0.24,
+      "alpha": 0.0,
+      "end_exposed": 0.0025,
+      "returned": 0.7525,
+      "precharge": 0.14665675,
+      "seen_s": 1.8188324999999999,
+      "wing_dealt": 17.41015,
+      "peeks": 0.7475,
+      "arrived": 0.005,
+      "focal_alive": 1.0
+    }
+  },
+  "results_by_site": {
+    "ridge_03": {
+      "hold": {
+        "starts": 80,
+        "choices": {
+          "hold": 80
+        },
+        "mean_score": -32.872875,
+        "damage": 0.0,
+        "own_loss": 0.0,
+        "wing_loss": 32.872875,
+        "exposed_s": 0.0,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 0.0,
+        "wing_dealt": 12.148875,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "peek": {
+        "starts": 80,
+        "choices": {
+          "peek": 80
+        },
+        "mean_score": -21.75619625,
+        "damage": 34.25,
+        "own_loss": 14.786625000000004,
+        "wing_loss": 32.899625,
+        "exposed_s": 2.7316487499999997,
+        "clipped": 0.0625,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.1975025,
+        "seen_s": 2.625,
+        "wing_dealt": 11.9435,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "trade": {
+        "starts": 80,
+        "choices": {
+          "trade": 80
+        },
+        "mean_score": -103.30075,
+        "damage": 56.8125,
+        "own_loss": 70.25287499999999,
+        "wing_loss": 32.872875,
+        "exposed_s": 9.5,
+        "clipped": 0.3375,
+        "alpha": 0.0,
+        "end_exposed": 1.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 9.466700000000001,
+        "wing_dealt": 12.148875,
+        "peeks": 0.0,
+        "arrived": 1.0,
+        "focal_alive": 1.0
+      },
+      "learned": {
+        "starts": 80,
+        "choices": {
+          "peek": 80
+        },
+        "mean_score": -21.75619625,
+        "damage": 34.25,
+        "own_loss": 14.786625000000004,
+        "wing_loss": 32.899625,
+        "exposed_s": 2.7316487499999997,
+        "clipped": 0.0625,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.1975025,
+        "seen_s": 2.625,
+        "wing_dealt": 11.9435,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "hindsight": {
+        "starts": 80,
+        "choices": {
+          "peek": 51,
+          "hold": 29
+        },
+        "mean_score": -16.09597,
+        "damage": 22.3125,
+        "own_loss": 0.292625,
+        "wing_loss": 32.899625,
+        "exposed_s": 1.73874,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.6375,
+        "precharge": 0.1975025,
+        "seen_s": 1.72125,
+        "wing_dealt": 11.9435,
+        "peeks": 0.6375,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      }
+    },
+    "ridge_06": {
+      "hold": {
+        "starts": 80,
+        "choices": {
+          "hold": 80
+        },
+        "mean_score": -45.842878750000004,
+        "damage": 0.0,
+        "own_loss": 0.0,
+        "wing_loss": 35.736625000000004,
+        "exposed_s": 3.3437512500000004,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0125,
+        "returned": 0.0,
+        "precharge": 0.02,
+        "seen_s": 1.3925125,
+        "wing_dealt": 14.959500000000002,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "peek": {
+        "starts": 80,
+        "choices": {
+          "peek": 80
+        },
+        "mean_score": -64.42764,
+        "damage": 28.0625,
+        "own_loss": 40.232124999999996,
+        "wing_loss": 36.023,
+        "exposed_s": 5.2200050000000005,
+        "clipped": 0.2875,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.9125,
+        "precharge": 0.0874925,
+        "seen_s": 3.4658362499999997,
+        "wing_dealt": 14.959500000000002,
+        "peeks": 0.9125,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "trade": {
+        "starts": 80,
+        "choices": {
+          "trade": 80
+        },
+        "mean_score": -197.899125,
+        "damage": 46.375,
+        "own_loss": 172.043125,
+        "wing_loss": 35.5085,
+        "exposed_s": 6.9325,
+        "clipped": 0.3,
+        "alpha": 0.0,
+        "end_exposed": 0.6375,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 6.829577500000001,
+        "wing_dealt": 14.959500000000002,
+        "peeks": 0.0,
+        "arrived": 1.0,
+        "focal_alive": 0.0
+      },
+      "learned": {
+        "starts": 80,
+        "choices": {
+          "peek": 62,
+          "hold": 18
+        },
+        "mean_score": -56.55764125,
+        "damage": 22.5,
+        "own_loss": 28.543500000000005,
+        "wing_loss": 35.736625000000004,
+        "exposed_s": 4.77583875,
+        "clipped": 0.1875,
+        "alpha": 0.0,
+        "end_exposed": 0.0125,
+        "returned": 0.725,
+        "precharge": 0.0804125,
+        "seen_s": 3.00792125,
+        "wing_dealt": 14.959500000000002,
+        "peeks": 0.725,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "hindsight": {
+        "starts": 80,
+        "choices": {
+          "hold": 46,
+          "peek": 34
+        },
+        "mean_score": -36.214490000000005,
+        "damage": 12.375,
+        "own_loss": 0.295375,
+        "wing_loss": 35.736625000000004,
+        "exposed_s": 4.06083,
+        "clipped": 0.15,
+        "alpha": 0.0,
+        "end_exposed": 0.0125,
+        "returned": 0.425,
+        "precharge": 0.06666125,
+        "seen_s": 2.2858525,
+        "wing_dealt": 14.959500000000002,
+        "peeks": 0.425,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      }
+    },
+    "ridge_09": {
+      "hold": {
+        "starts": 40,
+        "choices": {
+          "hold": 40
+        },
+        "mean_score": -49.1285,
+        "damage": 0.0,
+        "own_loss": 0.0,
+        "wing_loss": 49.1285,
+        "exposed_s": 0.0,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 0.0,
+        "wing_dealt": 22.7355,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "peek": {
+        "starts": 40,
+        "choices": {
+          "peek": 40
+        },
+        "mean_score": -58.70416250000001,
+        "damage": 18.5,
+        "own_loss": 14.838249999999999,
+        "wing_loss": 50.4285,
+        "exposed_s": 2.8791374999999997,
+        "clipped": 1.65,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.33330000000000004,
+        "seen_s": 2.8333125,
+        "wing_dealt": 26.276999999999997,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "trade": {
+        "starts": 40,
+        "choices": {
+          "trade": 40
+        },
+        "mean_score": -204.331795,
+        "damage": 52.75,
+        "own_loss": 170.28500000000003,
+        "wing_loss": 41.49175,
+        "exposed_s": 7.535015,
+        "clipped": 0.225,
+        "alpha": 0.0,
+        "end_exposed": 0.75,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 7.501659999999999,
+        "wing_dealt": 36.90175,
+        "peeks": 0.0,
+        "arrived": 1.0,
+        "focal_alive": 0.0
+      },
+      "learned": {
+        "starts": 40,
+        "choices": {
+          "hold": 40
+        },
+        "mean_score": -49.1285,
+        "damage": 0.0,
+        "own_loss": 0.0,
+        "wing_loss": 49.1285,
+        "exposed_s": 0.0,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 0.0,
+        "wing_dealt": 22.7355,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "hindsight": {
+        "starts": 40,
+        "choices": {
+          "peek": 20,
+          "hold": 20
+        },
+        "mean_score": -45.1772125,
+        "damage": 10.0,
+        "own_loss": 0.0,
+        "wing_loss": 49.289750000000005,
+        "exposed_s": 1.4624875,
+        "clipped": 0.75,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.5,
+        "precharge": 0.26665,
+        "seen_s": 1.4624875,
+        "wing_dealt": 22.901999999999997,
+        "peeks": 0.5,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      }
+    },
+    "ridge_12": {
+      "hold": {
+        "starts": 40,
+        "choices": {
+          "hold": 40
+        },
+        "mean_score": -55.39908499999999,
+        "damage": 0.0,
+        "own_loss": 0.0,
+        "wing_loss": 52.349000000000004,
+        "exposed_s": 1.016695,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 0.0,
+        "wing_dealt": 7.721000000000001,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "peek": {
+        "starts": 40,
+        "choices": {
+          "peek": 40
+        },
+        "mean_score": -44.06974,
+        "damage": 20.125,
+        "own_loss": 0.05375,
+        "wing_loss": 52.40599999999999,
+        "exposed_s": 3.02833,
+        "clipped": 1.325,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.10165500000000001,
+        "seen_s": 0.8833300000000002,
+        "wing_dealt": 7.846000000000001,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "trade": {
+        "starts": 40,
+        "choices": {
+          "trade": 40
+        },
+        "mean_score": -189.9790275,
+        "damage": 36.0,
+        "own_loss": 131.60500000000002,
+        "wing_loss": 52.349000000000004,
+        "exposed_s": 8.2833425,
+        "clipped": 0.65,
+        "alpha": 0.0,
+        "end_exposed": 1.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 7.4141675000000005,
+        "wing_dealt": 7.721000000000001,
+        "peeks": 0.0,
+        "arrived": 1.0,
+        "focal_alive": 0.3
+      },
+      "learned": {
+        "starts": 40,
+        "choices": {
+          "peek": 40
+        },
+        "mean_score": -44.06974,
+        "damage": 20.125,
+        "own_loss": 0.05375,
+        "wing_loss": 52.40599999999999,
+        "exposed_s": 3.02833,
+        "clipped": 1.325,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.10165500000000001,
+        "seen_s": 0.8833300000000002,
+        "wing_dealt": 7.846000000000001,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "hindsight": {
+        "starts": 40,
+        "choices": {
+          "peek": 40
+        },
+        "mean_score": -44.06974,
+        "damage": 20.125,
+        "own_loss": 0.05375,
+        "wing_loss": 52.40599999999999,
+        "exposed_s": 3.02833,
+        "clipped": 1.325,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.10165500000000001,
+        "seen_s": 0.8833300000000002,
+        "wing_dealt": 7.846000000000001,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      }
+    },
+    "ridge_15": {
+      "hold": {
+        "starts": 80,
+        "choices": {
+          "hold": 80
+        },
+        "mean_score": -28.164625,
+        "damage": 0.0,
+        "own_loss": 0.0,
+        "wing_loss": 28.164625,
+        "exposed_s": 0.0,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 0.0,
+        "wing_dealt": 14.28525,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "peek": {
+        "starts": 80,
+        "choices": {
+          "peek": 80
+        },
+        "mean_score": -7.628653750000001,
+        "damage": 34.5,
+        "own_loss": 7.158625000000001,
+        "wing_loss": 28.161375,
+        "exposed_s": 2.26955125,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.16665,
+        "seen_s": 2.23414,
+        "wing_dealt": 14.223000000000003,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "trade": {
+        "starts": 80,
+        "choices": {
+          "trade": 80
+        },
+        "mean_score": -37.285951250000004,
+        "damage": 4.125,
+        "own_loss": 2.88775,
+        "wing_loss": 28.165750000000003,
+        "exposed_s": 2.6774837500000004,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.3875,
+        "returned": 0.0,
+        "precharge": 0.0,
+        "seen_s": 2.49375,
+        "wing_dealt": 14.270375000000001,
+        "peeks": 0.0,
+        "arrived": 1.0,
+        "focal_alive": 1.0
+      },
+      "learned": {
+        "starts": 80,
+        "choices": {
+          "peek": 80
+        },
+        "mean_score": -7.628653750000001,
+        "damage": 34.5,
+        "own_loss": 7.158625000000001,
+        "wing_loss": 28.161375,
+        "exposed_s": 2.26955125,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.16665,
+        "seen_s": 2.23414,
+        "wing_dealt": 14.223000000000003,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "hindsight": {
+        "starts": 80,
+        "choices": {
+          "peek": 76,
+          "hold": 4
+        },
+        "mean_score": -7.190279999999999,
+        "damage": 32.75,
+        "own_loss": 5.3465,
+        "wing_loss": 28.161375,
+        "exposed_s": 2.144135,
+        "clipped": 0.0,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.95,
+        "precharge": 0.16665,
+        "seen_s": 2.1212224999999996,
+        "wing_dealt": 14.223000000000003,
+        "peeks": 0.95,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      }
+    },
+    "ridge_18": {
+      "hold": {
+        "starts": 80,
+        "choices": {
+          "hold": 80
+        },
+        "mean_score": -37.80225,
+        "damage": 0.1875,
+        "own_loss": 0.0,
+        "wing_loss": 36.771,
+        "exposed_s": 0.05625,
+        "clipped": 0.525,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.0,
+        "precharge": 2.09416625,
+        "seen_s": 0.06957375000000002,
+        "wing_dealt": 30.550750000000004,
+        "peeks": 0.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "peek": {
+        "starts": 80,
+        "choices": {
+          "peek": 80
+        },
+        "mean_score": -10.30553625,
+        "damage": 34.875,
+        "own_loss": 2.8857500000000003,
+        "wing_loss": 36.771,
+        "exposed_s": 1.83292875,
+        "clipped": 0.0125,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.11623375,
+        "seen_s": 1.83292875,
+        "wing_dealt": 30.550750000000004,
+        "peeks": 1.0,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "trade": {
+        "starts": 80,
+        "choices": {
+          "trade": 80
+        },
+        "mean_score": -80.57580499999999,
+        "damage": 37.185125,
+        "own_loss": 44.017250000000004,
+        "wing_loss": 36.741125,
+        "exposed_s": 7.243309999999999,
+        "clipped": 0.925,
+        "alpha": 0.0,
+        "end_exposed": 0.7375,
+        "returned": 0.2625,
+        "precharge": 0.22750250000000002,
+        "seen_s": 7.2162525,
+        "wing_dealt": 30.541500000000003,
+        "peeks": 0.0,
+        "arrived": 1.0,
+        "focal_alive": 1.0
+      },
+      "learned": {
+        "starts": 80,
+        "choices": {
+          "peek": 60,
+          "hold": 20
+        },
+        "mean_score": -15.97189875,
+        "damage": 26.125,
+        "own_loss": 0.989625,
+        "wing_loss": 36.771,
+        "exposed_s": 1.36209125,
+        "clipped": 0.125,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 0.75,
+        "precharge": 0.6762362499999999,
+        "seen_s": 1.36209125,
+        "wing_dealt": 30.550750000000004,
+        "peeks": 0.75,
+        "arrived": 0.0,
+        "focal_alive": 1.0
+      },
+      "hindsight": {
+        "starts": 80,
+        "choices": {
+          "peek": 78,
+          "trade": 2
+        },
+        "mean_score": -10.24065875,
+        "damage": 34.625,
+        "own_loss": 2.690625,
+        "wing_loss": 36.76875,
+        "exposed_s": 1.79376125,
+        "clipped": 0.0125,
+        "alpha": 0.0,
+        "end_exposed": 0.0,
+        "returned": 1.0,
+        "precharge": 0.1183175,
+        "seen_s": 1.7929287500000002,
+        "wing_dealt": 30.550750000000004,
+        "peeks": 0.975,
+        "arrived": 0.025,
+        "focal_alive": 1.0
+      }
+    }
+  },
+  "tree_rules": {
+    "peek": "|--- rise_m <= 7.88\n|   |--- range_m <= 429.92\n|   |   |--- range_m <= 247.78\n|   |   |   |--- value: [30.75]\n|   |   |--- range_m >  247.78\n|   |   |   |--- value: [7.22]\n|   |--- range_m >  429.92\n|   |   |--- ready_in <= 1.25\n|   |   |   |--- value: [30.37]\n|   |   |--- ready_in >  1.25\n|   |   |   |--- value: [26.58]\n|--- rise_m >  7.88\n|   |--- wing_cover <= 0.50\n|   |   |--- range_m <= 271.42\n|   |   |   |--- value: [-42.26]\n|   |   |--- range_m >  271.42\n|   |   |   |--- value: [-10.03]\n|   |--- wing_cover >  0.50\n|   |   |--- trade_step_m <= 17.00\n|   |   |   |--- value: [11.47]\n|   |   |--- trade_step_m >  17.00\n|   |   |   |--- value: [-11.24]\n",
+    "trade": "|--- rise_m <= 7.88\n|   |--- trade_step_m <= 13.00\n|   |   |--- range_m <= 320.93\n|   |   |   |--- value: [-4.48]\n|   |   |--- range_m >  320.93\n|   |   |   |--- value: [-39.61]\n|   |--- trade_step_m >  13.00\n|   |   |--- range_m <= 306.15\n|   |   |   |--- value: [-121.20]\n|   |   |--- range_m >  306.15\n|   |   |   |--- value: [-42.69]\n|--- rise_m >  7.88\n|   |--- range_m <= 297.10\n|   |   |--- range_m <= 264.57\n|   |   |   |--- value: [-111.57]\n|   |   |--- range_m >  264.57\n|   |   |   |--- value: [-166.42]\n|   |--- range_m >  297.10\n|   |   |--- track_age <= 3.15\n|   |   |   |--- value: [-73.09]\n|   |   |--- track_age >  3.15\n|   |   |   |--- value: [-35.69]\n"
+  },
+  "gain_over_training_constant_at_alternative_weights": {
+    "exposure_1.5_wing_1": 0.6919217499999998,
+    "exposure_3_wing_0.5": 1.304656,
+    "exposure_3_wing_1": 1.3982935,
+    "exposure_3_wing_2": 1.5855685,
+    "exposure_6_wing_1": 2.8110370000000002
+  }
+}

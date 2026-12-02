@@ -1,0 +1,28 @@
+{
+  "marble_cliff_03": {
+    "artists": [
+      "Amal Kumar (All)"
+    ],
+    "files": {
+      "normal": {
+        "md5": "93196d18f8e42378fdd4aadf5fb96c60",
+        "name": "marble_cliff_03_nor_dx_2k.png",
+        "size": 21211411,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/marble_cliff_03/marble_cliff_03_nor_dx_2k.png"
+      },
+      "roughness": {
+        "md5": "03a466bd0f43fa6756520c262132a9a7",
+        "name": "marble_cliff_03_rough_2k.png",
+        "size": 6733574,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/marble_cliff_03/marble_cliff_03_rough_2k.png"
+      }
+    },
+    "license": "CC0-1.0",
+    "size_m": [
+      5.748,
+      5.748
+    ],
+    "source": "https://polyhaven.com/a/marble_cliff_03",
+    "title": "Marble Cliff 03"
+  }
+}

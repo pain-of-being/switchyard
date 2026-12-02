@@ -1,0 +1,1858 @@
+{
+  "schema": "canyon-peek-offline-pilot-v2",
+  "manifest": {
+    "input_dir": "Saved/CanyonAI2017/experiments/wingmate-alpha",
+    "arms": [
+      "public-panel",
+      "control-public"
+    ],
+    "arm_inventory": {
+      "public-panel": {
+        "logs": 16,
+        "side_swapped_seeds": [
+          2106312,
+          2226726,
+          2246915,
+          2377470,
+          2422939,
+          2436958,
+          2447563,
+          2515224
+        ],
+        "unpaired_seeds": []
+      },
+      "control-public": {
+        "logs": 16,
+        "side_swapped_seeds": [
+          2106312,
+          2226726,
+          2246915,
+          2377470,
+          2422939,
+          2436958,
+          2447563,
+          2515224
+        ],
+        "unpaired_seeds": []
+      }
+    },
+    "excluded_series": {
+      "_non_match_log": 9,
+      "after": 16,
+      "control": 16,
+      "trial": 6
+    },
+    "parity_note": "public-panel 16 complete 16 identical 27587 equal records\ncontrol-public 16 complete 16 identical 30032 equal records"
+  },
+  "split": {
+    "train_seeds": [
+      2106312,
+      2226726,
+      2246915,
+      2377470,
+      2422939
+    ],
+    "holdout_seeds": [
+      2436958,
+      2447563,
+      2515224
+    ],
+    "all_seeds": [
+      2106312,
+      2226726,
+      2246915,
+      2377470,
+      2422939,
+      2436958,
+      2447563,
+      2515224
+    ]
+  },
+  "paired_arm_comparison": {
+    "arm_a": "public-panel",
+    "arm_b": "control-public",
+    "paired_seeds": 8,
+    "public-panel_wins": 5,
+    "control-public_wins": 6,
+    "games_per_arm": 16,
+    "mean_seed_win_delta": -0.0625,
+    "win_delta_ci95": [
+      -0.375,
+      0.1875
+    ],
+    "mean_seed_dmg_delta": -99.54,
+    "dmg_delta_ci95": [
+      -135.55,
+      -67.78
+    ],
+    "per_seed": [
+      {
+        "seed": 2106312,
+        "public-panel_wins": 1,
+        "control-public_wins": 1,
+        "win_delta": 0.0,
+        "dmg_delta": -198.5
+      },
+      {
+        "seed": 2226726,
+        "public-panel_wins": 0,
+        "control-public_wins": 0,
+        "win_delta": 0,
+        "dmg_delta": -64.2
+      },
+      {
+        "seed": 2246915,
+        "public-panel_wins": 1,
+        "control-public_wins": 1,
+        "win_delta": 0.0,
+        "dmg_delta": -60.2
+      },
+      {
+        "seed": 2377470,
+        "public-panel_wins": 0,
+        "control-public_wins": 0,
+        "win_delta": 0,
+        "dmg_delta": -104.6
+      },
+      {
+        "seed": 2422939,
+        "public-panel_wins": 1,
+        "control-public_wins": 1,
+        "win_delta": 0.0,
+        "dmg_delta": -30.3
+      },
+      {
+        "seed": 2436958,
+        "public-panel_wins": 1,
+        "control-public_wins": 1,
+        "win_delta": 0.0,
+        "dmg_delta": -138.2
+      },
+      {
+        "seed": 2447563,
+        "public-panel_wins": 0,
+        "control-public_wins": 2,
+        "win_delta": -1,
+        "dmg_delta": -119.0
+      },
+      {
+        "seed": 2515224,
+        "public-panel_wins": 1,
+        "control-public_wins": 0,
+        "win_delta": 0.5,
+        "dmg_delta": -81.2
+      }
+    ]
+  },
+  "proxy_taxonomy": {
+    "hold_cover": "Proxy grouping native `cool_cover` (typically a move to cover while hot/exposed) and `late_hold` (late clock/lead anchor maneuver); original `raw_option` is preserved on every row.",
+    "verified_ridge": "Proxy for native `ridge_volley` (covered ridge approach/charge/lift/drop/land cycle).",
+    "open_trade": "Proxy for native `trade` (includes both in-place holds and `in_place=0` step moves to a firing lane)."
+  },
+  "choice_summaries_by_arm": {
+    "public-panel": {
+      "hold_cover": {
+        "n": 22,
+        "seeds": 7,
+        "raw_options": {
+          "cool_cover": 20,
+          "late_hold": 2
+        },
+        "complete_rate": 0.3636,
+        "top_reasons": {
+          "abort/cover_open": 11,
+          "complete/cooled": 8,
+          "abort/damaged": 1,
+          "abort/partner_damaged": 1,
+          "abort/match_end": 1
+        },
+        "mean_dur_s": 2.842,
+        "exposed0_rate": 0.9091,
+        "mean_exposed_dec_frac": 0.691,
+        "mean_airborne_s": 0.023,
+        "exposure_abort_rate": 0.5,
+        "volley_rate": 0.0,
+        "gauss_frames": 0,
+        "full_alpha_frames": 0,
+        "ridge_lift_rate": 0.0,
+        "ridge_emitted_rate": 0.0,
+        "cycle_hp_lost": 12.955,
+        "cycle_dealt": 6.364,
+        "cycle_own_net_hp": -6.591,
+        "cycle_ally_hp_lost": 2.045,
+        "cycle_team_net_hp": 1.068,
+        "ally_exposed_frac": 0.637,
+        "ally_concurrent_ridge_or_cover_rate": 0.2273,
+        "h4_n": 21,
+        "h4_own_net_hp": -10.476,
+        "h4_team_net_hp": -1.667,
+        "h12_n": 20,
+        "h12_team_net_hp": -21.975,
+        "censored": {
+          "match_end": 1,
+          "preempted": 0,
+          "died": 0,
+          "h4_missing": 1,
+          "h12_missing": 2
+        }
+      },
+      "verified_ridge": {
+        "n": 101,
+        "seeds": 8,
+        "raw_options": {
+          "ridge_volley": 101
+        },
+        "complete_rate": 0.1287,
+        "top_reasons": {
+          "abort/approach_exposed": 45,
+          "abort/empty_peek": 14,
+          "complete/back_in_cover": 13,
+          "abort/cover_lost": 9,
+          "abort/landing_exposed": 8,
+          "abort/lost_window": 7
+        },
+        "mean_dur_s": 2.623,
+        "exposed0_rate": 0.7525,
+        "mean_exposed_dec_frac": 0.662,
+        "mean_airborne_s": 0.688,
+        "exposure_abort_rate": 0.5248,
+        "volley_rate": 0.2079,
+        "gauss_frames": 21,
+        "full_alpha_frames": 20,
+        "ridge_lift_rate": 0.3762,
+        "ridge_emitted_rate": 0.2079,
+        "cycle_hp_lost": 10.455,
+        "cycle_dealt": 6.272,
+        "cycle_own_net_hp": -4.183,
+        "cycle_ally_hp_lost": 13.663,
+        "cycle_team_net_hp": -9.658,
+        "ally_exposed_frac": 0.769,
+        "ally_concurrent_ridge_or_cover_rate": 0.3465,
+        "h4_n": 94,
+        "h4_own_net_hp": -3.17,
+        "h4_team_net_hp": -7.504,
+        "h12_n": 79,
+        "h12_team_net_hp": -24.83,
+        "censored": {
+          "match_end": 4,
+          "preempted": 0,
+          "died": 1,
+          "h4_missing": 7,
+          "h12_missing": 22
+        }
+      },
+      "open_trade": {
+        "n": 199,
+        "seeds": 8,
+        "raw_options": {
+          "trade": 199
+        },
+        "complete_rate": 0.5276,
+        "top_reasons": {
+          "complete/volley": 101,
+          "abort/preempt:ridge_volley": 32,
+          "abort/no_shot": 23,
+          "abort/lost_lane": 15,
+          "abort/match_end": 6,
+          "abort/ally_failure": 6
+        },
+        "mean_dur_s": 1.538,
+        "exposed0_rate": 0.8492,
+        "mean_exposed_dec_frac": 0.896,
+        "mean_airborne_s": 0.014,
+        "exposure_abort_rate": 0.0,
+        "volley_rate": 0.5427,
+        "gauss_frames": 98,
+        "full_alpha_frames": 87,
+        "ridge_lift_rate": 0.0,
+        "ridge_emitted_rate": 0.0,
+        "cycle_hp_lost": 10.121,
+        "cycle_dealt": 11.946,
+        "cycle_own_net_hp": 1.825,
+        "cycle_ally_hp_lost": 5.035,
+        "cycle_team_net_hp": 2.602,
+        "ally_exposed_frac": 0.671,
+        "ally_concurrent_ridge_or_cover_rate": 0.2412,
+        "h4_n": 188,
+        "h4_own_net_hp": -4.436,
+        "h4_team_net_hp": -0.972,
+        "h12_n": 164,
+        "h12_team_net_hp": -6.437,
+        "censored": {
+          "match_end": 6,
+          "preempted": 32,
+          "died": 10,
+          "h4_missing": 11,
+          "h12_missing": 35
+        }
+      },
+      "by_raw_option": {
+        "cool_cover": {
+          "n": 20,
+          "seeds": 7,
+          "raw_options": {
+            "cool_cover": 20
+          },
+          "complete_rate": 0.4,
+          "top_reasons": {
+            "abort/cover_open": 11,
+            "complete/cooled": 8,
+            "abort/match_end": 1
+          },
+          "mean_dur_s": 3.076,
+          "exposed0_rate": 1.0,
+          "mean_exposed_dec_frac": 0.691,
+          "mean_airborne_s": 0.025,
+          "exposure_abort_rate": 0.55,
+          "volley_rate": 0.0,
+          "gauss_frames": 0,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 13.25,
+          "cycle_dealt": 7.0,
+          "cycle_own_net_hp": -6.25,
+          "cycle_ally_hp_lost": 1.25,
+          "cycle_team_net_hp": 3.175,
+          "ally_exposed_frac": 0.637,
+          "ally_concurrent_ridge_or_cover_rate": 0.25,
+          "h4_n": 19,
+          "h4_own_net_hp": -11.316,
+          "h4_team_net_hp": -1.316,
+          "h12_n": 18,
+          "h12_team_net_hp": -21.639,
+          "censored": {
+            "match_end": 1,
+            "preempted": 0,
+            "died": 0,
+            "h4_missing": 1,
+            "h12_missing": 2
+          }
+        },
+        "crossfire": {
+          "n": 5,
+          "seeds": 5,
+          "raw_options": {
+            "crossfire": 5
+          },
+          "complete_rate": 0.8,
+          "top_reasons": {
+            "complete/reached": 4,
+            "abort/preempt:ridge_volley": 1
+          },
+          "mean_dur_s": 1.4,
+          "exposed0_rate": 0.4,
+          "mean_exposed_dec_frac": 0.45,
+          "mean_airborne_s": 0.0,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.0,
+          "gauss_frames": 0,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 0.0,
+          "cycle_dealt": 0.0,
+          "cycle_own_net_hp": 0.0,
+          "cycle_ally_hp_lost": 20.0,
+          "cycle_team_net_hp": 0.0,
+          "ally_exposed_frac": 1.0,
+          "ally_concurrent_ridge_or_cover_rate": 0.0,
+          "h4_n": 5,
+          "h4_own_net_hp": 12.0,
+          "h4_team_net_hp": -3.0,
+          "h12_n": 5,
+          "h12_team_net_hp": 10.5,
+          "censored": {
+            "match_end": 0,
+            "preempted": 1,
+            "died": 0,
+            "h4_missing": 0,
+            "h12_missing": 0
+          }
+        },
+        "late_hold": {
+          "n": 2,
+          "seeds": 1,
+          "raw_options": {
+            "late_hold": 2
+          },
+          "complete_rate": 0.0,
+          "top_reasons": {
+            "abort/damaged": 1,
+            "abort/partner_damaged": 1
+          },
+          "mean_dur_s": 0.5,
+          "exposed0_rate": 0.0,
+          "mean_exposed_dec_frac": null,
+          "mean_airborne_s": 0.0,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.0,
+          "gauss_frames": 0,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 10.0,
+          "cycle_dealt": 0.0,
+          "cycle_own_net_hp": -10.0,
+          "cycle_ally_hp_lost": 10.0,
+          "cycle_team_net_hp": -20.0,
+          "ally_exposed_frac": null,
+          "ally_concurrent_ridge_or_cover_rate": 0.0,
+          "h4_n": 2,
+          "h4_own_net_hp": -2.5,
+          "h4_team_net_hp": -5.0,
+          "h12_n": 2,
+          "h12_team_net_hp": -25.0,
+          "censored": {
+            "match_end": 0,
+            "preempted": 0,
+            "died": 0,
+            "h4_missing": 0,
+            "h12_missing": 0
+          }
+        },
+        "ridge_volley": {
+          "n": 101,
+          "seeds": 8,
+          "raw_options": {
+            "ridge_volley": 101
+          },
+          "complete_rate": 0.1287,
+          "top_reasons": {
+            "abort/approach_exposed": 45,
+            "abort/empty_peek": 14,
+            "complete/back_in_cover": 13,
+            "abort/cover_lost": 9,
+            "abort/landing_exposed": 8,
+            "abort/lost_window": 7
+          },
+          "mean_dur_s": 2.623,
+          "exposed0_rate": 0.7525,
+          "mean_exposed_dec_frac": 0.662,
+          "mean_airborne_s": 0.688,
+          "exposure_abort_rate": 0.5248,
+          "volley_rate": 0.2079,
+          "gauss_frames": 21,
+          "full_alpha_frames": 20,
+          "ridge_lift_rate": 0.3762,
+          "ridge_emitted_rate": 0.2079,
+          "cycle_hp_lost": 10.455,
+          "cycle_dealt": 6.272,
+          "cycle_own_net_hp": -4.183,
+          "cycle_ally_hp_lost": 13.663,
+          "cycle_team_net_hp": -9.658,
+          "ally_exposed_frac": 0.769,
+          "ally_concurrent_ridge_or_cover_rate": 0.3465,
+          "h4_n": 94,
+          "h4_own_net_hp": -3.17,
+          "h4_team_net_hp": -7.504,
+          "h12_n": 79,
+          "h12_team_net_hp": -24.83,
+          "censored": {
+            "match_end": 4,
+            "preempted": 0,
+            "died": 1,
+            "h4_missing": 7,
+            "h12_missing": 22
+          }
+        },
+        "trade": {
+          "n": 199,
+          "seeds": 8,
+          "raw_options": {
+            "trade": 199
+          },
+          "complete_rate": 0.5276,
+          "top_reasons": {
+            "complete/volley": 101,
+            "abort/preempt:ridge_volley": 32,
+            "abort/no_shot": 23,
+            "abort/lost_lane": 15,
+            "abort/match_end": 6,
+            "abort/ally_failure": 6
+          },
+          "mean_dur_s": 1.538,
+          "exposed0_rate": 0.8492,
+          "mean_exposed_dec_frac": 0.896,
+          "mean_airborne_s": 0.014,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.5427,
+          "gauss_frames": 98,
+          "full_alpha_frames": 87,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 10.121,
+          "cycle_dealt": 11.946,
+          "cycle_own_net_hp": 1.825,
+          "cycle_ally_hp_lost": 5.035,
+          "cycle_team_net_hp": 2.602,
+          "ally_exposed_frac": 0.671,
+          "ally_concurrent_ridge_or_cover_rate": 0.2412,
+          "h4_n": 188,
+          "h4_own_net_hp": -4.436,
+          "h4_team_net_hp": -0.972,
+          "h12_n": 164,
+          "h12_team_net_hp": -6.437,
+          "censored": {
+            "match_end": 6,
+            "preempted": 32,
+            "died": 10,
+            "h4_missing": 11,
+            "h12_missing": 35
+          }
+        },
+        "withdraw": {
+          "n": 7,
+          "seeds": 4,
+          "raw_options": {
+            "withdraw": 7
+          },
+          "complete_rate": 0.4286,
+          "top_reasons": {
+            "abort/dead": 4,
+            "complete/joined": 3
+          },
+          "mean_dur_s": 5.357,
+          "exposed0_rate": 0.8571,
+          "mean_exposed_dec_frac": 0.824,
+          "mean_airborne_s": 0.0,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.0,
+          "gauss_frames": 3,
+          "full_alpha_frames": 3,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 16.143,
+          "cycle_dealt": 12.143,
+          "cycle_own_net_hp": -4.0,
+          "cycle_ally_hp_lost": 10.0,
+          "cycle_team_net_hp": -3.0,
+          "ally_exposed_frac": 0.38,
+          "ally_concurrent_ridge_or_cover_rate": 0.4286,
+          "h4_n": 7,
+          "h4_own_net_hp": -9.0,
+          "h4_team_net_hp": -8.714,
+          "h12_n": 7,
+          "h12_team_net_hp": -3.786,
+          "censored": {
+            "match_end": 0,
+            "preempted": 0,
+            "died": 4,
+            "h4_missing": 0,
+            "h12_missing": 0
+          }
+        }
+      },
+      "other_maneuvers": {
+        "n": 12,
+        "seeds": 6,
+        "raw_options": {
+          "crossfire": 5,
+          "withdraw": 7
+        },
+        "complete_rate": 0.5833,
+        "top_reasons": {
+          "complete/reached": 4,
+          "abort/dead": 4,
+          "complete/joined": 3,
+          "abort/preempt:ridge_volley": 1
+        },
+        "mean_dur_s": 3.708,
+        "exposed0_rate": 0.6667,
+        "mean_exposed_dec_frac": 0.668,
+        "mean_airborne_s": 0.0,
+        "exposure_abort_rate": 0.0,
+        "volley_rate": 0.0,
+        "gauss_frames": 3,
+        "full_alpha_frames": 3,
+        "ridge_lift_rate": 0.0,
+        "ridge_emitted_rate": 0.0,
+        "cycle_hp_lost": 9.417,
+        "cycle_dealt": 7.083,
+        "cycle_own_net_hp": -2.333,
+        "cycle_ally_hp_lost": 14.167,
+        "cycle_team_net_hp": -1.75,
+        "ally_exposed_frac": 0.662,
+        "ally_concurrent_ridge_or_cover_rate": 0.25,
+        "h4_n": 12,
+        "h4_own_net_hp": -0.25,
+        "h4_team_net_hp": -6.333,
+        "h12_n": 12,
+        "h12_team_net_hp": 2.167,
+        "censored": {
+          "match_end": 0,
+          "preempted": 1,
+          "died": 4,
+          "h4_missing": 0,
+          "h12_missing": 0
+        }
+      }
+    },
+    "control-public": {
+      "hold_cover": {
+        "n": 53,
+        "seeds": 8,
+        "raw_options": {
+          "cool_cover": 53
+        },
+        "complete_rate": 0.434,
+        "top_reasons": {
+          "complete/cooled": 23,
+          "abort/cover_open": 22,
+          "abort/match_end": 4,
+          "abort/ally_needs_help": 4
+        },
+        "mean_dur_s": 3.304,
+        "exposed0_rate": 1.0,
+        "mean_exposed_dec_frac": 0.702,
+        "mean_airborne_s": 0.005,
+        "exposure_abort_rate": 0.4151,
+        "volley_rate": 0.0,
+        "gauss_frames": 0,
+        "full_alpha_frames": 0,
+        "ridge_lift_rate": 0.0,
+        "ridge_emitted_rate": 0.0,
+        "cycle_hp_lost": 8.83,
+        "cycle_dealt": 3.019,
+        "cycle_own_net_hp": -5.811,
+        "cycle_ally_hp_lost": 9.981,
+        "cycle_team_net_hp": -4.168,
+        "ally_exposed_frac": 0.866,
+        "ally_concurrent_ridge_or_cover_rate": 0.0,
+        "h4_n": 49,
+        "h4_own_net_hp": -6.837,
+        "h4_team_net_hp": -8.327,
+        "h12_n": 43,
+        "h12_team_net_hp": 1.684,
+        "censored": {
+          "match_end": 4,
+          "preempted": 0,
+          "died": 2,
+          "h4_missing": 4,
+          "h12_missing": 10
+        }
+      },
+      "verified_ridge": {
+        "n": 0
+      },
+      "open_trade": {
+        "n": 345,
+        "seeds": 8,
+        "raw_options": {
+          "trade": 345
+        },
+        "complete_rate": 0.6667,
+        "top_reasons": {
+          "complete/volley": 226,
+          "abort/no_shot": 58,
+          "abort/lost_lane": 30,
+          "abort/target_switch": 6,
+          "abort/ally_failure": 6,
+          "abort/match_end": 6
+        },
+        "mean_dur_s": 1.497,
+        "exposed0_rate": 0.913,
+        "mean_exposed_dec_frac": 0.928,
+        "mean_airborne_s": 0.035,
+        "exposure_abort_rate": 0.0,
+        "volley_rate": 0.6667,
+        "gauss_frames": 83,
+        "full_alpha_frames": 0,
+        "ridge_lift_rate": 0.0,
+        "ridge_emitted_rate": 0.0,
+        "cycle_hp_lost": 9.755,
+        "cycle_dealt": 10.126,
+        "cycle_own_net_hp": 0.37,
+        "cycle_ally_hp_lost": 5.954,
+        "cycle_team_net_hp": 2.174,
+        "ally_exposed_frac": 0.819,
+        "ally_concurrent_ridge_or_cover_rate": 0.1043,
+        "h4_n": 330,
+        "h4_own_net_hp": 2.279,
+        "h4_team_net_hp": 9.683,
+        "h12_n": 301,
+        "h12_team_net_hp": 24.812,
+        "censored": {
+          "match_end": 6,
+          "preempted": 1,
+          "died": 7,
+          "h4_missing": 15,
+          "h12_missing": 44
+        }
+      },
+      "by_raw_option": {
+        "cool_cover": {
+          "n": 53,
+          "seeds": 8,
+          "raw_options": {
+            "cool_cover": 53
+          },
+          "complete_rate": 0.434,
+          "top_reasons": {
+            "complete/cooled": 23,
+            "abort/cover_open": 22,
+            "abort/match_end": 4,
+            "abort/ally_needs_help": 4
+          },
+          "mean_dur_s": 3.304,
+          "exposed0_rate": 1.0,
+          "mean_exposed_dec_frac": 0.702,
+          "mean_airborne_s": 0.005,
+          "exposure_abort_rate": 0.4151,
+          "volley_rate": 0.0,
+          "gauss_frames": 0,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 8.83,
+          "cycle_dealt": 3.019,
+          "cycle_own_net_hp": -5.811,
+          "cycle_ally_hp_lost": 9.981,
+          "cycle_team_net_hp": -4.168,
+          "ally_exposed_frac": 0.866,
+          "ally_concurrent_ridge_or_cover_rate": 0.0,
+          "h4_n": 49,
+          "h4_own_net_hp": -6.837,
+          "h4_team_net_hp": -8.327,
+          "h12_n": 43,
+          "h12_team_net_hp": 1.684,
+          "censored": {
+            "match_end": 4,
+            "preempted": 0,
+            "died": 2,
+            "h4_missing": 4,
+            "h12_missing": 10
+          }
+        },
+        "crossfire": {
+          "n": 11,
+          "seeds": 7,
+          "raw_options": {
+            "crossfire": 11
+          },
+          "complete_rate": 0.7273,
+          "top_reasons": {
+            "complete/reached": 6,
+            "complete/sight": 2,
+            "abort/preempt:trade": 1,
+            "abort/anchor_quiet": 1,
+            "abort/ally_down": 1
+          },
+          "mean_dur_s": 1.273,
+          "exposed0_rate": 0.3636,
+          "mean_exposed_dec_frac": 0.614,
+          "mean_airborne_s": 0.0,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.0,
+          "gauss_frames": 0,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 1.818,
+          "cycle_dealt": 0.0,
+          "cycle_own_net_hp": -1.818,
+          "cycle_ally_hp_lost": 6.727,
+          "cycle_team_net_hp": 4.636,
+          "ally_exposed_frac": 1.0,
+          "ally_concurrent_ridge_or_cover_rate": 0.0,
+          "h4_n": 11,
+          "h4_own_net_hp": 12.727,
+          "h4_team_net_hp": 24.364,
+          "h12_n": 7,
+          "h12_team_net_hp": 50.857,
+          "censored": {
+            "match_end": 0,
+            "preempted": 1,
+            "died": 0,
+            "h4_missing": 0,
+            "h12_missing": 4
+          }
+        },
+        "trade": {
+          "n": 345,
+          "seeds": 8,
+          "raw_options": {
+            "trade": 345
+          },
+          "complete_rate": 0.6667,
+          "top_reasons": {
+            "complete/volley": 226,
+            "abort/no_shot": 58,
+            "abort/lost_lane": 30,
+            "abort/target_switch": 6,
+            "abort/ally_failure": 6,
+            "abort/match_end": 6
+          },
+          "mean_dur_s": 1.497,
+          "exposed0_rate": 0.913,
+          "mean_exposed_dec_frac": 0.928,
+          "mean_airborne_s": 0.035,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.6667,
+          "gauss_frames": 83,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 9.755,
+          "cycle_dealt": 10.126,
+          "cycle_own_net_hp": 0.37,
+          "cycle_ally_hp_lost": 5.954,
+          "cycle_team_net_hp": 2.174,
+          "ally_exposed_frac": 0.819,
+          "ally_concurrent_ridge_or_cover_rate": 0.1043,
+          "h4_n": 330,
+          "h4_own_net_hp": 2.279,
+          "h4_team_net_hp": 9.683,
+          "h12_n": 301,
+          "h12_team_net_hp": 24.812,
+          "censored": {
+            "match_end": 6,
+            "preempted": 1,
+            "died": 7,
+            "h4_missing": 15,
+            "h12_missing": 44
+          }
+        },
+        "withdraw": {
+          "n": 4,
+          "seeds": 4,
+          "raw_options": {
+            "withdraw": 4
+          },
+          "complete_rate": 0.25,
+          "top_reasons": {
+            "abort/dead": 3,
+            "complete/joined": 1
+          },
+          "mean_dur_s": 1.375,
+          "exposed0_rate": 1.0,
+          "mean_exposed_dec_frac": 1.0,
+          "mean_airborne_s": 0.0,
+          "exposure_abort_rate": 0.0,
+          "volley_rate": 0.0,
+          "gauss_frames": 0,
+          "full_alpha_frames": 0,
+          "ridge_lift_rate": 0.0,
+          "ridge_emitted_rate": 0.0,
+          "cycle_hp_lost": 10.25,
+          "cycle_dealt": 12.5,
+          "cycle_own_net_hp": 2.25,
+          "cycle_ally_hp_lost": 3.75,
+          "cycle_team_net_hp": -1.5,
+          "ally_exposed_frac": 0.0,
+          "ally_concurrent_ridge_or_cover_rate": 0.25,
+          "h4_n": 3,
+          "h4_own_net_hp": -3.667,
+          "h4_team_net_hp": -17.0,
+          "h12_n": 2,
+          "h12_team_net_hp": -21.0,
+          "censored": {
+            "match_end": 0,
+            "preempted": 0,
+            "died": 3,
+            "h4_missing": 1,
+            "h12_missing": 2
+          }
+        }
+      },
+      "other_maneuvers": {
+        "n": 15,
+        "seeds": 7,
+        "raw_options": {
+          "crossfire": 11,
+          "withdraw": 4
+        },
+        "complete_rate": 0.6,
+        "top_reasons": {
+          "complete/reached": 6,
+          "abort/dead": 3,
+          "complete/sight": 2,
+          "abort/preempt:trade": 1,
+          "abort/anchor_quiet": 1,
+          "complete/joined": 1
+        },
+        "mean_dur_s": 1.3,
+        "exposed0_rate": 0.5333,
+        "mean_exposed_dec_frac": 0.717,
+        "mean_airborne_s": 0.0,
+        "exposure_abort_rate": 0.0,
+        "volley_rate": 0.0,
+        "gauss_frames": 0,
+        "full_alpha_frames": 0,
+        "ridge_lift_rate": 0.0,
+        "ridge_emitted_rate": 0.0,
+        "cycle_hp_lost": 4.067,
+        "cycle_dealt": 3.333,
+        "cycle_own_net_hp": -0.733,
+        "cycle_ally_hp_lost": 5.933,
+        "cycle_team_net_hp": 3.0,
+        "ally_exposed_frac": 0.786,
+        "ally_concurrent_ridge_or_cover_rate": 0.0667,
+        "h4_n": 14,
+        "h4_own_net_hp": 9.214,
+        "h4_team_net_hp": 15.5,
+        "h12_n": 9,
+        "h12_team_net_hp": 34.889,
+        "censored": {
+          "match_end": 0,
+          "preempted": 1,
+          "died": 3,
+          "h4_missing": 1,
+          "h12_missing": 6
+        }
+      }
+    }
+  },
+  "stratifications": {
+    "verified_ridge_exposed0": {
+      "n": 25,
+      "seeds": 7,
+      "raw_options": {
+        "ridge_volley": 25
+      },
+      "complete_rate": 0.2,
+      "top_reasons": {
+        "abort/approach_exposed": 6,
+        "complete/back_in_cover": 5,
+        "abort/empty_peek": 5,
+        "abort/cover_lost": 4,
+        "abort/landing_exposed": 2,
+        "abort/lost_window": 1
+      },
+      "mean_dur_s": 3.122,
+      "exposed0_rate": 0.0,
+      "mean_exposed_dec_frac": 0.346,
+      "mean_airborne_s": 1.23,
+      "exposure_abort_rate": 0.32,
+      "volley_rate": 0.28,
+      "gauss_frames": 7,
+      "full_alpha_frames": 7,
+      "ridge_lift_rate": 0.56,
+      "ridge_emitted_rate": 0.28,
+      "cycle_hp_lost": 5.8,
+      "cycle_dealt": 7.4,
+      "cycle_own_net_hp": 1.6,
+      "cycle_ally_hp_lost": 18.4,
+      "cycle_team_net_hp": -7.52,
+      "ally_exposed_frac": 0.777,
+      "ally_concurrent_ridge_or_cover_rate": 0.48,
+      "h4_n": 25,
+      "h4_own_net_hp": 1.46,
+      "h4_team_net_hp": -11.02,
+      "h12_n": 21,
+      "h12_team_net_hp": -18.952,
+      "censored": {
+        "match_end": 1,
+        "preempted": 0,
+        "died": 0,
+        "h4_missing": 0,
+        "h12_missing": 4
+      }
+    },
+    "verified_ridge_exposed1": {
+      "n": 76,
+      "seeds": 8,
+      "raw_options": {
+        "ridge_volley": 76
+      },
+      "complete_rate": 0.1053,
+      "top_reasons": {
+        "abort/approach_exposed": 39,
+        "abort/empty_peek": 9,
+        "complete/back_in_cover": 8,
+        "abort/lost_window": 6,
+        "abort/landing_exposed": 6,
+        "abort/cover_lost": 5
+      },
+      "mean_dur_s": 2.459,
+      "exposed0_rate": 1.0,
+      "mean_exposed_dec_frac": 0.766,
+      "mean_airborne_s": 0.51,
+      "exposure_abort_rate": 0.5921,
+      "volley_rate": 0.1842,
+      "gauss_frames": 14,
+      "full_alpha_frames": 13,
+      "ridge_lift_rate": 0.3158,
+      "ridge_emitted_rate": 0.1842,
+      "cycle_hp_lost": 11.987,
+      "cycle_dealt": 5.901,
+      "cycle_own_net_hp": -6.086,
+      "cycle_ally_hp_lost": 12.105,
+      "cycle_team_net_hp": -10.362,
+      "ally_exposed_frac": 0.765,
+      "ally_concurrent_ridge_or_cover_rate": 0.3026,
+      "h4_n": 69,
+      "h4_own_net_hp": -4.848,
+      "h4_team_net_hp": -6.23,
+      "h12_n": 58,
+      "h12_team_net_hp": -26.959,
+      "censored": {
+        "match_end": 3,
+        "preempted": 0,
+        "died": 1,
+        "h4_missing": 7,
+        "h12_missing": 18
+      }
+    },
+    "verified_ridge_short_low": {
+      "n": 25,
+      "seeds": 6,
+      "raw_options": {
+        "ridge_volley": 25
+      },
+      "complete_rate": 0.2,
+      "top_reasons": {
+        "abort/approach_exposed": 8,
+        "complete/back_in_cover": 5,
+        "abort/cover_lost": 4,
+        "abort/lost_window": 3,
+        "abort/empty_peek": 3,
+        "abort/landing_exposed": 2
+      },
+      "mean_dur_s": 1.9,
+      "exposed0_rate": 0.68,
+      "mean_exposed_dec_frac": 0.609,
+      "mean_airborne_s": 0.58,
+      "exposure_abort_rate": 0.4,
+      "volley_rate": 0.24,
+      "gauss_frames": 6,
+      "full_alpha_frames": 6,
+      "ridge_lift_rate": 0.4,
+      "ridge_emitted_rate": 0.24,
+      "cycle_hp_lost": 8.2,
+      "cycle_dealt": 7.8,
+      "cycle_own_net_hp": -0.4,
+      "cycle_ally_hp_lost": 6.8,
+      "cycle_team_net_hp": -2.8,
+      "ally_exposed_frac": 0.929,
+      "ally_concurrent_ridge_or_cover_rate": 0.2,
+      "h4_n": 23,
+      "h4_own_net_hp": 0.565,
+      "h4_team_net_hp": 1.522,
+      "h12_n": 17,
+      "h12_team_net_hp": -28.935,
+      "censored": {
+        "match_end": 0,
+        "preempted": 0,
+        "died": 0,
+        "h4_missing": 2,
+        "h12_missing": 8
+      }
+    },
+    "verified_ridge_long_or_tall": {
+      "n": 76,
+      "seeds": 8,
+      "raw_options": {
+        "ridge_volley": 76
+      },
+      "complete_rate": 0.1053,
+      "top_reasons": {
+        "abort/approach_exposed": 37,
+        "abort/empty_peek": 11,
+        "complete/back_in_cover": 8,
+        "abort/landing_exposed": 6,
+        "abort/cover_lost": 5,
+        "abort/lost_window": 4
+      },
+      "mean_dur_s": 2.861,
+      "exposed0_rate": 0.7763,
+      "mean_exposed_dec_frac": 0.68,
+      "mean_airborne_s": 0.724,
+      "exposure_abort_rate": 0.5658,
+      "volley_rate": 0.1974,
+      "gauss_frames": 15,
+      "full_alpha_frames": 14,
+      "ridge_lift_rate": 0.3684,
+      "ridge_emitted_rate": 0.1974,
+      "cycle_hp_lost": 11.197,
+      "cycle_dealt": 5.77,
+      "cycle_own_net_hp": -5.428,
+      "cycle_ally_hp_lost": 15.921,
+      "cycle_team_net_hp": -11.914,
+      "ally_exposed_frac": 0.725,
+      "ally_concurrent_ridge_or_cover_rate": 0.3947,
+      "h4_n": 71,
+      "h4_own_net_hp": -4.38,
+      "h4_team_net_hp": -10.428,
+      "h12_n": 62,
+      "h12_team_net_hp": -23.705,
+      "censored": {
+        "match_end": 4,
+        "preempted": 0,
+        "died": 1,
+        "h4_missing": 5,
+        "h12_missing": 14
+      }
+    },
+    "open_trade_pub_in_place": {
+      "n": 162,
+      "seeds": 8,
+      "raw_options": {
+        "trade": 162
+      },
+      "complete_rate": 0.5679,
+      "top_reasons": {
+        "complete/volley": 88,
+        "abort/no_shot": 21,
+        "abort/preempt:ridge_volley": 19,
+        "abort/lost_lane": 12,
+        "abort/ally_failure": 6,
+        "abort/dead": 5
+      },
+      "mean_dur_s": 1.425,
+      "exposed0_rate": 0.963,
+      "mean_exposed_dec_frac": 0.948,
+      "mean_airborne_s": 0.017,
+      "exposure_abort_rate": 0.0,
+      "volley_rate": 0.5802,
+      "gauss_frames": 85,
+      "full_alpha_frames": 76,
+      "ridge_lift_rate": 0.0,
+      "ridge_emitted_rate": 0.0,
+      "cycle_hp_lost": 10.975,
+      "cycle_dealt": 12.96,
+      "cycle_own_net_hp": 1.985,
+      "cycle_ally_hp_lost": 5.599,
+      "cycle_team_net_hp": 1.841,
+      "ally_exposed_frac": 0.669,
+      "ally_concurrent_ridge_or_cover_rate": 0.2346,
+      "h4_n": 153,
+      "h4_own_net_hp": -3.627,
+      "h4_team_net_hp": -0.482,
+      "h12_n": 137,
+      "h12_team_net_hp": -5.428,
+      "censored": {
+        "match_end": 5,
+        "preempted": 19,
+        "died": 9,
+        "h4_missing": 9,
+        "h12_missing": 25
+      }
+    },
+    "open_trade_pub_step": {
+      "n": 37,
+      "seeds": 8,
+      "raw_options": {
+        "trade": 37
+      },
+      "complete_rate": 0.3514,
+      "top_reasons": {
+        "abort/preempt:ridge_volley": 13,
+        "complete/volley": 13,
+        "abort/lost_lane": 3,
+        "abort/support_lost": 3,
+        "abort/no_shot": 2,
+        "abort/anchor_moving": 2
+      },
+      "mean_dur_s": 2.032,
+      "exposed0_rate": 0.3514,
+      "mean_exposed_dec_frac": 0.668,
+      "mean_airborne_s": 0.0,
+      "exposure_abort_rate": 0.0,
+      "volley_rate": 0.3784,
+      "gauss_frames": 13,
+      "full_alpha_frames": 11,
+      "ridge_lift_rate": 0.0,
+      "ridge_emitted_rate": 0.0,
+      "cycle_hp_lost": 6.378,
+      "cycle_dealt": 7.503,
+      "cycle_own_net_hp": 1.124,
+      "cycle_ally_hp_lost": 2.568,
+      "cycle_team_net_hp": 5.935,
+      "ally_exposed_frac": 0.682,
+      "ally_concurrent_ridge_or_cover_rate": 0.2703,
+      "h4_n": 35,
+      "h4_own_net_hp": -7.971,
+      "h4_team_net_hp": -3.114,
+      "h12_n": 27,
+      "h12_team_net_hp": -11.556,
+      "censored": {
+        "match_end": 1,
+        "preempted": 13,
+        "died": 1,
+        "h4_missing": 2,
+        "h12_missing": 10
+      }
+    },
+    "open_trade_pub_uncensored": {
+      "n": 161,
+      "seeds": 8,
+      "raw_options": {
+        "trade": 161
+      },
+      "complete_rate": 0.6522,
+      "top_reasons": {
+        "complete/volley": 101,
+        "abort/no_shot": 23,
+        "abort/lost_lane": 15,
+        "abort/ally_failure": 6,
+        "abort/dead": 5,
+        "complete/target_down": 4
+      },
+      "mean_dur_s": 1.534,
+      "exposed0_rate": 0.882,
+      "mean_exposed_dec_frac": 0.931,
+      "mean_airborne_s": 0.017,
+      "exposure_abort_rate": 0.0,
+      "volley_rate": 0.6584,
+      "gauss_frames": 96,
+      "full_alpha_frames": 85,
+      "ridge_lift_rate": 0.0,
+      "ridge_emitted_rate": 0.0,
+      "cycle_hp_lost": 11.398,
+      "cycle_dealt": 14.345,
+      "cycle_own_net_hp": 2.948,
+      "cycle_ally_hp_lost": 5.54,
+      "cycle_team_net_hp": 3.2,
+      "ally_exposed_frac": 0.672,
+      "ally_concurrent_ridge_or_cover_rate": 0.2422,
+      "h4_n": 156,
+      "h4_own_net_hp": -3.422,
+      "h4_team_net_hp": 1.456,
+      "h12_n": 141,
+      "h12_team_net_hp": -1.66,
+      "censored": {
+        "match_end": 0,
+        "preempted": 0,
+        "died": 5,
+        "h4_missing": 5,
+        "h12_missing": 20
+      }
+    }
+  },
+  "overlap_and_censoring": {
+    "public-panel": {
+      "feasibility_cells": [
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": 1,
+          "decisions": 473,
+          "actions": {
+            "none:work_firing_lane": 285,
+            "none:give_ground_under_pressure": 87,
+            "none:seek_reported_lane": 85,
+            "none:recover_heat": 10,
+            "other:withdraw": 4,
+            "none:search_with_wing": 1,
+            "other:crossfire": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 1,
+          "exposed": 1,
+          "decisions": 201,
+          "actions": {
+            "open_trade": 163,
+            "none:work_firing_lane": 20,
+            "none:give_ground_under_pressure": 10,
+            "none:seek_reported_lane": 7,
+            "other:withdraw": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": 0,
+          "decisions": 150,
+          "actions": {
+            "none:seek_reported_lane": 130,
+            "none:work_firing_lane": 15,
+            "other:crossfire": 3,
+            "none:give_ground_under_pressure": 1,
+            "other:withdraw": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 1,
+          "open_trade_ok": 1,
+          "exposed": 1,
+          "decisions": 51,
+          "actions": {
+            "verified_ridge": 44,
+            "open_trade": 6,
+            "none:work_firing_lane": 1
+          },
+          "has_primary_overlap": true
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 1,
+          "open_trade_ok": 0,
+          "exposed": 1,
+          "decisions": 46,
+          "actions": {
+            "verified_ridge": 32,
+            "none:work_firing_lane": 8,
+            "none:seek_reported_lane": 2,
+            "none:give_ground_under_pressure": 2,
+            "other:crossfire": 1,
+            "other:withdraw": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 1,
+          "exposed": 0,
+          "decisions": 32,
+          "actions": {
+            "open_trade": 28,
+            "none:seek_reported_lane": 3,
+            "none:work_firing_lane": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 1,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": 1,
+          "decisions": 25,
+          "actions": {
+            "hold_cover": 17,
+            "none:work_firing_lane": 5,
+            "none:seek_reported_lane": 3
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 1,
+          "open_trade_ok": 0,
+          "exposed": 0,
+          "decisions": 17,
+          "actions": {
+            "verified_ridge": 14,
+            "none:seek_reported_lane": 2,
+            "none:work_firing_lane": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": -1,
+          "decisions": 15,
+          "actions": {
+            "none:seek_reported_lane": 9,
+            "none:search_with_wing": 6
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 1,
+          "open_trade_ok": 1,
+          "exposed": 0,
+          "decisions": 14,
+          "actions": {
+            "verified_ridge": 11,
+            "open_trade": 2,
+            "none:seek_reported_lane": 1
+          },
+          "has_primary_overlap": true
+        },
+        {
+          "hold_cover_ok": 1,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": -1,
+          "decisions": 4,
+          "actions": {
+            "hold_cover": 2,
+            "none:seek_reported_lane": 2
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 1,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 1,
+          "exposed": 1,
+          "decisions": 3,
+          "actions": {
+            "hold_cover": 3
+          },
+          "has_primary_overlap": false
+        }
+      ],
+      "passive_covered_non_commit_count": 154,
+      "passive_covered_top": [
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "airborne",
+          "trade_elig": "airborne",
+          "count": 28
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "no_ridge",
+          "trade_elig": "recycling",
+          "count": 26
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "no_ridge",
+          "trade_elig": "no_lane",
+          "count": 24
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "ally_failing",
+          "trade_elig": "ally_failing",
+          "count": 18
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "committed",
+          "trade_elig": "recycling",
+          "count": 13
+        },
+        {
+          "base_intent": "work_firing_lane",
+          "ridge_elig": "no_ridge",
+          "trade_elig": "recycling",
+          "count": 6
+        }
+      ],
+      "quiet_wait_behind_eligible_ridge_decisions": 4,
+      "decision_outcome_censoring": {
+        "trunc=0_h4=1_h12=1": 1296,
+        "trunc=1_h4=0_h12=0": 82,
+        "trunc=1_h4=1_h12=0": 181
+      }
+    },
+    "control-public": {
+      "feasibility_cells": [
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": 1,
+          "decisions": 536,
+          "actions": {
+            "none:work_firing_lane": 338,
+            "none:seek_reported_lane": 117,
+            "none:give_ground_under_pressure": 67,
+            "none:recover_heat": 6,
+            "other:withdraw": 4,
+            "other:crossfire": 3,
+            "none:search_with_wing": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 1,
+          "exposed": 1,
+          "decisions": 401,
+          "actions": {
+            "open_trade": 310,
+            "none:work_firing_lane": 69,
+            "none:seek_reported_lane": 11,
+            "none:give_ground_under_pressure": 9,
+            "none:recover_heat": 1,
+            "other:crossfire": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": 0,
+          "decisions": 159,
+          "actions": {
+            "none:seek_reported_lane": 139,
+            "none:work_firing_lane": 16,
+            "other:crossfire": 2,
+            "none:give_ground_under_pressure": 1,
+            "none:recover_heat": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 1,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": 1,
+          "decisions": 61,
+          "actions": {
+            "hold_cover": 43,
+            "none:work_firing_lane": 8,
+            "none:recover_heat": 5,
+            "none:seek_reported_lane": 4,
+            "none:give_ground_under_pressure": 1
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 1,
+          "exposed": 0,
+          "decisions": 42,
+          "actions": {
+            "open_trade": 30,
+            "none:seek_reported_lane": 7,
+            "other:crossfire": 5
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 0,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 0,
+          "exposed": -1,
+          "decisions": 25,
+          "actions": {
+            "none:search_with_wing": 18,
+            "none:seek_reported_lane": 7
+          },
+          "has_primary_overlap": false
+        },
+        {
+          "hold_cover_ok": 1,
+          "verified_ridge_ok": 0,
+          "open_trade_ok": 1,
+          "exposed": 1,
+          "decisions": 16,
+          "actions": {
+            "hold_cover": 10,
+            "open_trade": 5,
+            "none:work_firing_lane": 1
+          },
+          "has_primary_overlap": true
+        }
+      ],
+      "passive_covered_non_commit_count": 164,
+      "passive_covered_top": [
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "off",
+          "trade_elig": "no_lane",
+          "count": 42
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "off",
+          "trade_elig": "airborne",
+          "count": 27
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "off",
+          "trade_elig": "recycling",
+          "count": 17
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "off",
+          "trade_elig": "no_target",
+          "count": 17
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "off",
+          "trade_elig": "ally_failing",
+          "count": 15
+        },
+        {
+          "base_intent": "seek_reported_lane",
+          "ridge_elig": "off",
+          "trade_elig": "preserve",
+          "count": 14
+        }
+      ],
+      "quiet_wait_behind_eligible_ridge_decisions": 0,
+      "decision_outcome_censoring": {
+        "trunc=0_h4=1_h12=1": 1390,
+        "trunc=1_h4=0_h12=0": 88,
+        "trunc=1_h4=1_h12=0": 197
+      }
+    }
+  },
+  "predictors": {
+    "return_predictor": {
+      "target": "h4_team_net_hp",
+      "n_usable": 303,
+      "n_train": 190,
+      "n_holdout": 113,
+      "holdout": {
+        "train_mean": -5.747,
+        "alphas": {
+          "ctx_only": 250.0,
+          "ctx_plus_choice": 250.0
+        },
+        "top_weights": [
+          [
+            "intent_search_with_wing",
+            -1.905
+          ],
+          [
+            "heat",
+            -1.672
+          ],
+          [
+            "tgt_m",
+            -1.652
+          ],
+          [
+            "ally_lane_known",
+            1.543
+          ],
+          [
+            "loaded",
+            -1.176
+          ],
+          [
+            "ally_m",
+            -1.109
+          ],
+          [
+            "enemy_alive",
+            -0.869
+          ],
+          [
+            "threats",
+            -0.745
+          ]
+        ],
+        "models": {
+          "train_mean": {
+            "n": 113,
+            "rmse": 37.368,
+            "mae": 27.604,
+            "r2_vs_train_mean": -0.0,
+            "r2_test": -0.039,
+            "pearson_r": null
+          },
+          "choice_mean": {
+            "n": 113,
+            "rmse": 37.605,
+            "mae": 27.789,
+            "r2_vs_train_mean": -0.0128,
+            "r2_test": -0.0523,
+            "pearson_r": -0.1065
+          },
+          "ridge_ctx_only": {
+            "n": 113,
+            "rmse": 37.516,
+            "mae": 28.052,
+            "r2_vs_train_mean": -0.008,
+            "r2_test": -0.0473,
+            "pearson_r": 0.0433
+          },
+          "ridge_ctx_plus_choice": {
+            "n": 113,
+            "rmse": 37.509,
+            "mae": 28.047,
+            "r2_vs_train_mean": -0.0076,
+            "r2_test": -0.0469,
+            "pearson_r": 0.0491
+          }
+        }
+      },
+      "loso_cv": {
+        "folds": 8,
+        "models": {
+          "train_mean": {
+            "n": 303,
+            "rmse": 31.547,
+            "mae": 23.335,
+            "r2_vs_train_mean": -0.0208,
+            "r2_test": -0.0208,
+            "pearson_r": -0.2557
+          },
+          "choice_mean": {
+            "n": 303,
+            "rmse": 31.676,
+            "mae": 23.506,
+            "r2_vs_train_mean": -0.0292,
+            "r2_test": -0.0292,
+            "pearson_r": -0.0727
+          },
+          "ridge_ctx_only": {
+            "n": 303,
+            "rmse": 31.495,
+            "mae": 23.722,
+            "r2_vs_train_mean": -0.0175,
+            "r2_test": -0.0175,
+            "pearson_r": 0.0833
+          },
+          "ridge_ctx_plus_choice": {
+            "n": 303,
+            "rmse": 31.476,
+            "mae": 23.722,
+            "r2_vs_train_mean": -0.0163,
+            "r2_test": -0.0163,
+            "pearson_r": 0.093
+          }
+        }
+      }
+    },
+    "ridge_release_predictor": {
+      "target": "ridge_emitted_volley",
+      "n_total": 101,
+      "n_train": 66,
+      "n_holdout": 35,
+      "plan_features": [
+        "plan_goal_m",
+        "plan_rise_m",
+        "plan_goal_le6",
+        "plan_rise_le8"
+      ],
+      "holdout": {
+        "C": {
+          "ctx_only": 0.01,
+          "ctx_plus_plan": 0.01
+        },
+        "top_weights": [
+          [
+            "stance_even",
+            0.073
+          ],
+          [
+            "loaded",
+            -0.054
+          ],
+          [
+            "stance_early",
+            -0.05
+          ],
+          [
+            "tgt_m",
+            0.036
+          ],
+          [
+            "intent_work_firing_lane",
+            0.033
+          ],
+          [
+            "ally_lane_yes",
+            0.032
+          ],
+          [
+            "threats",
+            -0.031
+          ],
+          [
+            "intent_give_ground_under_pressure",
+            -0.031
+          ]
+        ],
+        "models": {
+          "base_rate": {
+            "n": 35,
+            "pos": 6,
+            "base_rate": 0.1714,
+            "brier": 0.1452,
+            "log_loss": 0.4676,
+            "roc_auc": 0.5
+          },
+          "logistic_ctx_only": {
+            "n": 35,
+            "pos": 6,
+            "base_rate": 0.1714,
+            "brier": 0.1533,
+            "log_loss": 0.4855,
+            "roc_auc": 0.6149
+          },
+          "logistic_ctx_plus_plan": {
+            "n": 35,
+            "pos": 6,
+            "base_rate": 0.1714,
+            "brier": 0.156,
+            "log_loss": 0.4922,
+            "roc_auc": 0.4943
+          }
+        }
+      },
+      "loso_cv": {
+        "folds": 8,
+        "models": {
+          "base_rate": {
+            "n": 101,
+            "pos": 21,
+            "base_rate": 0.2079,
+            "brier": 0.1688,
+            "log_loss": 0.5244,
+            "roc_auc": 0.3634
+          },
+          "logistic_ctx_only": {
+            "n": 101,
+            "pos": 21,
+            "base_rate": 0.2079,
+            "brier": 0.1757,
+            "log_loss": 0.547,
+            "roc_auc": 0.3923
+          },
+          "logistic_ctx_plus_plan": {
+            "n": 101,
+            "pos": 21,
+            "base_rate": 0.2079,
+            "brier": 0.1764,
+            "log_loss": 0.5488,
+            "roc_auc": 0.3726
+          }
+        }
+      }
+    }
+  },
+  "caveats": {
+    "no_causal_claims": "Observational choice comparisons are confounded by deterministic priority selection and state-gated eligibility; only paired arm-level match deltas across the 8 corpus seeds represent an intervention.",
+    "observed_support_counts": {
+      "hold_cover_proxy_while_cool_and_ready": 0,
+      "quiet_wait_behind_eligible_ridge_by_arm": {
+        "public-panel": 4
+      },
+      "joint_hold_cover_and_ridge_ok_decisions_by_arm": {
+        "public-panel": 0,
+        "control-public": 0
+      },
+      "joint_ridge_and_trade_ok_actions_by_arm": {
+        "public-panel": {
+          "verified_ridge": 55,
+          "open_trade": 8,
+          "none:work_firing_lane": 1,
+          "none:seek_reported_lane": 1
+        },
+        "control-public": {}
+      },
+      "arms_with_ridge_volley_disabled": [
+        "control-public"
+      ],
+      "censoring_by_arm": {
+        "public-panel": {
+          "episodes": 334,
+          "match_end": 11,
+          "preempted_total": 33,
+          "preempted_trade": 32,
+          "h4_missing": 19,
+          "h12_missing": 59
+        },
+        "control-public": {
+          "episodes": 413,
+          "match_end": 10,
+          "preempted_total": 2,
+          "preempted_trade": 1,
+          "h4_missing": 20,
+          "h12_missing": 60
+        }
+      }
+    },
+    "proxy_and_unobserved_note": "Native `cool_cover` (move to cover while hot/exposed), `late_hold` (late clock/lead hold), and `trade` (in-place or step to a lane) are imperfect proxies; a quiet choice to keep waiting behind an eligible ridge without committing may be genuinely unobserved under deterministic priority."
+  }
+}

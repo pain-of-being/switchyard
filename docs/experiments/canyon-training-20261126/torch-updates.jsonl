@@ -1,0 +1,8 @@
+{"update": 1, "live_samples": 15141, "loss": 0.00833854724187404, "completed": [], "collect_s": 1.3641269770014333, "update_s": 0.2553023640066385}
+{"update": 2, "live_samples": 11827, "loss": 0.018218142614561193, "completed": [], "collect_s": 1.3061052980046952, "update_s": 0.19567196800198872}
+{"update": 3, "live_samples": 8263, "loss": 0.02991912161197626, "completed": [[8, 0]], "collect_s": 0.8273025550006423, "update_s": 0.14882144899456762}
+{"update": 4, "live_samples": 8925, "loss": 0.022684172301420145, "completed": [[12, 0]], "collect_s": 0.9132435990031809, "update_s": 0.1423627370095346}
+{"update": 5, "live_samples": 12596, "loss": 0.01306111965328455, "completed": [[12, 0], [8, 0]], "collect_s": 1.9344220630009659, "update_s": 0.20526283299841452}
+{"update": 6, "live_samples": 11754, "loss": 0.018678288188074595, "completed": [], "collect_s": 1.362173214001814, "update_s": 0.19489471999986563}
+{"update": 7, "live_samples": 8185, "loss": 0.027829378872411326, "completed": [[8, 1]], "collect_s": 0.7885757929907413, "update_s": 0.1350461880065268}
+{"update": 8, "live_samples": 8918, "loss": 0.025748255729143108, "completed": [[8, 0], [12, 0]], "collect_s": 0.8609915940032806, "update_s": 0.1461962650064379}

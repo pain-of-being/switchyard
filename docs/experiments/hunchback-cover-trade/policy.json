@@ -1,0 +1,6 @@
+{
+  "feature": "remembered_m",
+  "threshold": 15,
+  "lower": 1,
+  "upper": 5
+}

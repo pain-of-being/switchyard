@@ -1,0 +1,6 @@
+{"block":0,"weights":"shipped","score":0.412,"se":0.021}
+{"block":1,"score":0.405,"se":0.020,"best":0.412,"stale":1,"elapsed_s":721}
+{"block":2,"score":0.438,"se":0.017,"best":0.438,"stale":0,"elapsed_s":1337}
+{"block":3,"score":0.421,"se":0.020,"best":0.438,"stale":1,"elapsed_s":1959}
+{"block":4,"score":0.421,"se":0.020,"best":0.438,"stale":2,"elapsed_s":2571}
+{"block":5,"score":0.421,"se":0.020,"best":0.438,"stale":3,"elapsed_s":3188}

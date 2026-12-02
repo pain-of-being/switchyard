@@ -1,0 +1,240 @@
+MECH COMBAT PROTOTYPE — LINUX DEVELOPMENT / WINDOWS TESTING HANDOFF
+Prepared: November 18, 2026 (America/Los_Angeles)
+Public source snapshot: https://github.com/pain-of-being/switchyard
+Status on November 18: Planning and workstation preparation. Game engine not chosen.
+
+This handoff records the original brief. As of November 22, Switchyard runs
+on Unreal Engine 5.8.4 with offline training and hosted Canyon PvP. For the current
+stocktake see docs/development-status.md. The live backlog is MASTER_TODO.MD.txt.
+
+Purpose
+
+Build a private, experimental MechWarrior Online-like combat prototype, with
+Linux development and hands-on playtesting on the owner's Windows laptop.
+The GitHub repository itself is currently public; private-prototype intent does
+not mean repository access is private.
+
+This records confirmed owner preferences separately from implementation proposals.
+Suggestions made by an assistant in the pasted discussion are background, not
+approved requirements. The first, mistakenly supplied attachment is excluded.
+No existing game implementation or authoritative reference geometry was supplied.
+
+1. CONFIRMED PRODUCT INTENT
+
+- This is a personal/private project. A public game, if it happens, is a long way
+  off. Public launch infrastructure and branding are not immediate priorities.
+- The reference experience is MechWarrior Online, particularly separately hittable
+  and damageable body components.
+- The owner considered other kinds of entities with a different visual theme, but
+  explicitly wants the same three-dimensional shape and proportions.
+- The owner would ideally retain the exact same hitboxes and internal geometries.
+  A flat representation or arbitrary changes in body proportions do not meet this
+  preference. A different visual theme is optional.
+- Engine choice is explicitly undecided.
+- Linux development and Windows testing should both be practical.
+
+The exact reference chassis, reference version, dimensions, geometry source, and
+meaning of "internal geometries" remain unspecified. Confirm whether that means
+damage volumes, spatial equipment placement, structural meshes, equipment slots,
+or a combination. Do not claim exact reproduction without reference data. Label
+provisional geometry clearly while that information is unavailable.
+
+2. RECOMMENDED FIRST PLAYABLE SCOPE — PROPOSAL
+
+Start with one 3D chassis, one small arena, and one weapon. Include walking/turning,
+independent torso aiming, and a debug view that colors each damage region. Add
+per-region armor and structure and one visible consequence of disabling a
+component. Keep values editable in data. Agree the initial damage/destruction
+rules instead of assuming every MWO rule or statistic is already specified.
+
+Validate geometry and aiming before finished art. Then prove two clients can
+interact with a server-owned damage model. A full roster, large matches,
+progression, economy, matchmaking, and polished UI can wait. Keep a brief record
+of reference measurements and asset origins. A public-release review is outside
+this immediate engineering task.
+
+3. WORKSTATION ALREADY PREPARED
+
+Owner's machine: Windows 11, 32 GB RAM, Intel Core Ultra X9 388H and Intel Arc B390
+integrated graphics, as inspected during setup. Game/editor performance has not
+been measured. Establish a graphics preset and performance baseline on this
+machine before committing to expensive rendering features.
+
+Available on Windows: Windows Terminal, PowerShell 7, Git/Git Bash/Git LFS, VS Code
+with its WSL extension. Suggested native project location: %USERPROFILE%\dev.
+
+Available inside WSL2: Ubuntu-24.04, Bash, tmux, Git/LFS, GCC/G++, CMake, Ninja, GDB,
+Python, Node/nvm, uv, and search utilities. Suggested Linux project location: ~/src.
+These general utilities do not replace the selected engine's required toolchain.
+
+Cook launches Codex and Claude; both were authenticated locally. Gemini is excluded
+from the current workflow. Fresh sessions, current-chat collaboration, literal
+message transport, visible terminal launch, and a small real implementation task
+were tested. These verify tooling, not a game or game-build pipeline.
+
+Windows Terminal defaults to Ubuntu. Paste: Ctrl+Shift+V. Run cook in a project
+folder. Ctrl+B, then D detaches its tmux session. Cook preserves unrestricted
+provider flags explicitly selected by the owner. Credentials stay local.
+Cook is the agent launcher; Unreal's unrelated "cook" build step prepares assets.
+
+Standalone Cook CLI agents do not automatically inherit Windows visual-control
+tools from the desktop app. They can invoke Windows programs through WSL. A desktop
+chat with computer-control tools can coordinate a cook --current-thread session;
+standalone visual interaction would need an additional tested integration.
+
+Unreal Engine and its native Windows C++/SDK toolchain were not installed during
+setup. No game engine, remote build runner, or automatic synchronization with the
+Linux team's machine has been configured. See tools/cook/README.md for tooling.
+
+4. THE LINUX-TO-WINDOWS WORKFLOW
+
+Use one shared source repository and platform-specific builds:
+
+  Linux developer -> commit + editable assets -> shared repository
+                                                  |
+                                                  v
+                                     Windows build/export artifact
+                                                  |
+                                                  v
+                                   Native Windows playtest + logs
+                                                  |
+                                                  v
+                                     Feedback tied to that commit
+
+There is no need for a separate Windows version of gameplay source. Isolate
+platform-specific code and dependencies. Shared source does not imply shared
+compiled binaries or generated caches.
+
+A. Owner only playtests (recommended routine once delivery works).
+   The team supplies a complete Windows ZIP. The owner extracts the whole folder
+   and runs its executable/launcher. Include required runtime setup and controls.
+   A properly packaged build does not require an editor/compiler to playtest.
+
+B. Owner also builds or edits locally.
+   Install the chosen engine and native dependencies. Keep a Windows checkout
+   under %USERPROFILE%\dev\mech-prototype; pull the agreed commit and large assets.
+   Use native Windows tools to build/run. WSL can still provide Bash, Cook, and
+   editing utilities against that checkout.
+
+For Linux builds/tests on the same laptop, use a separate ~/src/mech-prototype
+checkout. Synchronize committed changes through Git. Two checkouts do not update
+each other automatically; do not share generated build directories or leave
+unreconciled edits in both copies.
+
+Store heavy Linux build work on the Linux filesystem and Windows build work on
+C:. WSL's presence does not convert a Linux executable into a Windows build.
+[Microsoft: WSL environment and file storage](https://learn.microsoft.com/en-us/windows/wsl/setup/environment)
+
+5. ENGINE DECISION AND WINDOWS DELIVERY
+
+Do not select Unreal merely because it came up during workstation setup. Record
+the team's experience, desired rendering quality, networking approach, asset
+workflow, and build hardware. Choose an exact stable version and pin dependencies.
+
+If Unreal Engine is selected:
+- Plan a native Windows worker for Win64 builds: initially the owner's laptop if
+  needed, later a team machine or CI runner. Linux developers use the same project.
+- Epic documents Windows-to-Linux cross-compilation. Do not assume a symmetric
+  Linux-to-Windows workflow; a Windows worker is the recommended arrangement here.
+  Use the engine-matched Linux compiler rather than assuming GCC is sufficient.
+  [Epic: Linux requirements](https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine)
+- Install a compatible Visual Studio C++ toolchain and Windows SDK on the build
+  worker according to the pinned engine version's requirements.
+  [Epic: Visual Studio setup](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)
+- Build code, cook target-platform assets, and package a complete Development
+  build. Deliver all required files, not just an executable. Keep a packaged
+  Windows smoke test even if the project works inside an editor.
+  [Epic: Packaging](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project)
+- Epic's documented dedicated-server tutorial requires a source-engine build and
+  a C++ multiplayer project; account for that if following this workflow.
+  [Epic: Dedicated servers](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-dedicated-servers-in-unreal-engine)
+
+If Godot is selected:
+- A standard project can export Windows builds from Linux using matching Windows
+  export templates and a configured preset. Export success does not prove the
+  build runs correctly on the Windows laptop.
+  [Godot: Exporting](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html)
+- Target Windows x86_64 here and deliver executable, data, and dependencies.
+  Native extensions need Windows binaries; custom engine builds and .NET usage
+  add toolchain requirements to verify separately.
+  [Godot: Windows export](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_windows.html)
+
+Demonstrate a tiny Windows executable early. A Linux build alone is insufficient.
+These are two candidates, not a completed engine evaluation or engine selection.
+
+6. GEOMETRY AND COMPONENT-DAMAGE CONTRACT — PROPOSED
+
+Separate visible geometry/materials, weapon hit geometry with stable component
+IDs, and damage state (armor, structure, equipment, disabled/destroyed state).
+Keep movement/world collision distinct from weapon hit geometry where useful.
+Do not let an artistic mesh swap silently regenerate authoritative hitboxes.
+Keep visible surfaces aligned with hittable regions so damage looks consistent.
+
+For the selected chassis, record scale, coordinate axes, pivots, region dimensions,
+attachments, torso/limb articulation, weapon origins, and camera position. Define
+behavior in moving/twisting poses as well as the rest pose. Specify how borders,
+overlaps, and front/rear armor are resolved if those features are included.
+Version the collision geometry separately from its visual skin.
+
+Create repeatable ray/impact cases with expected component IDs and damage results.
+Include borders, rotated torso poses, and disabled components. Run them on Linux
+and Windows, with agreed tolerances; do not assume bit-identical cross-platform
+physics. The debug overlay should show hit point, component, and resulting damage.
+
+7. REPOSITORY AND DELIVERY RULES — RECOMMENDED
+
+- Public source snapshot: https://github.com/pain-of-being/switchyard; branch main.
+- Pin engine, plugins, compiler/SDK requirements, and build configuration.
+- Commit source, editable assets, project configuration, and reproducible scripts.
+  Add Git LFS tracking for appropriate large assets as they are introduced.
+  Coordinate ownership/locking for binary maps/assets that cannot be merged.
+- Keep generated caches, intermediates, credentials, and packaged builds out of
+  source history. Store delivered builds separately.
+- Use consistent filename case, relative paths, and explicit line-ending rules.
+- Provide repeatable Linux checks and Windows package entry points as needed;
+  locate configured toolchains and fail with useful errors.
+- Each delivery needs a manifest: source commit, engine/plugin versions, target,
+  build configuration/command, geometry/data revision, and known issues.
+- Retain the last working Windows package for regression comparisons.
+
+8. NETWORKING AND TEST RESPONSIBILITIES — PROPOSED
+
+When multiplayer starts, make the server authoritative for damage, equipment
+state, and destruction. Clients may predict/present actions but should not decide
+final damage outcomes. Version messages and reject incompatible builds.
+
+A Linux server and Windows client can communicate over the network with compatible
+game versions; operating systems need not match. Start with a small local/LAN test.
+Document actual transport, address, and port. For a server in WSL, verify the exact
+Windows-to-WSL connection rather than assuming localhost works for every protocol.
+Remote access and firewall rules are not configured by this handoff.
+
+Linux team: rules/geometry tests, applicable Linux builds, assets/dependencies,
+repeatable Windows delivery, and server diagnostics.
+
+Windows playtests: first launch, controls/mouse capture, aiming, hit regions,
+component damage, feedback, audio, resolutions, and frame times. Add reconnect and
+desynchronization checks when networking exists. Report build ID, reproduction
+steps, expected/actual result, logs, and a screenshot or clip.
+
+9. FIRST WORK PACKAGE
+
+1) Inspect existing work if any; identify the initial chassis and available
+   reference geometry, including what "internal geometries" must reproduce.
+2) Recommend an engine/version and concrete Linux-to-Windows delivery plan.
+   Identify who owns packaging.
+3) Deliver a minimal 3D scene as a Windows build with visible build ID and prove
+   it launches on the owner's laptop.
+4) Implement one-chassis movement, aiming, component hits, and debug visualization.
+   Label provisional measurements and unimplemented reference behavior.
+5) Deliver a versioned Windows ZIP, controls, reproducible build instructions,
+   geometry test results, and remaining owner decisions.
+6) After the core feel is accepted, prove two-client authoritative damage before
+   expanding the roster, weapon systems, or match size.
+
+Success means the owner can launch the Windows build, move/aim a 3D chassis,
+hit individual regions, see correct damage, and report feedback against a commit.
+No public service is required for that milestone.
+
+Open decisions: engine/version, initial chassis/reference data, first damage
+rules, multiplayer milestone, Windows builder, performance targets, visual theme.

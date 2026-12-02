@@ -1,0 +1,6 @@
+bTradeTiming 1
+bTeamTempo 1
+bTeamRoutes 1
+LaneRadiusCm 500
+bFiringArc 1
+bSettleTurn 1

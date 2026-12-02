@@ -1,0 +1,38 @@
+drop_id,series_group,event_year,setting,competition,side_a,side_b,primary_video_id,review_from_s,review_through_s,partition,winner,blue_resources,red_resources,final_score_s,native_match_id,watch_url
+QKszl4S_pP0-A,QKszl4S_pP0,2017,tournament,MWOWC 2017,228,EON,QKszl4S_pP0,91,346,development,EON,99,750,346,,https://www.youtube.com/watch?v=QKszl4S_pP0&t=91s
+G-yzk7CuirM-A,G-yzk7CuirM,2017,tournament,MWOWC 2017,JGx,RJFS,G-yzk7CuirM,33,350,heldout-original,RJFS,272,750,350,,https://www.youtube.com/watch?v=G-yzk7CuirM&t=33s
+ewkvzTj9Lj0-A,ewkvzTj9Lj0,2017,tournament,MWOWC 2017,RJFS,EON,ewkvzTj9Lj0,52,306,development,RJFS,750,173,306,,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=52s
+ewkvzTj9Lj0-B,ewkvzTj9Lj0,2017,tournament,MWOWC 2017,EON,RJFS,ewkvzTj9Lj0,444,715,development,EON,750,270,715,,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=444s
+ewkvzTj9Lj0-C,ewkvzTj9Lj0,2017,tournament,MWOWC 2017,RJFS,EON,ewkvzTj9Lj0,780,1195,development,EON,228,750,1195,662930980550,https://www.youtube.com/watch?v=ewkvzTj9Lj0&t=780s
+-d3ebq_eZAc-A,-d3ebq_eZAc,2017,tournament,MWOWC 2017,RJFS,EON,-d3ebq_eZAc,87,395,development,EON,285,750,395,,https://www.youtube.com/watch?v=-d3ebq_eZAc&t=87s
+-d3ebq_eZAc-B,-d3ebq_eZAc,2017,tournament,MWOWC 2017,EON,RJFS,-d3ebq_eZAc,1154,1544,development,EON,750,167,1544,,https://www.youtube.com/watch?v=-d3ebq_eZAc&t=1154s
+WX6JwRNrEoI-A,WX6JwRNrEoI,2017,tournament,MWOWC 2017,D5,JGx,WX6JwRNrEoI,1665,2055,development,JGx,377,750,2055,,https://www.youtube.com/watch?v=WX6JwRNrEoI&t=1665s
+lnsyQ98HvDk-A,lnsyQ98HvDk,2017,tournament,MWOWC 2017,Oz,EmP,lnsyQ98HvDk,1018,1280,development,EmP,217,750,1280,,https://www.youtube.com/watch?v=lnsyQ98HvDk&t=1018s
+m77EtYwKNs8-A,m77EtYwKNs8,2017,tournament,MWOWC 2017,RJFS,Oz,m77EtYwKNs8,433,752,development,RJFS,750,195,752,,https://www.youtube.com/watch?v=m77EtYwKNs8&t=433s
+dS7lQuyk51g-A,dS7lQuyk51g,2019,tournament,Championship Series 2019,MJ12,228,dS7lQuyk51g,2257,2575,development,228,0,750,2575,63846263480370,https://www.youtube.com/watch?v=dS7lQuyk51g&t=2257s
+Dp1sTaPRPXo-A,Dp1sTaPRPXo,2019,tournament,Championship Series 2019,MJ12,EON,Dp1sTaPRPXo,3500,3801,development,MJ12,750,234,3801,,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=3500s
+Dp1sTaPRPXo-B,Dp1sTaPRPXo,2019,tournament,Championship Series 2019,JGx,EmP,Dp1sTaPRPXo,12065,12566,development,EmP,422,750,12566,,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=12065s
+Dp1sTaPRPXo-C,Dp1sTaPRPXo,2019,tournament,Championship Series 2019,JGx,EmP,Dp1sTaPRPXo,20650,21385,development,EmP,454,750,21385,,https://www.youtube.com/watch?v=Dp1sTaPRPXo&t=20650s
+gEE5YLAFhiQ-A,gEE5YLAFhiQ,2022,tournament,Championship Series 2022,JGx,RJF,gEE5YLAFhiQ,1714,2007,heldout-later-era,JGx,750,251,2007,,https://www.youtube.com/watch?v=gEE5YLAFhiQ&t=1714s
+bcJ8CI3lGFc-A,bcJ8CI3lGFc,2022,tournament,Championship Series 2022,DP-S,KDCM (ESPN),bcJ8CI3lGFc,3455,3743,heldout-later-era,KDCM (ESPN),361,750,3743,,https://www.youtube.com/watch?v=bcJ8CI3lGFc&t=3455s
+aM2tv6kwpsw-A,aM2tv6kwpsw,2022,tournament,Championship Series 2022,KDCM (ESPN),SR-J,aM2tv6kwpsw,526,909,heldout-later-era,KDCM (ESPN),750,598,909,133231552612782,https://www.youtube.com/watch?v=aM2tv6kwpsw&t=526s
+neiygXQPGlo-A,neiygXQPGlo,2022,tournament,Championship Series 2022,RJF,CSPS,neiygXQPGlo,1600,1843,heldout-later-era,RJF,750,324,1843,,https://www.youtube.com/watch?v=neiygXQPGlo&t=1600s
+gQHyJQVFL3A-A,gQHyJQVFL3A,2022,tournament,Championship Series 2022,DP-S,CSPS,gQHyJQVFL3A,711,1025,heldout-later-era,CSPS,177,750,1025,,https://www.youtube.com/watch?v=gQHyJQVFL3A&t=711s
+oDVsl8JG-lE-A,oDVsl8JG-lE,2022,tournament,Championship Series 2022,ABIN,JGx,oDVsl8JG-lE,801,1064,heldout-later-era,JGx,259,750,1064,,https://www.youtube.com/watch?v=oDVsl8JG-lE&t=801s
+x8xEc_b3DHI-A,x8xEc_b3DHI,2022,tournament,Championship Series 2022,RJF,ME,x8xEc_b3DHI,2775,3193,heldout-later-era,RJF,750,626,3193,49282121231104,https://www.youtube.com/watch?v=x8xEc_b3DHI&t=2775s
+CClU-wYSjcM-A,CClU-wYSjcM,2022,tournament,Championship Series 2022,JGx,5JDx,CClU-wYSjcM,632,835,heldout-later-era,JGx,750,124,835,,https://www.youtube.com/watch?v=CClU-wYSjcM&t=632s
+Lpa_cEgIaco-P,Lpa_cEgIaco-P,2016,tournament,MRBC S7 W1 D1,ISEN,BTD,Lpa_cEgIaco,39,239,development,,,,,,https://www.youtube.com/watch?v=Lpa_cEgIaco&t=39s
+-E7kXt2bkXo-P,-E7kXt2bkXo-P,2015,tournament,MRBC W1 D1 (2016 edit with comms),CSJ,228,-E7kXt2bkXo,66,401,development,,,,,,https://www.youtube.com/watch?v=-E7kXt2bkXo&t=66s
+YDvKNgu-ds0-P,YDvKNgu-ds0-P,2016,tournament,MRBC S7 W5 D4,MJ12,228,YDvKNgu-ds0,58,350,development,,,,,,https://www.youtube.com/watch?v=YDvKNgu-ds0&t=58s
+hgkWXZHKUEI-P,hgkWXZHKUEI-P,2016,tournament,MRBC S7 W2 D4,BTD,AWOL,hgkWXZHKUEI,100,604,development,,,,,,https://www.youtube.com/watch?v=hgkWXZHKUEI&t=100s
+gASa5PoQ1r4-P,gASa5PoQ1r4-P,2016,tournament,MRBC S7 W2 D4,MJ12,AS,gASa5PoQ1r4,88,534,development,,,,,,https://www.youtube.com/watch?v=gASa5PoQ1r4&t=88s
+_zLTID2b0ek-P,_zLTID2b0ek-P,2014,tournament,MRBC S3 D1,BTD,Hells Legion,_zLTID2b0ek,73,441,development,,,,,,https://www.youtube.com/watch?v=_zLTID2b0ek&t=73s
+ZsSNyuxbQvM-P,ZsSNyuxbQvM-P,2016,tournament,MRBC S7 W5 D1,BTD,XPND,ZsSNyuxbQvM,38,232,development,,,,,,https://www.youtube.com/watch?v=ZsSNyuxbQvM&t=38s
+Im4VtdFRg-s-P,Im4VtdFRg-s-P,2014,tournament,MRBC S1 W2 D4,CWM,HHoD SOD,Im4VtdFRg-s,123,745,development,,,,,,https://www.youtube.com/watch?v=Im4VtdFRg-s&t=123s
+MIDrbIc9fJs-P,MIDrbIc9fJs-P,2016,scrim,MRBC S7 scrim D1,BTD,SWOL,MIDrbIc9fJs,41,249,scrim-reference,,,,,,https://www.youtube.com/watch?v=MIDrbIc9fJs&t=41s
+Pv9X9pdGQHQ-P,Pv9X9pdGQHQ-P,2017,tournament,MRBC S9 D1,54MR,KONG,Pv9X9pdGQHQ,49,295,development,,,,,,https://www.youtube.com/watch?v=Pv9X9pdGQHQ&t=49s
+1ywd6JI0dj8-P,1ywd6JI0dj8-P,2015,tournament,MRBC S6 W2 D2,BTD,ISEN,1ywd6JI0dj8,76,463,development,,,,,,https://www.youtube.com/watch?v=1ywd6JI0dj8&t=76s
+PSg1HUWLgvM-P,PSg1HUWLgvM-P,2014,tournament,MRBC S1 W1 D3,CWM,BWC NA,PSg1HUWLgvM,67,406,development,,,,,,https://www.youtube.com/watch?v=PSg1HUWLgvM&t=67s
+IUDDY-dDVz8-P,IUDDY-dDVz8-P,2015,tournament,MRBC S6 W5 D2,JGx,ISRC,IUDDY-dDVz8,34,205,development,,,,,,https://www.youtube.com/watch?v=IUDDY-dDVz8&t=34s
+wHpKkQ5HvcY-P,wHpKkQ5HvcY-P,2014,tournament,MRBC S2 W4 D3,BTD,Seraphim,wHpKkQ5HvcY,48,290,development,,,,,,https://www.youtube.com/watch?v=wHpKkQ5HvcY&t=48s
+N9yMiymBEN4-P,N9yMiymBEN4-P,2014,tournament,MCW S4 TOP D1,BTD,TFF,N9yMiymBEN4,48,290,development,,,,,,https://www.youtube.com/watch?v=N9yMiymBEN4&t=48s

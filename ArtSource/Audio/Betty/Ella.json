@@ -1,0 +1,1583 @@
+{
+  "schema_version": 1,
+  "voice_name": "Ella",
+  "voice_id": null,
+  "text_basis": "Replacement script adapted from MWO English event labels; not a verified transcript of the original recordings.",
+  "source_definition": "Objects/mechs/BitchinBetty-english.xml",
+  "audio_format": {
+    "container": "wav",
+    "sample_rate_hz": 48000,
+    "channels": 1
+  },
+  "lines": [
+    {
+      "event_id": "BB_Left_Torso_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:left_torso_critical",
+      "text": "Left torso critical.",
+      "filename": "BB_Left_Torso_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Left_Torso_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:left_torso_destroyed",
+      "text": "Left torso destroyed.",
+      "filename": "BB_Left_Torso_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "2",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Left_Leg_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:left_leg_critical",
+      "text": "Left leg critical.",
+      "filename": "BB_Left_Leg_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Left_Leg_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:left_leg_destroyed",
+      "text": "Left leg destroyed.",
+      "filename": "BB_Left_Leg_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "2",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Left_Arm_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:left_arm_critical",
+      "text": "Left arm critical.",
+      "filename": "BB_Left_Arm_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Left_Arm_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:left_arm_destroyed",
+      "text": "Left arm destroyed.",
+      "filename": "BB_Left_Arm_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Right_Torso_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:right_torso_critical",
+      "text": "Right torso critical.",
+      "filename": "BB_Right_Torso_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Right_Torso_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:right_torso_destroyed",
+      "text": "Right torso destroyed.",
+      "filename": "BB_Right_Torso_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "2",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Right_Leg_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:right_leg_critical",
+      "text": "Right leg critical.",
+      "filename": "BB_Right_Leg_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Right_Leg_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:right_leg_destroyed",
+      "text": "Right leg destroyed.",
+      "filename": "BB_Right_Leg_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Right_Arm_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:right_arm_critical",
+      "text": "Right arm critical.",
+      "filename": "BB_Right_Arm_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Right_Arm_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:right_arm_destroyed",
+      "text": "Right arm destroyed.",
+      "filename": "BB_Right_Arm_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Center_Torso_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:center_torso_critical",
+      "text": "Center torso critical.",
+      "filename": "BB_Center_Torso_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Head_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:head_critical",
+      "text": "Head critical.",
+      "filename": "BB_Head_Critical.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Targeting_Computer_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:targeting_computer_destroyed",
+      "text": "Targeting computer destroyed.",
+      "filename": "BB_Targeting_Computer_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Command_Console_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:command_console_destroyed",
+      "text": "Command console destroyed.",
+      "filename": "BB_Command_Console_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_AutoCannon_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:autocannon_ammo_0%",
+      "text": "Autocannon ammo depleted.",
+      "filename": "BB_AutoCannon_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_AutoCannon_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:autocannon_ammo_25%",
+      "text": "Autocannon ammo at twenty-five percent.",
+      "filename": "BB_AutoCannon_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_AutoCannon_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:autocannon_ammo_destroyed",
+      "text": "Autocannon ammo destroyed.",
+      "filename": "BB_AutoCannon_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_AutoCannon_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:autocannon_destroyed",
+      "text": "Autocannon destroyed.",
+      "filename": "BB_AutoCannon_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_UltraAutoCannon_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ultra_autocannon_0%",
+      "text": "Ultra autocannon ammo depleted.",
+      "filename": "BB_UltraAutoCannon_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_UltraAutoCannon_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ultra_autocannon_25%",
+      "text": "Ultra autocannon ammo at twenty-five percent.",
+      "filename": "BB_UltraAutoCannon_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_UltraAutoCannon_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ultra_autocannon_ammo_destroyed",
+      "text": "Ultra autocannon ammo destroyed.",
+      "filename": "BB_UltraAutoCannon_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_UltraAutoCannon_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ultra_autocannon_destroyed",
+      "text": "Ultra autocannon destroyed.",
+      "filename": "BB_UltraAutoCannon_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_GaussRifle_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:gauss_ammo_0%",
+      "text": "Gauss ammo depleted.",
+      "filename": "BB_GaussRifle_Ammo_Empty.wav",
+      "runtime_alias": "GaussAmmoEmpty",
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_GaussRifle_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:gauss_ammo_25%",
+      "text": "Gauss ammo at twenty-five percent.",
+      "filename": "BB_GaussRifle_Ammo_Low.wav",
+      "runtime_alias": "GaussAmmoLow",
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_GaussRifle_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:gauss_ammo_destroyed",
+      "text": "Gauss ammo destroyed.",
+      "filename": "BB_GaussRifle_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "3",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_GaussRifle_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:gauss_destroyed",
+      "text": "Gauss destroyed.",
+      "filename": "BB_GaussRifle_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "5",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_LB10_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lb10_ammo_0%",
+      "text": "LB ten ammo depleted.",
+      "filename": "BB_LB10_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_LB10_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lb10_ammo_25%",
+      "text": "LB ten ammo at twenty-five percent.",
+      "filename": "BB_LB10_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_LB10_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lb10_ammo_destroyed",
+      "text": "LB ten ammo destroyed.",
+      "filename": "BB_LB10_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_LB10_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lb10_destroyed",
+      "text": "LB ten destroyed.",
+      "filename": "BB_LB10_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_MachineGun_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:machinegun_ammo_0%",
+      "text": "Machine gun ammo depleted.",
+      "filename": "BB_MachineGun_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_MachineGun_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:machinegun_ammo_25%",
+      "text": "Machine gun ammo at twenty-five percent.",
+      "filename": "BB_MachineGun_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_MachineGun_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:machinegun_ammo_destroyed",
+      "text": "Machine gun ammo destroyed.",
+      "filename": "BB_MachineGun_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_MachineGun_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:machinegun_destroyed",
+      "text": "Machine gun destroyed.",
+      "filename": "BB_MachineGun_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_LBXAC_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lbxac_ammo_0%",
+      "text": "LB-X autocannon ammo depleted.",
+      "filename": "BB_LBXAC_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_LBXAC_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lbxac_ammo_25%",
+      "text": "LB-X autocannon ammo at twenty-five percent.",
+      "filename": "BB_LBXAC_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_LBXAC_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lbxac_ammo_destroyed",
+      "text": "LB-X autocannon ammo destroyed.",
+      "filename": "BB_LBXAC_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_LBXAC_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lbxac_destroyed",
+      "text": "LB-X autocannon destroyed.",
+      "filename": "BB_LBXAC_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_AmmoExplosionDetected",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ammo_explosion_detected",
+      "text": "Ammo explosion detected.",
+      "filename": "BB_AmmoExplosionDetected.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_WeaponExplosionDetected",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:weapon_explosion_detected",
+      "text": "Weapon explosion detected.",
+      "filename": "BB_WeaponExplosionDetected.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_LRM_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lrm_ammo_0%",
+      "text": "LRM ammo depleted.",
+      "filename": "BB_LRM_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_LRM_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lrm_ammo_25%",
+      "text": "LRM ammo at twenty-five percent.",
+      "filename": "BB_LRM_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_LRM_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lrm_Ammo_destroyed",
+      "text": "LRM ammo destroyed.",
+      "filename": "BB_LRM_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_LRM_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:lrm_destroyed",
+      "text": "LRM destroyed.",
+      "filename": "BB_LRM_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_SRM_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:srm_ammo_0%",
+      "text": "SRM ammo depleted.",
+      "filename": "BB_SRM_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_SRM_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:srm_ammo_25%",
+      "text": "SRM ammo at twenty-five percent.",
+      "filename": "BB_SRM_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_SRM_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:srm_ammo_destroyed",
+      "text": "SRM ammo destroyed.",
+      "filename": "BB_SRM_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_SRM_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:srm_destroyed",
+      "text": "SRM destroyed.",
+      "filename": "BB_SRM_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_MRM_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:mrm_ammo_0%",
+      "text": "MRM ammo depleted.",
+      "filename": "BB_MRM_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_MRM_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:mrm_ammo_25%",
+      "text": "MRM ammo at twenty-five percent.",
+      "filename": "BB_MRM_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_MRM_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:mrm_ammo_destroyed",
+      "text": "MRM ammo destroyed.",
+      "filename": "BB_MRM_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_MRM_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:mrm_destroyed",
+      "text": "MRM destroyed.",
+      "filename": "BB_MRM_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:generic_ammo_0%",
+      "text": "Ammo depleted.",
+      "filename": "BB_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "8",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:generic_ammo_25%",
+      "text": "Ammo at twenty-five percent.",
+      "filename": "BB_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:generic_ammo_destroyed",
+      "text": "Ammo destroyed.",
+      "filename": "BB_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_WeaponDestroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:weapon_destroyed",
+      "text": "Weapon destroyed.",
+      "filename": "BB_WeaponDestroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_SmallLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:small_laser_destroyed",
+      "text": "Small laser destroyed.",
+      "filename": "BB_SmallLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_SmallPulseLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:small_pulse_laser_destroyed",
+      "text": "Small pulse laser destroyed.",
+      "filename": "BB_SmallPulseLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_MediumLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:medium_laser_destroyed",
+      "text": "Medium laser destroyed.",
+      "filename": "BB_MediumLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_MediumPulseLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:medium_pulse_laser_destroyed",
+      "text": "Medium pulse laser destroyed.",
+      "filename": "BB_MediumPulseLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_LargeLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:large_laser_destroyed",
+      "text": "Large laser destroyed.",
+      "filename": "BB_LargeLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_ERLargeLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:erlarge_laser_destroyed",
+      "text": "ER large laser destroyed.",
+      "filename": "BB_ERLargeLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_LargePulseLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:large_pulse_laser_destroyed",
+      "text": "Large pulse laser destroyed.",
+      "filename": "BB_LargePulseLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_PulseLaser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:pulse_laser_destroyed",
+      "text": "Pulse laser destroyed.",
+      "filename": "BB_PulseLaser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Laser_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:laser_destroyed",
+      "text": "Laser destroyed.",
+      "filename": "BB_Laser_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_Flamer_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:flamer destroyed",
+      "text": "Flamer destroyed.",
+      "filename": "BB_Flamer_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_PPC_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ppc_destroyed",
+      "text": "PPC destroyed.",
+      "filename": "BB_PPC_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_ERPPC_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:erppc_destroyed",
+      "text": "ER PPC destroyed.",
+      "filename": "BB_ERPPC_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_AMS_Ammo_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ams_ammo_0%",
+      "text": "AMS ammo depleted.",
+      "filename": "BB_AMS_Ammo_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_AMS_Ammo_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ams_ammo_25%",
+      "text": "AMS ammo at twenty-five percent.",
+      "filename": "BB_AMS_Ammo_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "9",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_AMS_Ammo_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ams_ammo_destroyed",
+      "text": "AMS ammo destroyed.",
+      "filename": "BB_AMS_Ammo_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_AMS_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:ams_destroyed",
+      "text": "AMS destroyed.",
+      "filename": "BB_AMS_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "4",
+        "playbackflags": "15"
+      }
+    },
+    {
+      "event_id": "BB_UAV",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:uav",
+      "text": "UAV.",
+      "filename": "BB_UAV.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_UAV_Activated",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:uav_activated",
+      "text": "UAV activated.",
+      "filename": "BB_UAV_Activated.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_UAV_Deactivated",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:uav_deactivated",
+      "text": "UAV deactivated.",
+      "filename": "BB_UAV_Deactivated.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_UAV_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:uav_destroyed",
+      "text": "UAV destroyed.",
+      "filename": "BB_UAV_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Artillery",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:arillery_strike",
+      "text": "Artillery strike.",
+      "filename": "BB_Artillery.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Artillery_Activated",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:artillery_strike_activated",
+      "text": "Artillery strike activated.",
+      "filename": "BB_Artillery_Activated.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Artillery_Deactivated",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:artillery_strike_deactivated",
+      "text": "Artillery strike deactivated.",
+      "filename": "BB_Artillery_Deactivated.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Artillery_Online",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:artillery_strike_online",
+      "text": "Artillery strike online.",
+      "filename": "BB_Artillery_Online.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Airstrike",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:air_strike",
+      "text": "Air strike.",
+      "filename": "BB_Airstrike.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Airstrike_Activated",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:air_strike_activated",
+      "text": "Air strike activated.",
+      "filename": "BB_Airstrike_Activated.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Airstrike_Deactivated",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:air_strike_deactivated",
+      "text": "Air strike deactivated.",
+      "filename": "BB_Airstrike_Deactivated.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Airstrike_Online",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:air_strike_online",
+      "text": "Air strike online.",
+      "filename": "BB_Airstrike_Online.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "6",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Base_25_Captured",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:base_25%_captured",
+      "text": "Base twenty-five percent captured.",
+      "filename": "BB_Base_25_Captured.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Base_50_Captured",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:base_50%_captured",
+      "text": "Base fifty percent captured.",
+      "filename": "BB_Base_50_Captured.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Base_75_Captured",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:base_75%_captured",
+      "text": "Base seventy-five percent captured.",
+      "filename": "BB_Base_75_Captured.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Base_90_Captured",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:base_90%_captured",
+      "text": "Base ninety percent captured.",
+      "filename": "BB_Base_90_Captured.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Base_Being_Captured",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:base_being_captured",
+      "text": "Base being captured.",
+      "filename": "BB_Base_Being_Captured.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "repeatdelay": "15.0",
+        "timeout": "3.0",
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Enemy_Base_Being_Captured",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:enemy_base_being_captured",
+      "text": "Enemy base being captured.",
+      "filename": "BB_Enemy_Base_Being_Captured.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "repeatdelay": "15.0",
+        "timeout": "3.0",
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Fuel_Empty",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:fuel_0%",
+      "text": "Fuel depleted.",
+      "filename": "BB_Mech_Fuel_Empty.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "5.0",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Fuel_Low",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:fuel_25%",
+      "text": "Fuel at twenty-five percent.",
+      "filename": "BB_Mech_Fuel_Low.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "5.0",
+        "priority": "5",
+        "playbackflags": "7"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Heat_Critical",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:heatlevel_critical",
+      "text": "Heat level critical.",
+      "filename": "BB_Mech_Heat_Critical.wav",
+      "runtime_alias": "HeatCritical",
+      "source_playback": {
+        "maxplayback": "1",
+        "timeout": "2.0",
+        "repeatdelay": "3.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Override_Engaged",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:override_engaged",
+      "text": "Override engaged.",
+      "filename": "BB_Mech_Override_Engaged.wav",
+      "runtime_alias": "OverrideEngaged",
+      "source_playback": {
+        "maxplayback": "1",
+        "timeout": "2.0",
+        "repeatdelay": "4.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_HeatSink_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:heatsink_destroyed",
+      "text": "Heat sink destroyed.",
+      "filename": "BB_Mech_HeatSink_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "10.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Incoming_Missile",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:incoming_missile",
+      "text": "Incoming missile.",
+      "filename": "BB_Mech_Incoming_Missile.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "3.0",
+        "timeout": "3.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Warning_Missile_Lock",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:missile_lock",
+      "text": "Warning: missile lock.",
+      "filename": "BB_Mech_Warning_Missile_Lock.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Warning_Out_Of_Bounds",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:out_of_bounds",
+      "text": "Warning: out of bounds.",
+      "filename": "BB_Mech_Warning_Out_Of_Bounds.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "5",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Warning_Targeted",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:warning_targeted",
+      "text": "Warning: targeted.",
+      "filename": "BB_Mech_Warning_Targeted.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "repeatdelay": "3.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_New_Target_Acquired",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:new_target_acquired",
+      "text": "New target acquired.",
+      "filename": "BB_New_Target_Acquired.wav",
+      "runtime_alias": "NewTargetAcquired",
+      "source_playback": {
+        "maxplayback": "1",
+        "timeout": "1.0",
+        "repeatdelay": "3.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Target_Acquired",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:target_acquired",
+      "text": "Target acquired.",
+      "filename": "BB_Target_Acquired.wav",
+      "runtime_alias": "TargetAcquired",
+      "source_playback": {
+        "maxplayback": "1",
+        "timeout": "1.0",
+        "repeatdelay": "3.0",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Target_Destroyed",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:target_destroyed",
+      "text": "Target destroyed.",
+      "filename": "BB_Target_Destroyed.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "timeout": "1.0",
+        "repeatdelay": "3.0",
+        "priority": "5",
+        "playbackflags": "35"
+      }
+    },
+    {
+      "event_id": "BB_Mech_System_Offline",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:system_offline",
+      "text": "Systems offline.",
+      "filename": "BB_Mech_System_Offline.wav",
+      "runtime_alias": "SystemsOffline",
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "4",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Override_Shutdown",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:override_shutdown",
+      "text": "Override shutdown.",
+      "filename": "BB_Mech_Override_Shutdown.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Reactor_Online",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:reactor_online",
+      "text": "Reactor online.",
+      "filename": "BB_Mech_Reactor_Online.wav",
+      "runtime_alias": "ReactorOnline",
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Sensors_Online",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:sensors_online",
+      "text": "Sensors online.",
+      "filename": "BB_Mech_Sensors_Online.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Weapons_Online",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:weapons_online",
+      "text": "Weapons online.",
+      "filename": "BB_Mech_Weapons_Online.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_All_Systems_Nominal",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:all_systems_nominal",
+      "text": "All systems nominal.",
+      "filename": "BB_Mech_All_Systems_Nominal.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "5",
+        "playbackflags": "3"
+      }
+    },
+    {
+      "event_id": "BB_Mech_Flushing_Coolant",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:flushing_coolant",
+      "text": "Flushing coolant.",
+      "filename": "BB_Mech_Flushing_Coolant.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "6",
+        "playbackflags": "3",
+        "timeout": "2.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_1",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown1",
+      "text": "One.",
+      "filename": "BB_Countdown_1.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_2",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown2",
+      "text": "Two.",
+      "filename": "BB_Countdown_2.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_3",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown3",
+      "text": "Three.",
+      "filename": "BB_Countdown_3.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_4",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown4",
+      "text": "Four.",
+      "filename": "BB_Countdown_4.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_5",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown5",
+      "text": "Five.",
+      "filename": "BB_Countdown_5.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_6",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown6",
+      "text": "Six.",
+      "filename": "BB_Countdown_6.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_7",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown7",
+      "text": "Seven.",
+      "filename": "BB_Countdown_7.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_8",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown8",
+      "text": "Eight.",
+      "filename": "BB_Countdown_8.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_9",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown9",
+      "text": "Nine.",
+      "filename": "BB_Countdown_9.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_Countdown_10",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:countdown10",
+      "text": "Ten.",
+      "filename": "BB_Countdown_10.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    },
+    {
+      "event_id": "BB_EjectWarning",
+      "source_resource": "Sounds/dialogue_english:bitchin_betty:eject",
+      "text": "Eject.",
+      "filename": "BB_EjectWarning.wav",
+      "runtime_alias": null,
+      "source_playback": {
+        "maxplayback": "1",
+        "priority": "2",
+        "playbackflags": "3",
+        "timeout": "1.0"
+      }
+    }
+  ],
+  "voice_display_name": "Ella -Friendly, warm British female",
+  "generation_settings": {
+    "model": "Eleven v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "clone_strength": 0,
+    "language": "Auto"
+  }
+}

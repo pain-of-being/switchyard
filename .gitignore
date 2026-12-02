@@ -1,0 +1,34 @@
+/work/
+/outputs/
+.env
+.env.*
+!.env.example
+.ssh/
+.codex/
+.claude/
+__pycache__/
+*.pyc
+node_modules/
+.idea/
+.godot/
+/build/
+/dist/
+
+# Unreal-generated files
+[Bb]inaries/
+[Dd]erivedDataCache/
+[Ii]ntermediate/
+[Ss]aved/
+/Build/Windows/FileOpenOrder/
+
+# Local IDE files
+.vs/
+.vscode/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# Local playtest packages
+/Artifacts/
+/Content/LocalPlaytests/*
+!/Content/LocalPlaytests/BettyElla/

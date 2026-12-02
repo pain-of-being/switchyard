@@ -1,0 +1,22 @@
+{
+ "base": "vector",
+ "memory": "none",
+ "seed": 1,
+ "decisions": 4076315,
+ "actor_parameters": 176020,
+ "final": {
+  "all": {
+   "score": 0.415,
+   "se": 0.026642981906094616
+  },
+  "8v8": {
+   "score": 0.43,
+   "se": 0.037823435128210646
+  },
+  "12v12": {
+   "score": 0.4,
+   "se": 0.03779644730092272
+  }
+ },
+ "zero_memory": null
+}
