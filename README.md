@@ -2,6 +2,8 @@
 
 Switchyard is a private Unreal Engine 5 mech-combat game for Windows. Fit a Timber Wolf or Victor Dragon Slayer, or fly an imported stock variant from the light, medium, heavy and assault classes. **Select Mech → My Bays** lists the variants installed in your build. Practice offline on October 2017 Canyon Network or an installed Forest Colony, and fly against another pilot on the shared AWS Canyon host. A scheduled four-pilot configuration supports two teams of two. The 2017 maps and several optional content packs are imported locally from a preserved game installation. [Windows playtest](Playtest.txt) · [Canyon multiplayer](docs/canyon-duel.md)
 
+![A natural rock bridge spans the western end of Canyon Network above the canyon floor.](assets/previews/canyon-western-bridge.jpg)
+
 For the current build's playable roster, online capabilities and limits, see the development stocktake. The master TODO tracks the gaps for a finished private PvP game and the extra work for a public team release. [Development status](docs/development-status.md) · [Master TODO](MASTER_TODO.MD.txt)
 
 ## Team resources
@@ -32,7 +34,9 @@ Run `.\Scripts\PlayRedwater.ps1` to open Redwater Canyon with the standard range
 
 Run `.\Launch-Playtest.cmd -Cockpit` from PowerShell to enter the original Testing Grounds spawn directly. To try a team insertion, run `.\Launch-Playtest.cmd -Cockpit -Drop Scouting_B_Alpha_3`. The local level uses the October 19, 2017 client data.
 
-The Windows playtest seats the Timber Wolf pilot inside its October 2017 cockpit. The right stick follows mouse aim and returns to center when the mouse stops. The left throttle follows the commanded drive setting, including reverse. Hold Left Ctrl and look down toward either side to see the controls. The four physical monitors are dark and the combat HUD is active. For Unreal Editor, extract the release’s optional editor-content ZIP into the project root, or rebuild the cabin from your preserved client. [Pilot’s view](assets/previews/timberwolf-pilot-seat.jpg) · [Cockpit importer](ArtSource/Chassis/TimberWolfCockpit/README.md)
+The Windows playtest seats the Timber Wolf pilot inside its October 2017 cockpit. The right stick follows mouse aim and returns to center when the mouse stops. The left throttle follows the commanded drive setting, including reverse. Hold Left Ctrl and look down toward either side to see the controls. The four physical monitors are dark and the combat HUD is active. For Unreal Editor, extract the release’s optional editor-content ZIP into the project root, or rebuild the cabin from your preserved client. [Cockpit importer](ArtSource/Chassis/TimberWolfCockpit/README.md)
+
+![View from the Timber Wolf cockpit, with the targeting reticle over the canyon and the map between the pilot’s instruments.](assets/previews/timberwolf-pilot-seat.jpg)
 
 To rebuild the level, run the following from the project directory with Python 3.11+, NumPy, SciPy, Pillow, and `UE_ROOT` set to the engine installation. Set `$Game2017` to the preserved client's `Game` directory. The converter writes its intermediates under `Saved/ClassicCanyon2017`. Unreal bakes the playable level and its materials under `Content/LocalPlaytests`.
 
@@ -89,6 +93,8 @@ Run `./Scripts/Mac.sh test` with Xcode's command line tools. For an engine build
 Fresh Mac profiles start at 1440×932 in a window (half the development Mac’s native 2880×1864 in each dimension), with Medium graphics, High textures, 100% render scale and a 60 FPS limit. These defaults are in `Config/Mac/MacGameUserSettings.ini`; existing saved settings take precedence. Settings → Apply saves subsequent changes. Borderless mode uses the desktop resolution, which can be much more expensive on a Retina display. `play` still uses the editor executable in game mode; it is not a cooked Mac package. Use the Canyon benchmark to measure performance on the current machine.
 
 ## Chassis and range
+
+![A teal Timber Wolf on the sandy test range, with twin missile pods above the cockpit and a second mech beneath the bridge.](assets/previews/timberwolf-range.jpg)
 
 The Timber Wolf's chassis dimensions, pilot eye and joint pivots are calibrated against the native reference. Units are centimetres, with +X forward, +Y right and +Z up. The origin is on the ground between the legs. Hull, cockpit and arms rotate about the same vertical pivot. The movement capsule blocks obstacles. Weapon hits use the nearest visible triangle of the posed chassis or intervening world cover. Each chassis triangle identifies the body section receiving the hit. [Chassis definition](Source/MechPrototype/ChassisModel.h)
 
@@ -244,6 +250,8 @@ P powers the reactor down or up in 1.34 seconds with Quick Ignition. O can overr
 The starting canyon loadout adds jump jets to the Timber Wolf. V toggles 4.4× magnification inside the central cockpit sight. F10 equips an additional training loadout with MASC, ECM, stealth armor, AMS and four consumables. Its opposing sensor and missile simulator provides a target for defensive equipment. The unskilled ECM field reduces direct sensor reach to 560 m. The UAV covers a 240 m radius for 60 seconds. MASC stress and strike patterns are training approximations. The two sensors use different rules for line-of-sight contact and an elevated UAV radar return. The local scorecard counts actual armor and structure lost by training targets and interceptions by AMS. [PGI equipment and skills](https://mwomercs.com/game/patch-notes/1821) · [PGI advanced optic magnification](https://mwomercs.com/news/2017/02/1742-patch-notes-14105-21feb2017)
 
 ## Art source
+
+![Timber Wolf concept sheet showing the chassis in three-quarter, front, and side views.](assets/concepts/timberwolf-study-01/concept.png)
 
 When installed, the [original MWO Timber Wolf exterior](ArtSource/Chassis/TimberWolf/README.md) is selected for the player, MechLab and range targets, together with its native stock weapon housings. It uses the existing movement and loadout systems and the separately imported original cockpit. Without that local import, these views use the Timber Wolf built from the supplied Study 01 sheet. The Blender chassis contains the cockpit glazing, armor plates, receiver housings, pelvis, leg links, feet and exhausts on a 32-joint armature. The weapon meshes mount separately. Each vertex follows one joint. The Unreal importer retains the render mesh for surface traces. The hidden **Gameplay damage boxes (cm)** collection supplies design dimensions and mount references. [Editable Blender scene](ArtSource/Chassis/TimberWolf.blend) · [Concept and modeling brief](assets/concepts/timberwolf-study-01/)
 
